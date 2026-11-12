@@ -64,7 +64,7 @@ Reviewed upstream skill catalog and selected candidate workflows:
 - finishing-a-development-branch
 - test-driven-development
 
-Prioritize brainstorming, writing-plans, and systematic-debugging. TDD overlaps the existing ECC React testing skill at a workflow level; verify whether ECC's full upstream TDD coverage makes it redundant. Verify repository license and all notices at the exact pinned revision before vendoring. Source: https://github.com/obra/superpowers
+Prioritize brainstorming, writing-plans, and systematic-debugging. TDD overlaps the existing ECC React testing skill at a workflow level; verify whether ECC's full upstream TDD coverage makes it redundant. Upstream LICENSE is MIT. Before vendoring, still inspect each selected skill's scripts and dependencies and pin an immutable revision. Source: https://github.com/obra/superpowers
 
 ### Matt Pocock Skills
 
@@ -77,11 +77,11 @@ The upstream README identifies a composable library with user-invoked and model-
 - improve-codebase-architecture
 - diagnosing-bugs
 
-Prioritize grill-with-docs and to-spec for requirements alignment and specification quality. codebase-design and code-review are secondary. improve-codebase-architecture overlaps ECC agent-architecture-audit; diagnosing-bugs overlaps Superpowers systematic-debugging. Do not install both overlapping workflows without a side-by-side comparison. Verify license and notices at the pinned revision before redistribution. Source: https://github.com/mattpocock/skills
+Prioritize grill-with-docs and to-spec for requirements alignment and specification quality. codebase-design and code-review are secondary. improve-codebase-architecture overlaps ECC agent-architecture-audit; diagnosing-bugs overlaps Superpowers systematic-debugging. Do not install both overlapping workflows without a side-by-side comparison. Upstream LICENSE is MIT. The `grill-with-docs` skill is explicitly user-invoked and calls `grilling` and `domain-modeling`; it is not a drop-in autonomous workflow. `to-spec` is also user-invoked and assumes issue-tracker/triage setup. For Codex/OpenCode, validate the invoked-skill mechanism and adapt the setup contract before adding to Core. Source: https://github.com/mattpocock/skills
 
 ### Security candidates
 
-Trail of Bits and Semgrep remain candidates for a second-pass audit. Do not add security skills by name alone: inspect the exact SKILL.md, scripts, required binaries, network behavior, and overlap with ECC agent-security-hardening. Prefer a single well-scoped workflow per security task and keep static-analysis tools separate from prompt-only guidance.
+Trail of Bits' repository LICENSE is CC-BY-SA-4.0; attribution and ShareAlike conditions must be preserved for redistributed adaptations. Semgrep's repository LICENSE identifies a custom Semgrep Rules License v1.0, so its applicability must be reviewed before any redistribution. Both remain second-pass candidates. Do not add security skills by name alone: inspect exact SKILL.md files, scripts, required binaries, network behavior, and overlap with ECC agent-security-hardening. Keep static-analysis tools separate from prompt-only guidance.
 
 ## Initial direction
 
