@@ -1,0 +1,270 @@
+schema_version: 1
+catalog_status: initial-audit
+policy:
+  installable_statuses: [approved]
+  require_immutable_revision: true
+  require_license_review: true
+  require_security_review: true
+  third_party_content_is_not_relicensed: true
+
+sources:
+  - id: ecc
+    repository: https://github.com/affaan-m/ECC
+    license: MIT
+    license_evidence: upstream README states the repository is MIT licensed
+    review_status: source-reviewed
+    notes: User has ECC 2.2.3 installed globally in OpenCode with the 13 selected skills listed below. Do not duplicate these in V4Skills; reference the existing installation and evaluate future additions against the full upstream catalog.
+  - id: ui-ux-pro-max
+    repository: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+    license: mixed-or-unclear
+    license_evidence: CLI package metadata reports MIT while README reports CC-BY-NC-4.0; individual bundled assets may carry separate licenses
+    review_status: license-review-required
+    notes: Do not vendor or redistribute the complete bundle until every skill, asset, dataset, and script has an established license.
+  - id: vercel-agent-skills
+    repository: https://github.com/vercel-labs/agent-skills
+    license: MIT
+    license_evidence: upstream repository and published skill catalog
+    review_status: source-reviewed
+  - id: superpowers
+    repository: https://github.com/obra/superpowers
+    license: pending-component-verification
+    license_evidence: repository-level license must be checked at pinned revision before redistribution
+    review_status: source-reviewed-license-pending
+  - id: mattpocock-skills
+    repository: https://github.com/mattpocock/skills
+    license: pending-component-verification
+    license_evidence: repository-level license and per-component notices must be checked at pinned revision
+    review_status: source-reviewed-license-pending
+  - id: trail-of-bits-skills
+    repository: https://github.com/trailofbits/skills
+    license: pending-component-verification
+    review_status: candidate
+  - id: semgrep-skills
+    repository: https://github.com/semgrep/skills
+    license: pending-component-verification
+    review_status: candidate
+
+skills:
+  # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
+  - id: ecc.skill-react-patterns
+    source: ecc
+    upstream_id: skill-react-patterns
+    category: frontend
+    status: existing-local
+    overlap: ui-ux-pro-max.design; vercel-agent-skills.composition-patterns
+  - id: ecc.skill-react-performance
+    source: ecc
+    upstream_id: skill-react-performance
+    category: frontend
+    status: existing-local
+    overlap: vercel-agent-skills.react-best-practices
+  - id: ecc.skill-react-testing
+    source: ecc
+    upstream_id: skill-react-testing
+    category: testing
+    status: existing-local
+  - id: ecc.skill-python-patterns
+    source: ecc
+    upstream_id: skill-python-patterns
+    category: backend
+    status: existing-local
+  - id: ecc.skill-design-system
+    source: ecc
+    upstream_id: skill-design-system
+    category: design
+    status: existing-local
+    overlap: ui-ux-pro-max.design-system
+  - id: ecc.skill-accessibility
+    source: ecc
+    upstream_id: skill-accessibility
+    category: design
+    status: existing-local
+    overlap: vercel-agent-skills.web-design-guidelines
+  - id: ecc.skill-frontend-design-direction
+    source: ecc
+    upstream_id: skill-frontend-design-direction
+    category: design
+    status: existing-local
+    overlap: ui-ux-pro-max.ui-ux-pro-max; ui-ux-pro-max.ui-styling
+  - id: ecc.skill-agent-security-hardening
+    source: ecc
+    upstream_id: skill-agent-security-hardening
+    category: security
+    status: existing-local
+    overlap: trail-of-bits-skills; semgrep-skills
+  - id: ecc.skill-agent-architecture-audit
+    source: ecc
+    upstream_id: skill-agent-architecture-audit
+    category: architecture
+    status: existing-local
+    overlap: mattpocock-skills.improve-codebase-architecture
+  - id: ecc.skill-api-design
+    source: ecc
+    upstream_id: skill-api-design
+    category: backend
+    status: existing-local
+  - id: ecc.skill-github-ops
+    source: ecc
+    upstream_id: skill-github-ops
+    category: workflow
+    status: existing-local
+  - id: ecc.skill-context-budget
+    source: ecc
+    upstream_id: skill-context-budget
+    category: agent-operations
+    status: existing-local
+  - id: ecc.skill-codebase-onboarding
+    source: ecc
+    upstream_id: skill-codebase-onboarding
+    category: architecture
+    status: existing-local
+
+  # Existing UI/UX Pro Max project-level skills. Kept in place; no duplicate copy.
+  - id: uipro.ui-ux-pro-max
+    source: ui-ux-pro-max
+    upstream_id: ui-ux-pro-max
+    category: design
+    status: existing-local-license-review-required
+  - id: uipro.ui-styling
+    source: ui-ux-pro-max
+    upstream_id: ui-styling
+    category: design
+    status: existing-local-license-review-required
+  - id: uipro.design-system
+    source: ui-ux-pro-max
+    upstream_id: design-system
+    category: design
+    status: existing-local-license-review-required
+    overlap: ecc.skill-design-system
+  - id: uipro.design
+    source: ui-ux-pro-max
+    upstream_id: design
+    category: design
+    status: existing-local-license-review-required
+    overlap: ecc.skill-frontend-design-direction
+  - id: uipro.brand
+    source: ui-ux-pro-max
+    upstream_id: brand
+    category: design
+    status: existing-local-license-review-required
+  - id: uipro.banner-design
+    source: ui-ux-pro-max
+    upstream_id: banner-design
+    category: design
+    status: existing-local-license-review-required
+  - id: uipro.slides
+    source: ui-ux-pro-max
+    upstream_id: slides
+    category: design
+    status: existing-local-license-review-required
+
+  # User-owned discovery skill already present in the V4Hub workspace.
+  - id: v4hub.find-skills
+    source: null
+    upstream_id: find-skills
+    category: agent-operations
+    status: existing-project-local
+    notes: User-authored project skill; do not assume it is part of UI/UX Pro Max or copy it without checking its ownership and intended scope.
+
+  # High-value candidates from reviewed public catalogs. Not install-approved yet.
+  - id: vercel.web-design-guidelines
+    source: vercel-agent-skills
+    upstream_id: web-design-guidelines
+    category: design
+    status: candidate
+    priority: high
+    overlap: ecc.skill-accessibility
+    value: Broad UI audit coverage including accessibility, focus, forms, motion, navigation, theming, localization, and interaction.
+  - id: vercel.react-best-practices
+    source: vercel-agent-skills
+    upstream_id: react-best-practices
+    category: frontend
+    status: candidate
+    priority: medium
+    overlap: ecc.skill-react-performance
+    value: Detailed prioritized React and Next.js performance rules; compare rule-level coverage before adding beside ECC.
+  - id: vercel.composition-patterns
+    source: vercel-agent-skills
+    upstream_id: composition-patterns
+    category: frontend
+    status: candidate
+    priority: medium
+    overlap: ecc.skill-react-patterns
+    value: Focused component composition patterns; assess unique examples and workflows against ECC.
+
+  - id: superpowers.brainstorming
+    source: superpowers
+    upstream_id: brainstorming
+    category: product-discovery
+    status: candidate
+    priority: high
+  - id: superpowers.writing-plans
+    source: superpowers
+    upstream_id: writing-plans
+    category: workflow
+    status: candidate
+    priority: high
+  - id: superpowers.systematic-debugging
+    source: superpowers
+    upstream_id: systematic-debugging
+    category: debugging
+    status: candidate
+    priority: high
+  - id: superpowers.executing-plans
+    source: superpowers
+    upstream_id: executing-plans
+    category: workflow
+    status: candidate
+    priority: medium
+  - id: superpowers.finishing-a-development-branch
+    source: superpowers
+    upstream_id: finishing-a-development-branch
+    category: git-workflow
+    status: candidate
+    priority: medium
+  - id: superpowers.test-driven-development
+    source: superpowers
+    upstream_id: test-driven-development
+    category: testing
+    status: candidate
+    priority: medium
+    overlap: ecc.skill-react-testing
+
+  - id: matt.grill-with-docs
+    source: mattpocock-skills
+    upstream_id: grill-with-docs
+    category: product-discovery
+    status: candidate
+    priority: high
+  - id: matt.to-spec
+    source: mattpocock-skills
+    upstream_id: to-spec
+    category: product-discovery
+    status: candidate
+    priority: high
+  - id: matt.codebase-design
+    source: mattpocock-skills
+    upstream_id: codebase-design
+    category: architecture
+    status: candidate
+    priority: medium
+  - id: matt.improve-codebase-architecture
+    source: mattpocock-skills
+    upstream_id: improve-codebase-architecture
+    category: architecture
+    status: candidate
+    priority: low
+    overlap: ecc.skill-agent-architecture-audit
+  - id: matt.diagnosing-bugs
+    source: mattpocock-skills
+    upstream_id: diagnosing-bugs
+    category: debugging
+    status: candidate
+    priority: low
+    overlap: superpowers.systematic-debugging
+  - id: matt.code-review
+    source: mattpocock-skills
+    upstream_id: code-review
+    category: code-review
+    status: candidate
+    priority: medium
