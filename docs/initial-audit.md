@@ -95,3 +95,27 @@ Trail of Bits' repository LICENSE is CC-BY-SA-4.0; attribution and ShareAlike co
 ## Evidence and limitations
 
 This is an initial source/catalog review, not a complete source-code or security audit. Candidate skill bodies, scripts, dependencies, and immutable commit revisions still require inspection. The catalog deliberately does not mark any third-party candidate as install-approved.
+
+## Second-pass discovery via skills.sh
+
+The skills.sh index surfaced additional candidates worth tracking, but popularity or a catalog security badge is not a substitute for reviewing the upstream source.
+
+### OpenAI Playwright Interactive
+
+- Source: https://github.com/openai/skills
+- Skill: `playwright-interactive`
+- Value: persistent Playwright session for functional and visual browser QA.
+- Compatibility constraint: the published instructions require Codex `js_repl`, a new session after enabling it, and currently recommend disabling sandboxing (`danger-full-access`).
+- Decision: do not include in the default Core pack. The elevated execution requirement conflicts with V4Skills' least-privilege default. Revisit only if the sandbox requirement changes or a safe adapter is validated.
+
+### Trail of Bits security catalog
+
+The skills.sh index lists a broad catalog including `differential-review`, `property-based-testing`, `supply-chain-risk-auditor`, `audit-context-building`, `variant-analysis`, and `insecure-defaults`. These are candidates for a dedicated Security Pack, not automatic Core dependencies. Prioritize `differential-review` and `insecure-defaults` for source-level review, while checking exact tool dependencies and CC-BY-SA-4.0 obligations.
+
+### Semgrep
+
+The Semgrep-owned catalog includes a static-analysis skill with MCP and CLI workflows. The separate repository uses a custom Semgrep Rules License v1.0; keep it as an upstream reference until the precise redistribution and usage terms are reviewed. A skill does not replace the Semgrep scanner itself.
+
+### Selection rule
+
+Use skills.sh to discover candidates, then evaluate the canonical upstream repository. Do not install based on install counts, star counts, or third-party trust badges alone.
