@@ -27,22 +27,26 @@ sources:
     review_status: source-reviewed
   - id: superpowers
     repository: https://github.com/obra/superpowers
-    license: pending-component-verification
-    license_evidence: repository-level license must be checked at pinned revision before redistribution
-    review_status: source-reviewed-license-pending
+    license: MIT
+    license_evidence: LICENSE file at reviewed upstream revision
+    review_status: source-reviewed
   - id: mattpocock-skills
     repository: https://github.com/mattpocock/skills
-    license: pending-component-verification
-    license_evidence: repository-level license and per-component notices must be checked at pinned revision
-    review_status: source-reviewed-license-pending
+    license: MIT
+    license_evidence: LICENSE file at reviewed upstream revision; inspect any bundled third-party assets separately
+    review_status: source-reviewed
   - id: trail-of-bits-skills
     repository: https://github.com/trailofbits/skills
-    license: pending-component-verification
-    review_status: candidate
+    license: CC-BY-SA-4.0
+    license_evidence: upstream LICENSE file
+    review_status: source-reviewed-license-conditions
+    notes: Attribution and ShareAlike conditions must be preserved for redistributed adaptations.
   - id: semgrep-skills
     repository: https://github.com/semgrep/skills
-    license: pending-component-verification
-    review_status: candidate
+    license: LicenseRef-Semgrep-Rules-License-1.0
+    license_evidence: upstream LICENSE file identifies Semgrep Rules License v1.0
+    review_status: license-review-required
+    notes: Treat as custom terms; do not redistribute or bundle until the applicable terms are reviewed.
 
 skills:
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
