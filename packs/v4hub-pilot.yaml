@@ -1,0 +1,41 @@
+name: v4hub-pilot
+version: 0.1.0
+status: pilot-proposal
+description: Task-scoped reusable capabilities for validating the V4Skills feedback loop in V4Hub.
+agents:
+  supported_targets: [codex, opencode]
+  verified_in_this_pilot: [opencode]
+baseline:
+  source_managed_elsewhere:
+    - id: ecc
+      scope: opencode-global
+      policy: reuse-without-copying
+    - id: ui-ux-pro-max
+      scope: v4hub-project
+      policy: keep-in-place-license-review-before-redistribution
+pilot_additions:
+  - id: superpowers.systematic-debugging
+    source: superpowers
+    upstream_revision: 22f0b463e7a5e579904dd6211a520321035526f7
+    lifecycle: installed-user-global-opencode
+    trigger: bug, failing test, regression, unexpected behavior
+    validation:
+      - inspect-and-test-script-before-execution
+      - verify-opencode-discovery
+      - verify-codex-discovery
+    notes: Installed in ~/.agents/skills and observed in opencode debug skill. Not yet proven in Codex in this session.
+candidates_not_yet_enabled:
+  - id: superpowers.writing-plans
+    source: superpowers
+    upstream_revision: 22f0b463e7a5e579904dd6211a520321035526f7
+    reason: Validate against V4Hub's existing scope/plan/handoff process before enabling.
+  - id: vercel.web-design-guidelines
+    source: vercel-agent-skills
+    upstream_revision: 1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62
+    reason: Inspect full skill, scripts and license notices; compare against ECC accessibility and frontend-design-direction before adoption.
+rules:
+  - Do_not_copy_ECC_or_UI_UX_Pro_Max_content_into_this_pack.
+  - Do_not_install_or_update_without_explicit_review_and_conflict_detection.
+  - V4Hub_AGENTS_md_and_approved_product_contracts_take_precedence.
+  - No_skill_can_authorize_production_deployments_or_live_payment_operations.
+  - Keep V4Hub-specific instructions and code inside V4Hub.
