@@ -1,0 +1,56 @@
+name: core-proposal
+version: 0.1.0-proposal
+status: proposal
+description: Minimal cross-project workflows that complement the user's existing ECC and UI/UX Pro Max baseline.
+agents:
+  initial: [codex, opencode]
+selection:
+  existing_baseline:
+    ecc:
+      - skill-react-patterns
+      - skill-react-performance
+      - skill-react-testing
+      - skill-python-patterns
+      - skill-design-system
+      - skill-accessibility
+      - skill-frontend-design-direction
+      - skill-agent-security-hardening
+      - skill-agent-architecture-audit
+      - skill-api-design
+      - skill-github-ops
+      - skill-context-budget
+      - skill-codebase-onboarding
+    ui_ux_pro_max:
+      - ui-ux-pro-max
+      - ui-styling
+      - design-system
+      - design
+      - brand
+      - banner-design
+      - slides
+  candidates_to_validate_first:
+    - superpowers.brainstorming
+    - superpowers.writing-plans
+    - superpowers.systematic-debugging
+    - matt.grill-with-docs
+    - matt.to-spec
+    - vercel.web-design-guidelines
+  deferred_due_to_overlap:
+    - vercel.react-best-practices
+    - vercel.composition-patterns
+    - superpowers.test-driven-development
+    - matt.improve-codebase-architecture
+    - matt.diagnosing-bugs
+  deferred_for_second_pass:
+    - superpowers.executing-plans
+    - superpowers.finishing-a-development-branch
+    - matt.codebase-design
+    - matt.code-review
+    - trail-of-bits-skills
+    - semgrep-skills
+rules:
+  - Never duplicate a capability solely because it has a different skill name.
+  - Compare exact instructions and workflows before approval.
+  - Do not vendor content before license and provenance checks.
+  - Do not install candidates globally until reviewed and pinned.
+  - Keep the initial pack small to reduce context and maintenance costs.
