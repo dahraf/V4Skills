@@ -1,12 +1,13 @@
-name: core-proposal
+name: core
 version: 0.1.0-proposal
-status: proposal
-description: Minimal cross-project workflows that complement the user's existing ECC and UI/UX Pro Max baseline.
+status: proposal-pending-install-verification
+description: Small cross-project additions that complement the user's existing ECC and UI/UX Pro Max baseline.
 agents:
   initial: [codex, opencode]
-selection:
-  existing_baseline:
-    ecc:
+baseline:
+  ecc:
+    install: existing-global-opencode
+    selected_skills:
       - skill-react-patterns
       - skill-react-performance
       - skill-react-testing
@@ -20,7 +21,10 @@ selection:
       - skill-github-ops
       - skill-context-budget
       - skill-codebase-onboarding
-    ui_ux_pro_max:
+  ui_ux_pro_max:
+    install: existing-project-local-v4hub
+    status: keep-in-place-license-review-before-redistribution
+    selected_skills:
       - ui-ux-pro-max
       - ui-styling
       - design-system
@@ -28,29 +32,50 @@ selection:
       - brand
       - banner-design
       - slides
-  candidates_to_validate_first:
-    - superpowers.brainstorming
-    - superpowers.writing-plans
-    - superpowers.systematic-debugging
-    - matt.grill-with-docs
-    - matt.to-spec
-    - vercel.web-design-guidelines
-  deferred_due_to_overlap:
-    - vercel.react-best-practices
-    - vercel.composition-patterns
-    - superpowers.test-driven-development
-    - matt.improve-codebase-architecture
-    - matt.diagnosing-bugs
-  deferred_for_second_pass:
-    - superpowers.executing-plans
-    - superpowers.finishing-a-development-branch
-    - matt.codebase-design
-    - matt.code-review
-    - trail-of-bits-skills
-    - semgrep-skills
+proposed_additions:
+  - id: superpowers.systematic-debugging
+    reason: General root-cause workflow not covered by the selected ECC React/Python testing and pattern skills.
+    trigger: bugs, failing tests, unexpected behavior, regressions
+    decision: priority-1
+  - id: vercel.web-design-guidelines
+    reason: Independent UI audit covering interaction, forms, accessibility, localization, theming, and UX; complements design generation skills.
+    trigger: explicit UI/UX review, accessibility audit, or design QA
+    decision: priority-1
+  - id: superpowers.writing-plans
+    reason: Structured implementation plans for multi-step work; use only when task complexity warrants a plan.
+    trigger: multi-step implementation after requirements/spec are clear
+    decision: priority-1
+deferred:
+  - id: superpowers.brainstorming
+    reason: Its upstream trigger is extremely broad (all creative work); adapt invocation scope first to avoid unnecessary questioning and context use.
+  - id: matt.grill-with-docs
+    reason: User-invoked and calls two additional skills through the Skill tool; requires Codex/OpenCode adapter validation.
+  - id: matt.to-spec
+    reason: User-invoked and assumes issue-tracker and triage-label setup; adapt before cross-agent use.
+  - id: vercel.react-best-practices
+    reason: Significant overlap with existing ECC skill-react-performance; retain as a reference until a rule-level gap is demonstrated.
+  - id: vercel.composition-patterns
+    reason: Partial overlap with ECC skill-react-patterns; retain as a reference until a unique gap is demonstrated.
+  - id: superpowers.test-driven-development
+    reason: Partial overlap with existing ECC skill-react-testing; compare against broader ECC upstream before adoption.
+  - id: matt.improve-codebase-architecture
+    reason: Overlaps ECC skill-agent-architecture-audit.
+  - id: matt.diagnosing-bugs
+    reason: Overlaps proposed systematic-debugging; choose one workflow, not both.
+  - id: superpowers.executing-plans
+    reason: Depends on the writing-plans workflow; defer until the first plan-based task validates its value.
+  - id: superpowers.finishing-a-development-branch
+    reason: Useful Git workflow, but not required for the first shared Core installation.
+  - id: matt.codebase-design
+    reason: Secondary architecture skill; evaluate after the Core baseline is in use.
+  - id: matt.code-review
+    reason: Evaluate against existing review capabilities before adoption.
+  - id: trail-of-bits-skills
+    reason: Security Pack second-pass audit; CC-BY-SA-4.0 attribution and ShareAlike obligations apply.
+  - id: semgrep-skills
+    reason: Security Pack second-pass audit; custom Semgrep Rules License requires review.
 rules:
-  - Never duplicate a capability solely because it has a different skill name.
-  - Compare exact instructions and workflows before approval.
-  - Do not vendor content before license and provenance checks.
-  - Do not install candidates globally until reviewed and pinned.
-  - Keep the initial pack small to reduce context and maintenance costs.
+  - Existing baseline skills are not copied or reinstalled.
+  - No skill is install-approved until exact upstream commit, source files, scripts, dependencies, and license notices are reviewed.
+  - Do not execute upstream installation scripts automatically.
+  - Skill activation must be scoped to the task; avoid broad mandatory triggers that inflate context or force unnecessary interviews.
