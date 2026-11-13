@@ -1,6 +1,6 @@
 # Graphify adoption — V4Hub pilot
 
-Status: pilot; Graphify Cloud connector verified on 2026-11-13, local CLI installation in Codespaces **pending user-side execution**. This document does not claim that local Graphify was installed by GitHub repository changes.
+Status: pilot. Graphify Cloud connector verified on 2026-11-13. User-provided Codespaces terminal evidence confirms local CLI version 0.9.108 installed with pipx, shared agent skill discovered by OpenCode, and initial code-only graph created. This does not imply Codex Cloud has Graphify installed.
 
 ## Verified connected state (2026-11-13)
 
@@ -10,33 +10,29 @@ Status: pilot; Graphify Cloud connector verified on 2026-11-13, local CLI instal
 - Compared with Codespaces working checkout `ai/opencode-development` at `2a963bd` (reported by user): graph is **not an exact-source snapshot** of that working tree.
 - Connected `recall` returned no existing memories. One pilot handoff was saved using `remember`, but publication requires workspace review; not yet verified as recallable.
 
-## Local setup — run in the user's Codespace, not in ChatGPT's separate container
+## Local setup — verified in the user's Codespace (2026-11-13)
 
-Prerequisites: Python >= 3.10; inspect official upstream `https://github.com/Graphify-Labs/graphify` and package identity `graphifyy`. Prefer isolated `uv`, do not change V4Hub app dependencies.
+Verified installed environment: Python 3.14.2; `pipx` preinstalled at `/usr/local/py-utils/bin/pipx`; `uv` unavailable. Versioned, isolated `pipx install graphifyy` installed `graphify` and `graphify-mcp` 0.9.108; the executable is `/usr/local/py-utils/bin/graphify`. Shared `graphify install --platform agents` placed the official upstream skill in `~/.agents/skills/graphify/SKILL.md`, and `opencode debug skill` confirmed its discovery. No project-specific `opencode install` or `codex install` hook was enabled.
 
-```sh
-command -v uv && uv --version
-uv tool install graphifyy
-"$(uv tool dir --bin)/graphify" --version
-"$(uv tool dir --bin)/graphify" install --platform agents
-```
-
-If `uv` is missing, install it through an approved official method or use an already-present `pipx`; do not `curl | sh` in an agent workflow. Use `graphify opencode install` only if shared `.agents/skills` discovery does not work. Codex Cloud does not inherit Codespaces filesystem installs; configure Codex in its own runtime.
+For this Codespace, future version reviews/upgrades use `pipx list` and, after checking the release and obtaining approval for changes, `pipx upgrade graphifyy`. Do not suggest `uv tool upgrade` unless `uv` is installed in that runtime.
 
 ## V4Hub graph — first build and subsequent refresh
 
-Run commands in the intended checkout. Keep generated output untracked; the local exclude below modifies only this clone's `.git/info/exclude`, not versioned project files.
+Initial build was performed with `graphify extract . --code-only --max-workers 2 --no-cluster` from `/workspaces/V4Hub`. It scanned 440 code files, excluded 888 non-code files, and created `graphify-out/graph.json` with **5,279 nodes and 16,268 edges**. It did not call an LLM. Six files yielded no modeled symbols; `pyproject.toml` yielded zero nodes. One apparent high-degree `yg()` symbol (480 edges) warrants inspection for generated/minified source contamination.
 
 ```sh
-cd /workspaces/V4Hub || exit 1
-grep -qxF '/graphify-out/' .git/info/exclude || printf '\n/graphify-out/\n' >> .git/info/exclude
+cd /workspaces/V4Hub
+grep -qxF '/graphify-out/' .git/info/exclude || printf '\\n/graphify-out/\\n' >> .git/info/exclude
+# Initial build only if graph missing:
+graphify extract . --code-only --max-workers 2 --no-cluster
+# Subsequent scoped refresh:
 graphify update .
-graphify --version
-git rev-parse HEAD
-git status --short
+# Small, relevant, bounded question:
+graphify query 'Settings payment method configuration and admin UI' --budget 1200 --depth 2
+git status --short --branch
 ```
 
-Confirm that `graphify-out/graph.json` exists; use `graphify query` with a scoped engineering question. Exact command flags should be checked against the installed version's `--help`.
+Note: `--no-cluster` prioritizes fast extraction rather than community analysis; don't claim community clustering is ready. Build is associated with checkout `ai/opencode-development`, reported at `2a963bd`; still confirm current revision and any working-tree changes before future reliance. Do not confuse generated graphs across worktrees.
 
 ## Maintenance policy
 
@@ -48,10 +44,11 @@ Confirm that `graphify-out/graph.json` exists; use `graphify query` with a scope
 
 ## Rollout verification
 
-1. Check `graphify --version` and registered skill path.
-2. Verify that OpenCode discovers `graphify` without duplicate/conflicting installations.
-3. Run local `graphify update .` and inspect `graphify-out/graph.json` for V4Hub.
-4. Perform one actual query about Settings/Payment Methods, cross-check with checkout sources.
-5. Record source commit/branch, graph refresh time, outputs, package version and remaining limitations in the relevant V4Hub handoff.
+1. **Verified:** `graphify --version` = 0.9.108; official skill registered in shared `~/.agents/skills`.
+2. **Verified:** OpenCode discovers `graphify`.
+3. **Verified:** Initial code-only extraction completed; local graph has 5,279 nodes / 16,268 edges.
+4. **Pending:** Query local graph about Settings/Payment Methods and cross-check with actual checkout sources; use bounded context.
+5. **Pending:** Validate future incremental refresh and update policy; inspect high-degree generated symbols and record observed results.
+6. **Not verified:** Codex Cloud installation or automatic, always-on sync; require runtime-specific setup.
 
 Never call this pilot deployed, continuously synchronized, or Codex-integrated until each status is verified in that runtime.
