@@ -17,6 +17,10 @@ Its goal is to make high-quality engineering capabilities reusable across projec
 - **Project-independent:** V4Skills is not coupled to V4Hub; project-specific instructions stay in their own repositories.
 - **Cost-conscious:** prefer local, free, deterministic workflows and lazy-load skill instructions only when relevant.
 
+## Autopilot and future public platform
+
+V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bulk mirror of third-party skills. The [Autopilot public-platform RFC](docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md) describes discovery, reproducible benchmarks, an adaptive skill router, tool entries such as Graphify, opt-in learning from real work, and controlled proposal-based updates. This is a **design**, not an implemented or enabled autonomous updater. Public launch, licensing, external automation privileges and telemetry require separate review and approval.
+
 ## Repository status
 
 This repository is in its bootstrap phase. The initial scope is a reliable shared library for **Codex and OpenCode**, followed by adapters for other agents after compatibility is verified.
