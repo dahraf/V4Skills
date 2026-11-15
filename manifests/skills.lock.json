@@ -32,6 +32,16 @@
       "files": {
         "SKILL.md": "31d2cfd3ef906121ca00c9b5e24c5bca9f30896e53074277c32b6b330ea7f87a"
       }
+    },
+    {
+      "id": "visual-design-qa-loop",
+      "type": "original",
+      "path": "skills/visual-design-qa-loop",
+      "license": "V4Skills-private-original-pending-license",
+      "status": "pilot",
+      "files": {
+        "SKILL.md": "83dbdb67e9f2ca06d4f61a167b38daf070713230010a9a64f147de1af8e2da7b"
+      }
     }
   ],
   "external_installed_reference": [
