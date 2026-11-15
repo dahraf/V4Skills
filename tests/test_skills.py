@@ -4,6 +4,8 @@ import shutil
 import tempfile
 import unittest
 import sys
+import subprocess
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -57,6 +59,47 @@ class InstallerTests(unittest.TestCase):
     def test_unknown_skill_is_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Unknown skill'):
             install(self.repo, self.dest, ['not-a-skill'], True)
+
+    def test_target_parent_symlink_is_rejected(self):
+        outside = self.base / 'outside'
+        outside.mkdir()
+        link = self.base / 'linked'
+        link.symlink_to(outside, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, 'parents may not be symlinks'):
+            install(self.repo, link / 'skills', [], True)
+        self.assertEqual(list(outside.iterdir()), [])
+
+    def test_symlinked_skill_root_is_rejected(self):
+        actual = self.base / 'actual-skills'
+        (self.repo / 'skills').rename(actual)
+        (self.repo / 'skills').symlink_to(actual, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, 'Skill root may not be a symlink'):
+            install(self.repo, self.dest, [], True)
+        self.assertFalse(self.dest.exists())
+
+    def test_partial_install_is_rolled_back(self):
+        real_copy = shutil.copy2
+        calls = 0
+
+        def fail_second(*args, **kwargs):
+            nonlocal calls
+            calls += 1
+            if calls == 2:
+                raise OSError('synthetic copy failure')
+            return real_copy(*args, **kwargs)
+
+        with patch('skills.shutil.copy2', side_effect=fail_second):
+            with self.assertRaisesRegex(OSError, 'synthetic copy failure'):
+                install(self.repo, self.dest, [], True)
+        self.assertEqual(list(self.dest.iterdir()), [])
+
+    def test_apply_requires_explicit_target(self):
+        result = subprocess.run(
+            [sys.executable, str(ROOT / 'scripts/skills.py'), '--apply'],
+            text=True, capture_output=True, check=False,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('--apply requires an explicit --target', result.stderr)
 
 
 if __name__ == '__main__':

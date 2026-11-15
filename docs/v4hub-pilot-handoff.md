@@ -2,6 +2,20 @@
 
 Last reviewed: 2026-11-13
 
+## Follow-up in a separate Codex environment — 2026-11-15
+
+- GitHub access to `dahraf/V4Skills` and `dahraf/V4Hub` was verified, but the
+  accessible Codespace list was empty. This does not prove the previous
+  Codespace or its OpenCode installations were removed.
+- The original pilot files and their lockfile were read and tested in a
+  disposable local directory. GitHub access or a successful copy does not prove
+  Codex or OpenCode runtime discovery.
+- Current Codex session tools include separate dashboard-design, critique and
+  security-review skills; those are not the same installation as ECC or UI/UX
+  Pro Max from the previous Codespace.
+- Both V4Skills PRs remained drafts at this checkpoint. Verify live PR heads
+  and current repository state before continuing; no global install occurred.
+
 ## Verified facts
 
 - V4Skills is a private GitHub repository owned by `dahraf`; default branch is `main`.
