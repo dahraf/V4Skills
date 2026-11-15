@@ -48,6 +48,80 @@ sources:
     review_status: license-review-required
     notes: Treat as custom terms; do not redistribute or bundle until the applicable terms are reviewed.
 
+  # Sources discovered 2026-11-15; existence confirmed, NOT reviewed for license/security/installation.
+  - id: google-modern-web-guidance
+    repository: https://github.com/GoogleChrome/modern-web-guidance-src
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; web-platform; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: chrome-devtools-mcp
+    repository: https://github.com/ChromeDevTools/chrome-devtools-mcp
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; browser-tooling; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: google-stitch-skills
+    repository: https://github.com/google-labs-code/stitch-skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; design; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agent-skills
+    repository: https://github.com/google/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-skills; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-gemini-cli
+    repository: https://github.com/google-gemini/gemini-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-framework; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agents-cli
+    repository: https://github.com/google/agents-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-evaluation; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: github-awesome-copilot
+    repository: https://github.com/github/awesome-copilot
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; skill-discovery; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: openai-plugins
+    repository: https://github.com/openai/plugins
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-plugins; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: cloudflare-skills
+    repository: https://github.com/cloudflare/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; edge-cloud; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: huggingface-skills
+    repository: https://github.com/huggingface/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; ai-models; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: microsoft-skills
+    repository: https://github.com/microsoft/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; engineering; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: anthropic-skills
+    repository: https://github.com/anthropics/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-skills; priority medium; review costs, license, permissions, and pinned revision before approval."
+
 skills:
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
   - id: ecc.skill-react-patterns
