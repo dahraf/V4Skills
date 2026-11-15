@@ -27,10 +27,11 @@ class InstallerTests(unittest.TestCase):
         install(self.repo, self.dest, [], False)
         self.assertFalse(self.dest.exists())
 
-    def test_apply_copies_both_verified_skills(self):
+    def test_apply_copies_all_verified_pilot_skills(self):
         install(self.repo, self.dest, [], True)
         self.assertTrue((self.dest / 'v4-task-planning/SKILL.md').is_file())
         self.assertTrue((self.dest / 'v4-ui-audit/SKILL.md').is_file())
+        self.assertTrue((self.dest / 'v4-graphify-workflow/SKILL.md').is_file())
 
     def test_collision_is_fail_closed(self):
         (self.dest / 'v4-ui-audit').mkdir(parents=True)
