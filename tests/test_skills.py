@@ -32,6 +32,7 @@ class InstallerTests(unittest.TestCase):
         self.assertTrue((self.dest / 'v4-task-planning/SKILL.md').is_file())
         self.assertTrue((self.dest / 'v4-ui-audit/SKILL.md').is_file())
         self.assertTrue((self.dest / 'v4-graphify-workflow/SKILL.md').is_file())
+        self.assertTrue((self.dest / 'visual-design-qa-loop/SKILL.md').is_file())
 
     def test_collision_is_fail_closed(self):
         (self.dest / 'v4-ui-audit').mkdir(parents=True)
