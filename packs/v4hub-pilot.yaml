@@ -14,6 +14,15 @@ baseline:
       scope: v4hub-project
       policy: keep-in-place-license-review-before-redistribution
 pilot_additions:
+  - id: visual-design-qa-loop
+    source: v4skills-original
+    lifecycle: isolated-project-pilot
+    trigger: real-browser UI audit, design and verification
+    validation:
+      - verify-codex-discovery
+      - verify-opencode-discovery
+      - complete-a-real-browser-pilot
+    notes: Pinned in the pilot lockfile; not approved for global installation.
   - id: superpowers.systematic-debugging
     source: superpowers
     upstream_revision: 22f0b463e7a5e579904dd6211a520321035526f7
