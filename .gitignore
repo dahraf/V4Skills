@@ -1,0 +1,4 @@
+# Python test and tooling artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
