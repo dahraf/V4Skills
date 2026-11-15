@@ -22,6 +22,8 @@ def validate_skill(root: Path, record: dict) -> Path:
     expected = f'skills/{name}'
     if record.get('path') != expected:
         raise ValueError('Skill path does not match ID')
+    if (root / 'skills').is_symlink():
+        raise ValueError('Skill root may not be a symlink')
     source = root / expected
     if source.is_symlink() or not source.is_dir():
         raise ValueError(f'Invalid skill directory: {name}')
@@ -38,6 +40,9 @@ def validate_skill(root: Path, record: dict) -> Path:
 
 
 def install(root: Path, target: Path, selected: list[str], apply: bool) -> None:
+    target = target.absolute()
+    if any(part.is_symlink() for part in (target, *target.parents)):
+        raise ValueError('Target and its parents may not be symlinks')
     data = json.loads((root / 'manifests/skills.lock.json').read_text('utf-8'))
     if data.get('schema_version') != 1:
         raise ValueError('Unknown lockfile schema')
@@ -56,19 +61,20 @@ def install(root: Path, target: Path, selected: list[str], apply: bool) -> None:
         operations.append((name, source, destination))
     if len(names) != len(set(names)):
         raise ValueError('Duplicate selected skill IDs')
-    for name, source, destination in operations:
-        print(f'{"INSTALL" if apply else "DRY-RUN"}: {name} -> {destination}')
-        if apply:
-            if target.is_symlink():
-                raise ValueError('Target root may not be a symlink')
+    created = []
+    try:
+        for name, source, destination in operations:
+            print(f'{"INSTALL" if apply else "DRY-RUN"}: {name} -> {destination}')
+            if not apply:
+                continue
             target.mkdir(parents=True, exist_ok=True)
-            try:
-                destination.mkdir(mode=0o755)
-                shutil.copy2(source / 'SKILL.md', destination / 'SKILL.md', follow_symlinks=False)
-            except Exception:
-                if destination.exists():
-                    shutil.rmtree(destination)
-                raise
+            destination.mkdir(mode=0o755)
+            created.append(destination)
+            shutil.copy2(source / 'SKILL.md', destination / 'SKILL.md', follow_symlinks=False)
+    except Exception:
+        for destination in reversed(created):
+            shutil.rmtree(destination)
+        raise
     if not apply:
         print('No files changed. Pass --apply to install.')
 
@@ -76,11 +82,14 @@ def install(root: Path, target: Path, selected: list[str], apply: bool) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--apply', action='store_true', help='Explicitly copy files; default is dry-run')
-    parser.add_argument('--target', type=Path, default=Path.home() / '.agents' / 'skills')
+    parser.add_argument('--target', type=Path, help='Explicit destination (required with --apply)')
     parser.add_argument('--skill', action='append', default=[], help='Skill ID (repeatable); default all original pilot skills')
     args = parser.parse_args()
+    if args.apply and args.target is None:
+        parser.error('--apply requires an explicit --target')
+    target = args.target or Path.home() / '.agents' / 'skills'
     try:
-        install(ROOT, args.target.expanduser(), args.skill, args.apply)
+        install(ROOT, target.expanduser(), args.skill, args.apply)
     except (ValueError, FileExistsError, OSError, KeyError, json.JSONDecodeError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
         return 1

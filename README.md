@@ -27,6 +27,11 @@ This repository is in its bootstrap phase. The initial scope is a reliable share
 
 No skill should be considered approved for global installation merely because it appears in a registry proposal. Only entries marked `approved` in the registry and pinned in the lockfile are eligible.
 
+The original skills in the V4Hub pilot lockfile are **pilot-only**, not approved
+global releases. The pilot installer defaults to a dry run; applying it requires
+an explicit destination and never overwrites an existing skill. Test in an
+isolated project directory before enabling anything in an agent runtime.
+
 ## Planned structure
 
 ```text
