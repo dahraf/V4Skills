@@ -48,6 +48,80 @@ sources:
     review_status: license-review-required
     notes: Treat as custom terms; do not redistribute or bundle until the applicable terms are reviewed.
 
+  - id: anthropic-skills
+    repository: https://github.com/anthropics/skills
+    license: Apache-2.0
+    license_evidence: Upstream skill catalog identifies frontend-design under Apache-2.0; preserve LICENSE.txt.
+    review_status: source-reviewed-license-checked
+  - id: impeccable
+    repository: https://github.com/pbakaus/impeccable
+    license: Apache-2.0
+    license_evidence: Upstream README and Cargo metadata identify Apache-2.0.
+    review_status: source-reviewed-license-checked
+  - id: hallmark
+    repository: https://github.com/nutlope/hallmark
+    license: MIT
+    license_evidence: Upstream README and LICENSE identify MIT.
+    review_status: source-reviewed-license-checked
+  - id: unslop
+    repository: https://github.com/heydamir/unslop
+    license: CC-BY-4.0
+    license_evidence: Upstream README identifies CC BY 4.0; commercial reuse requires attribution and repository link.
+    review_status: source-reviewed-license-conditions
+  - id: google-stitch-skills
+    repository: https://github.com/google-labs-code/stitch-skills
+    license: needs-verification
+    license_evidence: License not inspected at an immutable upstream revision.
+    review_status: source-review-required
+  - id: microsoft-playwright-cli
+    repository: https://github.com/microsoft/playwright-cli
+    license: Apache-2.0
+    license_evidence: Upstream LICENSE is Apache-2.0.
+    review_status: source-reviewed-license-checked
+  - id: skillui
+    repository: https://github.com/kachamo/SkillUI
+    license: MIT
+    license_evidence: README states MIT; inspect npm publishing owner, release provenance and source lineage.
+    review_status: source-reviewed-license-conditions
+    notes: Low adoption and fork lineage; verify authoritative upstream before installation.
+  - id: supabase-plugin
+    repository: https://github.com/supabase-community/supabase-plugin
+    license: needs-verification
+    license_evidence: Official Supabase docs identify this as the agent plugin; repository license still needs inspection.
+    review_status: source-review-required
+  - id: context7
+    repository: https://github.com/upstash/context7
+    license: MIT
+    license_evidence: Upstream repository reports MIT; hosted service limits and API terms need separate review.
+    review_status: source-reviewed-license-conditions
+  - id: youtube-shorts-generator
+    repository: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator
+    license: MIT
+    license_evidence: GitHub repository reports MIT.
+    review_status: source-reviewed-license-checked
+    notes: Cross-domain media tooling; downstream API and compute costs need evaluation.
+  - id: startup-skill
+    repository: https://github.com/ferdinandobons/startup-skill
+    license: MIT
+    license_evidence: GitHub repository reports MIT.
+    review_status: source-reviewed-license-checked
+  - id: instagram-agent-skill
+    repository: https://github.com/Jakeschincariol/instagram-agent-skill
+    license: MIT
+    license_evidence: GitHub repository reports MIT.
+    review_status: source-reviewed-license-checked
+  - id: instagram-skill
+    repository: https://github.com/social-media-skills/instagram-skill
+    license: MIT
+    license_evidence: GitHub repository reports MIT.
+    review_status: source-reviewed-license-checked
+  - id: claude-god-mode
+    repository: https://github.com/Itachi-1824/claude-god-mode
+    license: MIT
+    license_evidence: GitHub repository reports MIT.
+    review_status: source-reviewed-license-conditions
+    notes: Large token-savings claims are unverified; audit hooks, dependencies, global config changes and installer before considering.
+
 skills:
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
   - id: ecc.skill-react-patterns
@@ -272,3 +346,146 @@ skills:
     category: code-review
     status: candidate
     priority: medium
+
+  # Candidates discovered from Instagram AI collection and public upstream research.
+  # Catalog entries only. None are approved for installation or activation.
+  - id: anthropic.frontend-design
+    source: anthropic-skills
+    upstream_id: frontend-design
+    category: design
+    status: candidate
+    priority: high
+    compatible_agents_claimed: [claude-code]
+    value: Distinctive visual direction and non-generic frontend implementation guidance; textual guidance, not objective visual QA.
+    overlap: ecc.skill-frontend-design-direction; uipro.design
+    evidence: README and SKILL.md reviewed; Codex/OpenCode compatibility and exact revision remain to verify.
+  - id: impeccable.design-workflows
+    source: impeccable
+    upstream_id: impeccable
+    category: design
+    status: candidate
+    priority: high
+    compatible_agents_claimed: [codex-cli, claude-code, cursor, github-copilot, opencode]
+    value: Design vocabulary and workflows for critique, audit and polish; active releases.
+    evidence: README, release history and install docs reviewed; verify hooks in isolated Codex/OpenCode workspace.
+  - id: hallmark.design-lint
+    source: hallmark
+    upstream_id: hallmark
+    category: design
+    status: candidate
+    priority: high
+    compatible_agents_claimed: [codex-cli, claude-code, cursor, opencode]
+    value: Design workflow with rendered lint option; useful for measurable checks but not a substitute for visual acceptance.
+    overlap: impeccable.design-workflows; anthropic.frontend-design
+    evidence: README, installation and lint instructions reviewed; test RTL and responsive false positives.
+  - id: unslop.redesign
+    source: unslop
+    upstream_id: unslop
+    category: design
+    status: candidate-license-conditions
+    priority: medium
+    compatible_agents_claimed: [codex-cli, claude-code, google-antigravity]
+    value: Audits generic AI UI cues, proposes product-specific direction, then applies staged refinements.
+    license_note: CC-BY-4.0; attribution required.
+    overlap: hallmark.design-lint; impeccable.design-workflows
+    evidence: README and license reviewed; evaluate design judgments against project-specific criteria.
+  - id: google-stitch.extract-design-md
+    source: google-stitch-skills
+    upstream_id: extract-design-md
+    category: design
+    status: candidate-source-review-required
+    priority: medium
+    compatible_agents_claimed: [codex-cli, claude-code]
+    value: Extracts tokens and patterns from frontend source into DESIGN.md without rendering the application.
+    limitation: Source extraction does not replace visual validation.
+    evidence: Upstream SKILL.md reviewed; inspect license and verify agent compatibility.
+  - id: microsoft.playwright-cli
+    source: microsoft-playwright-cli
+    upstream_id: playwright-cli
+    category: testing
+    status: candidate
+    priority: high
+    compatible_agents_claimed: [claude-code, github-copilot, other-coding-agents]
+    value: Browser automation CLI and skills for token-conscious agent checks; supports real interactions and screenshots.
+    requirements: [node>=20, browser-runtime]
+    evidence: Official Playwright docs and GitHub LICENSE reviewed; benchmark with rendered artifacts.
+  - id: skillui.extract-design-system
+    source: skillui
+    upstream_id: skillui
+    category: design
+    status: candidate-provenance-review-required
+    priority: low
+    compatible_agents_claimed: [claude-code]
+    value: Claims static and optional browser-based extraction of design tokens and component patterns from sites and repositories.
+    risk_note: Low GitHub adoption and fork lineage; verify npm publisher and source authenticity.
+    evidence: README, npm metadata and repository metadata reviewed.
+  - id: supabase.agent-plugin
+    source: supabase-plugin
+    upstream_id: supabase-plugin
+    category: integrations
+    status: candidate-source-review-required
+    priority: medium
+    compatible_agents_claimed: [codex-cli, claude-code, cursor, github-copilot, antigravity]
+    value: Official Supabase MCP plus Supabase/Postgres guidance for agents working on Supabase projects.
+    limitation: Requires a Supabase project and explicit authorization.
+    evidence: Supabase docs and plugin README reviewed; inspect license and permissions.
+  - id: upstash.context7
+    source: context7
+    upstream_id: context7
+    category: development
+    status: candidate
+    priority: high
+    compatible_agents_claimed: [codex-cli, claude-code, cursor, opencode, github-copilot]
+    value: Retrieves version-aware upstream documentation via CLI/Skill or MCP.
+    limitation: Hosted service with rate-limit/API-key considerations; retrieved source text remains untrusted.
+    evidence: README, official docs and manifest reviewed.
+  - id: anilmatcha.youtube-shorts-generator
+    source: youtube-shorts-generator
+    upstream_id: AI-Youtube-Shorts-Generator
+    category: content-creation
+    status: candidate-cross-domain
+    priority: low
+    compatible_agents_claimed: [claude-code]
+    value: Finds highlights in long YouTube videos, transcribes and produces vertical clips.
+    limitation: Outside the initial software-development scope; downstream APIs and compute costs need evaluation.
+    evidence: GitHub README, MIT license and repository metadata reviewed.
+  - id: jakeschincariol.instagram-agent-skill
+    source: instagram-agent-skill
+    upstream_id: instagram-agent-skill
+    category: content-creation
+    status: candidate-cross-domain
+    priority: low
+    compatible_agents_claimed: [claude-code]
+    value: Content planning and drafting workflows; repository states that it does not publish posts.
+    limitation: Outside the initial development MVP; validate language bias before recommending for Persian.
+    evidence: GitHub README and MIT license reviewed.
+  - id: social-media-skills.instagram-skill
+    source: instagram-skill
+    upstream_id: instagram-skill
+    category: content-creation
+    status: candidate-cross-domain
+    priority: low
+    compatible_agents_claimed: [codex-cli, claude-code, cursor, openclaw]
+    value: Local-first content creation, checks and previews for Instagram assets.
+    limitation: Outside initial MVP; inspect scheduling/publishing side effects and credential handling.
+    evidence: GitHub README and MIT license reviewed.
+  - id: ferdinandobons.startup-validation
+    source: startup-skill
+    upstream_id: startup-design; startup-competitors; startup-positioning; startup-pitch
+    category: product
+    status: candidate-cross-domain
+    priority: low
+    compatible_agents_claimed: [claude-code, codex-cli, opencode]
+    value: Startup validation, competitor intelligence, positioning and planning skills.
+    limitation: Outside initial development MVP; evaluate research freshness and factual accuracy.
+    evidence: README, install methods, MIT license and repository metadata reviewed.
+  - id: itachi.claude-god-mode
+    source: claude-god-mode
+    upstream_id: claude-god-mode
+    category: agent-operations
+    status: candidate-risk-review-required
+    priority: low
+    compatible_agents_claimed: [claude-code]
+    value: Bundles agents, hooks, MCP configuration and context/token compression suggestions.
+    risk_note: Very large token savings claims are unverified and repo adoption is low; inspect installer, dependencies, hooks and global configuration changes.
+    evidence: README, install instructions and GitHub metadata reviewed; claims not independently tested.
