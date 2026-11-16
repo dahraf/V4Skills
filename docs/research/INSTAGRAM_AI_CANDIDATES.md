@@ -41,3 +41,11 @@ This note records candidates discovered from the user's saved Instagram AI colle
 Use a fixed UI brief and baseline. Compare design guidance (Anthropic Frontend Design, Impeccable, Hallmark, Unslop) separately from checks (Playwright CLI, accessibility rules). Record agent/version, source commit, task, render screenshots at desktop/tablet/mobile including RTL, accessibility findings, task completion, defects, human review, rework and token/runtime cost. Avoid combining overlapping skills in a single run until each has a baseline; then evaluate composition and conflicts.
 
 This catalog proposal is not an install or global activation request. Only entries promoted to `approved` with an immutable revision, license review and security review become eligible for installation under the existing V4Skills policy.
+
+## Leads that could not be identified from the available Instagram posts
+
+- The reel promising “eight open-source tools” did not expose the names or links in its caption; no reliable eight-item list can be attributed to it yet.
+- The “21 design websites” PDF was offered through comments/DM; the PDF and site list were not available in the visible post.
+- Posts for a free LLM API, a Claude-limit replacement, SEO, a generic “design website” resource, and an Instagram productivity skill did not provide a stable repository/product link in the visible caption.
+- “Claude God Mode” was a reel title only. A public GitHub repository with that name was found independently, but the available evidence does not prove that it is the exact resource shown in the reel. Its catalog entry is therefore a low-priority name-match lead and must not be treated as an attribution or recommendation.
+- The neighboring “startup” reel’s actual source skill was identified as ferdinandobons/startup-skill from repository search, but the post itself only requests a comment to send the link; attribution should be reconfirmed from the creator’s link before claiming it was the reel’s exact source.
