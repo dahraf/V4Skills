@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "codex",
+  "name": "Codex",
+  "skill_file": "SKILL.md",
+  "user_dir": "~/.agents/skills",
+  "project_dir": ".agents/skills",
+  "also_discovers": [],
+  "notes": "Reads user-level skills from $HOME/.agents/skills and repository skills from .agents/skills in the working directory and its ancestors.",
+  "runtime_verified": false
+}

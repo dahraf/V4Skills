@@ -23,4 +23,6 @@ Codex and OpenCode are the first targets. Their global skill paths and precedenc
 
 ## Installation safety
 
-The installer should support dry-run, explicit target selection, backups, conflict detection, and an uninstall manifest. It must not execute third-party scripts by default.
+`scripts/skills.py` implements this: dry run by default, an explicit `--target` or `--agent` for `--apply`, no overwriting, rollback of a partial install, warnings when the same ID exists in another agent's discovery directory, and a per-target `.v4skills-install.json` receipt that `uninstall` uses. Uninstall refuses to remove a skill whose files were edited or added to, so no backup copy is needed. It never executes third-party scripts.
+
+Adapters are JSON files in `adapters/` that record each agent's user and project skill directories.

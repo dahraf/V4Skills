@@ -3,7 +3,7 @@ version: 0.1.0
 status: pilot-proposal
 description: Task-scoped reusable capabilities for validating the V4Skills feedback loop in V4Hub.
 agents:
-  supported_targets: [codex, opencode]
+  supported_targets: [codex, opencode, claude-code]
   verified_in_this_pilot: [opencode]
 baseline:
   source_managed_elsewhere:

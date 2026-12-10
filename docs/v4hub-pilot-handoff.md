@@ -2,6 +2,19 @@
 
 Last reviewed: 2026-11-13
 
+## Checkpoint — 2026-12-10
+
+- The installer now has `list`, `verify`, `install` and `uninstall`, with
+  adapters for Codex, OpenCode and Claude Code. Install/uninstall automation is
+  done; runtime discovery in Codex and Claude Code is still unverified.
+- The four original skills are registered in `registry/catalog.yaml` and
+  cross-checked against the lockfile by `verify`.
+- V4Hub is now also worked on with Claude Code. It keeps `find-skills` in
+  `.agents/skills` and `v4-design` in `.claude/skills`, and does not yet consume
+  a pinned V4Skills version.
+- Still open: repository license (owner decision), a CI workflow (adds Actions
+  minutes), and the conflicted draft PR #3 (free source intake research).
+
 ## Follow-up in a separate Codex environment — 2026-11-15
 
 - GitHub access to `dahraf/V4Skills` and `dahraf/V4Hub` was verified, but the
@@ -32,7 +45,7 @@ Last reviewed: 2026-11-13
 - Current V4Hub worktree state, including dirty changes and active worktrees.
 - A V4Hub-side reference to a released V4Skills version.
 - Full source/script/license audit for all candidates.
-- Installation/update/uninstall automation.
+- Installation/update/uninstall automation (done 2026-12-10; update = uninstall then install).
 
 ## Immediate next actions
 

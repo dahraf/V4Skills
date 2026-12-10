@@ -1,4 +1,4 @@
-# Agent compatibility: Codex and OpenCode
+# Agent compatibility: Codex, OpenCode and Claude Code
 
 This document records the first verified runtime targets. Paths are based on current official documentation and must be rechecked when agent versions change.
 
@@ -36,6 +36,16 @@ A later source with the same skill ID can override an earlier one. Avoid duplica
 ## Codex discovery
 
 Codex reads user-level skills from `$HOME/.agents/skills` and repository-level skills from `.agents/skills` in the working directory and its repository ancestry. Keep personal reusable skills in the user-level directory; keep project-specific skills in the repository.
+
+## Claude Code discovery
+
+Claude Code reads user-level skills from `~/.claude/skills/<skill-id>/SKILL.md`
+and project skills from `.claude/skills` in the repository. It does not read
+`~/.agents/skills`, so it needs its own copy (`--agent claude-code`). V4Hub
+already keeps its project skill `v4-design` in `.claude/skills`. Runtime
+discovery of a V4Skills-installed skill in Claude Code is not yet recorded.
+
+The machine-readable paths for all three agents are in `adapters/`.
 
 ## Installer requirements
 

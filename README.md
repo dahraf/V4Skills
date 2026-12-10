@@ -23,26 +23,56 @@ V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bul
 
 ## Repository status
 
-This repository is in its bootstrap phase. The initial scope is a reliable shared library for **Codex and OpenCode**, followed by adapters for other agents after compatibility is verified.
+The library works end to end for the original pilot skills: they are pinned in
+the lockfile, listed in the registry, checked by `verify`, and can be installed
+and removed for **Codex, OpenCode and Claude Code**. Third-party skills are still
+catalogued only; none is approved or redistributed.
 
 No skill should be considered approved for global installation merely because it appears in a registry proposal. Only entries marked `approved` in the registry and pinned in the lockfile are eligible.
 
 The original skills in the V4Hub pilot lockfile are **pilot-only**, not approved
-global releases. The pilot installer defaults to a dry run; applying it requires
-an explicit destination and never overwrites an existing skill. Test in an
-isolated project directory before enabling anything in an agent runtime.
+global releases. Test in an isolated project directory before enabling anything
+in an agent runtime.
 
-## Planned structure
+## Using the installer
+
+`scripts/skills.py` needs only Python 3.10+ (PyYAML is optional and enables the
+registry cross-check). It never downloads or runs skill code, and `install` and
+`uninstall` are dry runs until you pass `--apply` with `--target` or `--agent`.
+
+```sh
+python3 scripts/skills.py list                       # lockfile skills and their hash state
+python3 scripts/skills.py verify                     # lockfile, frontmatter, adapters, registry
+python3 scripts/skills.py install --agent claude-code                      # preview ~/.claude/skills
+python3 scripts/skills.py install --agent codex --project ../V4Hub --apply # V4Hub/.agents/skills
+python3 scripts/skills.py install --target ~/.agents/skills --skill v4-ui-audit --apply
+python3 scripts/skills.py uninstall --agent claude-code --apply
+```
+
+- Install refuses to overwrite an existing skill directory and rolls back a
+  partial install. It warns when the same skill ID already exists in another
+  agent's discovery directory.
+- Each target gets a `.v4skills-install.json` receipt. Uninstall removes only
+  skills listed there, and only while their `SKILL.md` is unchanged and alone in
+  its directory, so local edits are never deleted.
+- `~/.agents/skills` (the default) serves Codex and OpenCode with one copy.
+  Claude Code needs its own copy in `~/.claude/skills` or a project's
+  `.claude/skills`. See [adapters/](adapters/README.md).
+
+## Structure
 
 ```text
-registry/       Catalogs and machine-readable skill metadata
-skills/         Original V4Skills skills and reviewed portable adaptations
+registry/       Catalog of sources and skills with review status
+skills/         Original V4Skills skills
 packs/          Curated bundles for common engineering workflows
-adapters/       Agent-specific installation and compatibility logic
-manifests/      Lockfiles, source records, and license inventory
-scripts/        Audit, install, update, and verification utilities
-docs/           Policies, architecture, and contributor guidance
+adapters/       Per-agent discovery paths (Codex, OpenCode, Claude Code)
+manifests/      Lockfile with SHA-256 pins
+scripts/        Installer and verification (scripts/skills.py)
+tests/          Installer, uninstall and verification tests
+docs/           Policies, architecture, research and handoff notes
 ```
+
+Run the tests with `python3 -m unittest discover -s tests`.
 
 ## Lifecycle
 
@@ -59,7 +89,7 @@ docs/           Policies, architecture, and contributor guidance
 - Bootstrap the repository and governance.
 - Inventory existing ECC and UI/UX Pro Max skills before importing or copying anything.
 - Build a shared registry and lockfile.
-- Support Codex and OpenCode first.
+- Support Codex, OpenCode and Claude Code.
 - Keep third-party skills' licenses and notices alongside the imported material.
 
 ## Security
