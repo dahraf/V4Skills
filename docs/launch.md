@@ -66,7 +66,7 @@ Checked on 2026-12-10. Read each list's CONTRIBUTING again right before submitti
 | [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | Directory | Check its README | Broader agent list. |
 | [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | Skill for Codex | Check its README | Only if the Codex adapter is the angle. |
 
-Suggested order: glama.ai listing, then awesome-mcp-servers, then awesome-claude-code. Wait with
+Suggested order: glama.ai listing (done 2026-12-10: https://glama.ai/mcp/servers/dahraf/V4Skills, badge in README), then awesome-mcp-servers, then awesome-claude-code. Wait with
 the skill-only lists until the project has visible use (stars, issues, forks).
 
 Other channels the owner can use: a Show HN post, r/ClaudeAI and r/mcp, and Persian developer
