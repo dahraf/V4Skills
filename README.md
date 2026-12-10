@@ -135,4 +135,11 @@ Treat skill content as executable guidance and potentially untrusted input. Revi
 
 V4Skills original code, documentation, and original skills will receive an explicit repository license before public release. Third-party skills remain under their respective upstream licenses; see [docs/licensing-policy.md](docs/licensing-policy.md).
 
-**The current repository is private and not yet a public release.**
+The repository is public. Until a license file is added, the original code and skills carry no open-source grant.
+
+## Contributors
+
+- **Farhad** ([@dahraf](https://github.com/dahraf)): owner and maintainer.
+- **Claude** (Anthropic's AI model, through Claude Code): co-author of the installer, adapters, discovery index, taxonomy and tests. Its commits carry a `Co-Authored-By: Claude` trailer.
+
+Upstream skill and tool authors keep full credit for their own work; V4Skills only links to it.

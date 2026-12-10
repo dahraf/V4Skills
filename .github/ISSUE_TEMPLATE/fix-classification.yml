@@ -1,0 +1,16 @@
+name: Fix a listing
+description: Report a wrong kind, category or tag, a dead or off-topic entry, or a harmful resource
+labels: ["type:correction", "status:needs-triage"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource (owner/repo)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong and what should it be?
+    validations:
+      required: true
