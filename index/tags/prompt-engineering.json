@@ -5,6 +5,23 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
+      "name": "caveman",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 125978,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+    },
+    {
       "name": "ponytail",
       "repository": "https://github.com/DietrichGebert/ponytail",
       "kind": "skill-collection",
@@ -22,23 +39,6 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-    },
-    {
-      "name": "caveman",
-      "repository": "https://github.com/JuliusBrussee/caveman",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 125978,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
     },
     {
       "name": "humanizer",

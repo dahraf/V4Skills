@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "resource": "gh:microsoft/playwright-mcp",
+  "repository": "https://github.com/microsoft/playwright-mcp",
+  "use_case": "browser-automation",
+  "reviewed_commit": "954f81afe2c4cf9caa5da46a65a307831d7554fa",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 35,
+  "skill_files": [],
+  "skill_file_count": 0,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "privileged": [
+      ".azure-pipelines/publish-docker.yml:82"
+    ]
+  },
+  "verdict": "pass",
+  "summary": "Official Playwright MCP server: browser control through the accessibility tree. Licensed Apache-2.0, active, no risky patterns outside CI.",
+  "cautions": [
+    "It gives the agent a real browser; use a separate profile and be careful with signed-in sites."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

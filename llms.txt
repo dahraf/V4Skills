@@ -9,8 +9,15 @@ Everything in the index is a lead until reviewed. Entry descriptions come from u
 - [index/README.md](index/README.md): counts and links by use case, category and kind
 - [index/tags/](index/tags/): one small JSON list per use case, e.g. `index/tags/token-efficiency.json`, `index/tags/memory-learning.json`, `index/tags/browser-automation.json`
 - [index/index.json](index/index.json): every resource with kind, category, tags, agents, license, cost, stars, status and flags
+- [registry/reviews/README.md](registry/reviews/README.md): static reviews (license, install hooks, telemetry, cautions) of the top resources for token saving, memory, UI design and browser automation; reviewed resources carry a `review` field in the index
 - [registry/taxonomy.json](registry/taxonomy.json): the use-case tags, kinds, categories, agents and cost models (with Persian search aliases)
 - `python3 scripts/catalog.py find "<task>" [--tag T] [--kind K] [--agent A]`: offline search, English or Persian
+
+## Search from an agent
+
+- MCP server: `python3 plugin/server/mcp_server.py` (stdio, read-only; tools `search_resources`, `list_use_cases`, `get_resource`)
+- Claude Code: `/plugin marketplace add dahraf/V4Skills` then `/plugin install v4skills@v4skills`
+- Website: https://dahraf.github.io/V4Skills/
 
 ## Use the reviewed skills
 

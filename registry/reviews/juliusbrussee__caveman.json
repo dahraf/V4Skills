@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "resource": "gh:juliusbrussee/caveman",
+  "repository": "https://github.com/JuliusBrussee/caveman",
+  "use_case": "token-efficiency",
+  "reviewed_commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+  "commit_date": "2026-12-08",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 1501,
+  "skill_files": [
+    "plugins/caveman/skills/caveman",
+    "plugins/caveman/skills/cavecrew",
+    "plugins/caveman/skills/megacave",
+    "plugins/caveman/skills/caveman-compress",
+    "plugins/caveman/skills/ultracave",
+    "plugins/caveman/skills/caveman-stats",
+    "skills/caveman-commit",
+    "skills/caveman-manage",
+    "skills/caveman",
+    "skills/cavecrew",
+    "skills/megacave",
+    "skills/caveman-discover",
+    "skills/caveman-evidence-review",
+    "skills/caveman-compress",
+    "skills/caveman-explore",
+    "skills/verify-and-stop",
+    "skills/safe-refactor",
+    "skills/ultracave",
+    "skills/investigate-first",
+    "skills/caveman-help"
+  ],
+  "skill_file_count": 28,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "INSTALL.md:12",
+      "README.md:174",
+      "install.sh:8",
+      "agents/agents.json:156",
+      "installer/install.js:11"
+    ],
+    "telemetry": [
+      "pnpm-lock.yaml:360",
+      "agents/reserved-verbs.json:52",
+      "supabase/config.toml:5",
+      "engine/detect_test.go:31",
+      "proxy/doc.go:9"
+    ],
+    "agent_config_write": [
+      "agents/agents.json:70",
+      "installer/install.js:649",
+      "mcp/codemode/stdio_js_builtin_test.go:575",
+      "mcp/codemode/stdio_upstream.go:492",
+      "proxy/internal/gateway/codex_native_route_test.go:12"
+    ],
+    "privileged": [
+      "evals/prompts/fidelity.json:428",
+      ".github/workflows/release-packages.yml:208",
+      ".github/workflows/release-binaries.yml:107",
+      ".github/workflows/engine-ci.yml:124"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Prompt-style skills that make agents answer tersely, plus a CLI and MCP tools. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "The CLI sends usage statistics by default (no prompts or code, per its README). Turn off with `caveman telemetry off` or `DO_NOT_TRACK=1`.",
+    "The one-line installer pipes a script to the shell and edits agent config files. Read install.sh first, or copy only the skill files you want."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

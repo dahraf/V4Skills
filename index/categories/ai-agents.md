@@ -6,7 +6,7 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
-| [graphify](https://github.com/Graphify-Labs/graphify) Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphi… | 159383 | Apache-2.0 | context-retrieval, backend, documentation | discovered |
+| [graphify](https://github.com/Graphify-Labs/graphify) Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphi… | 159383 | Apache-2.0 | context-retrieval, backend, documentation | reviewed |
 | [icm-architect](https://github.com/RinDig/icm-architect) Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architectu… | 10828 | MIT |  | discovered |
 | [SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) SwiftUI agent skill for Claude Code, Codex, and other AI tools. | 6740 | MIT |  | discovered |
 | [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) An agent skill that helps make your interface feel better. | 4580 | MIT |  | discovered |
@@ -40,10 +40,10 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 | [superpowers](https://github.com/obra/superpowers) An agentic skills framework & software development methodology that works. | 335848 | MIT | orchestration | reviewed |
 | [ECC](https://github.com/affaan-m/ECC) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first de… | 320673 | MIT | memory-learning, security-audit, web-research | reviewed |
 | [skills](https://github.com/anthropics/skills) Public repository for Agent Skills | 206618 | Apache-2.0 | office-docs, media-generation, ui-ux-design | reviewed |
+| [claude-mem](https://github.com/thedotmack/claude-mem) Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, com… | 122465 | Apache-2.0 | memory-learning | reviewed |
 | [agent-skills](https://github.com/vercel-labs/agent-skills) Vercel's official collection of agent skills | 35765 | MIT |  | reviewed |
 | [ponytail](https://github.com/DietrichGebert/ponytail) Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | 208318 | MIT | prompt-engineering | discovered |
 | [agent-skills](https://github.com/addyosmani/agent-skills) Production-grade engineering skills for AI coding agents. | 123909 | MIT |  | discovered |
-| [claude-mem](https://github.com/thedotmack/claude-mem) Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, com… | 122465 | Apache-2.0 | memory-learning | discovered |
 | [paperclip](https://github.com/paperclipai/paperclip) The open-source app everyone uses to manage agents at work | 120864 | MIT | orchestration | discovered |
 | [open-design](https://github.com/nexu-io/open-design) The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, webs… | 111807 | Apache-2.0 | model-routing | discovered |
 | [archify](https://github.com/tt-a1i/archify) Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architectu… | 107287 | Apache-2.0 | media-generation, context-retrieval, planning | discovered |
@@ -240,7 +240,6 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 | [unslop-ui](https://github.com/felipebasurto/unslop-ui) Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decora… | 1132 | MIT | ui-ux-design, prompt-engineering, writing | discovered |
 | [agent-rules-books](https://github.com/ciembor/agent-rules-books) AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactori… | 3479 | MIT | prompt-engineering, skill-discovery | discovered |
 | [styleseed](https://github.com/bitjaru/styleseed) Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows… | 1091 | MIT | ui-ux-design, token-efficiency | discovered |
-| [Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Cla… | 1076 | MIT | frontend, skill-discovery | discovered |
 | [bug-bounty-hunting-prompts](https://github.com/mdpsec/bug-bounty-hunting-prompts) Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bount… | 1039 | MIT | debugging, prompt-engineering, security-audit | discovered |
 | [easy-agent](https://github.com/ConardLi/easy-agent) Production-ready open source terminal coding agent with readable, layered code: permission rules, OS sandboxi… | 1032 | MIT | prompt-engineering | discovered |
 | [sno-station](https://github.com/sno-ai/sno-station) When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex,… | 1031 | Apache-2.0 | code-review, memory-learning, orchestration | discovered |
@@ -317,6 +316,7 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 | [verilog-generator](https://github.com/Eriemon/verilog-generator) Agent skill for Verilog-2001 RTL generation and FPGA design workflows. | 367 | Apache-2.0 |  | discovered |
 | [claude-code-pro-course](https://github.com/justxor/claude-code-pro-course) Claude Code PRO — полный курс и гайд на русском: CLAUDE.md, settings, skills, subagents, hooks, MCP, плагины,… | 361 | MIT | prompt-engineering | discovered |
 | [LAP](https://github.com/Lap-Platform/LAP) Your agents are guessing at APIs. Give them the actual Agent-Native spec. 1500+ API's Ready To-Use skills, Co… | 347 | Apache-2.0 | backend, planning, token-efficiency | discovered |
+| [Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Cla… | 1076 | MIT | frontend, skill-discovery | discovered |
 | [skilld](https://github.com/skilld-dev/skilld) Open-source, privacy friendly skills.sh alternative for humans and agents. | 339 | MIT | skill-discovery | discovered |
 | [karpathy-skill](https://github.com/alchaincyf/karpathy-skill) Andrej Karpathy的认知操作系统。不是语录合集，是可运行的思维框架。Made with 女娲.skill | 338 | MIT |  | discovered |
 | [feynman-skill](https://github.com/alchaincyf/feynman-skill) 费曼.skill — 理查德·费曼的认知操作系统。由女娲.skill生成。 | 331 | MIT |  | discovered |
@@ -430,9 +430,9 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [headroom](https://github.com/headroomlabs-ai/headroom) Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding age… | 81826 | Apache-2.0 | token-efficiency, context-retrieval, model-routing | reviewed |
 | [servers](https://github.com/modelcontextprotocol/servers) Model Context Protocol Reference Servers | 92713 | ? |  | discovered |
 | [ruflo](https://github.com/ruvnet/ruflo) 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and bu… | 84004 | MIT | context-retrieval, devops-deploy, memory-learning | discovered |
-| [headroom](https://github.com/headroomlabs-ai/headroom) Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding age… | 81826 | Apache-2.0 | token-efficiency, context-retrieval, model-routing | discovered |
 | [nanobot](https://github.com/HKUDS/nanobot) Your lightweight open-source personal agent. | 50674 | MIT | model-routing, orchestration | discovered |
 | [github-mcp-server](https://github.com/github/github-mcp-server) GitHub's official MCP Server | 35116 | MIT |  | discovered |
 | [serena](https://github.com/oraios/serena) A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your a… | 32102 | ? | context-retrieval, writing | discovered |
@@ -645,10 +645,10 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
-| [mem0](https://github.com/mem0ai/mem0) The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists.… | 70302 | Apache-2.0 | memory-learning | discovered |
+| [mem0](https://github.com/mem0ai/mem0) The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists.… | 70302 | Apache-2.0 | memory-learning | reviewed |
+| [letta](https://github.com/letta-ai/letta) Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. | 25701 | Apache-2.0 | memory-learning | reviewed |
 | [openai-agents-python](https://github.com/openai/openai-agents-python) A lightweight, powerful framework for multi-agent workflows | 31137 | MIT | orchestration | discovered |
 | [haystack](https://github.com/deepset-ai/haystack) Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. De… | 27200 | Apache-2.0 | context-retrieval, memory-learning, model-routing | discovered |
-| [letta](https://github.com/letta-ai/letta) Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. | 25701 | Apache-2.0 | memory-learning | discovered |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming | 71612 | MIT | orchestration | discovered |
 | [adk-python](https://github.com/google/adk-python) An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents wit… | 22616 | Apache-2.0 |  | discovered |
 | [omnigent](https://github.com/omnigent-ai/omnigent) Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, a… | 11743 | Apache-2.0 | orchestration | discovered |
@@ -716,13 +716,13 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [rtk](https://github.com/rtk-ai/rtk) CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero depen… | 89392 | Apache-2.0 | token-efficiency, context-retrieval | reviewed |
+| [repomix](https://github.com/yamadashy/repomix) 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for w… | 29795 | MIT | context-retrieval, token-efficiency | reviewed |
 | [ollama](https://github.com/ollama/ollama) Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189838 | MIT | model-routing | discovered |
-| [rtk](https://github.com/rtk-ai/rtk) CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero depen… | 89392 | Apache-2.0 | token-efficiency, context-retrieval | discovered |
 | [litellm](https://github.com/BerriAI/litellm) The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format wi… | 64901 | ? | model-routing | discovered |
 | [mempalace](https://github.com/MemPalace/mempalace) The best-benchmarked open-source AI memory system. And it's free. | 60899 | MIT | memory-learning | discovered |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex c… | 60418 | MIT |  | discovered |
 | [sub2api](https://github.com/Wei-Shaw/sub2api) Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 | 47236 | LGPL-3.0 |  | discovered |
-| [repomix](https://github.com/yamadashy/repomix) 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for w… | 29795 | MIT | context-retrieval, token-efficiency | discovered |
 | [opencodex](https://github.com/lidge-jun/opencodex) Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama… | 18971 | MIT | model-routing | discovered |
 | [gitingest](https://github.com/coderamp-labs/gitingest) Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase | 16298 | MIT | context-retrieval, prompt-engineering | discovered |
 | [ccstatusline](https://github.com/sirmalloc/ccstatusline) 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. | 13766 | MIT |  | discovered |
@@ -761,8 +761,8 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
 | [skills](https://github.com/mattpocock/skills) Skills for Real Engineers. Straight from my .agents directory. | 344181 | MIT |  | reviewed |
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let… | 138541 | MIT | ui-ux-design, token-efficiency | reviewed |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | 147536 | Apache-2.0 | context-retrieval | discovered |
-| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let… | 138541 | MIT | ui-ux-design, token-efficiency | discovered |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) A collection of MCP servers. | 99013 | MIT |  | discovered |
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw… | 54190 | MIT | skill-discovery | discovered |
 | [awesome-copilot](https://github.com/github/awesome-copilot) Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Co… | 42006 | MIT | prompt-engineering | discovered |
@@ -870,9 +870,9 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [caveman](https://github.com/JuliusBrussee/caveman) why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller t… | 125978 | Apache-2.0 | model-routing, prompt-engineering, token-efficiency | reviewed |
 | [open-webui](https://github.com/open-webui/open-webui) User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | 160729 | ? | context-retrieval, model-routing, ui-ux-design | discovered |
 | [cc-switch](https://github.com/farion1231/cc-switch) A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Onl… | 160342 | MIT |  | discovered |
-| [caveman](https://github.com/JuliusBrussee/caveman) why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller t… | 125978 | Apache-2.0 | model-routing, prompt-engineering, token-efficiency | discovered |
 | [t3code](https://github.com/pingdotgg/t3code) The best way to control Claude Code, Codex and more from any computer or phone | 95481 | MIT | orchestration | discovered |
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoi… | 93350 | MIT | model-routing, token-efficiency | discovered |
 | [MiroFish](https://github.com/666ghj/MiroFish) A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 | 88037 | AGPL-3.0 | memory-learning, orchestration, finance | discovered |

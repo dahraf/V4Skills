@@ -487,25 +487,6 @@
       "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming b…"
     },
     {
-      "name": "Skills-Manager",
-      "repository": "https://github.com/jiweiyeah/Skills-Manager",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1076,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via…"
-    },
-    {
       "name": "product-engineering",
       "repository": "https://github.com/phuryn/product-engineering",
       "kind": "skill-collection",
@@ -667,6 +648,25 @@
       ],
       "flags": [],
       "description": "A local detector for AI-writing patterns. Scores every prose file your agent saves. Python standard library only, no network, no model."
+    },
+    {
+      "name": "Skills-Manager",
+      "repository": "https://github.com/jiweiyeah/Skills-Manager",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1076,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via…"
     },
     {
       "name": "skilld",

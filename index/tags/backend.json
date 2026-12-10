@@ -9,7 +9,7 @@
       "repository": "https://github.com/Graphify-Labs/graphify",
       "kind": "skill",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 159383,
       "license": "Apache-2.0",
       "cost": "free-oss",

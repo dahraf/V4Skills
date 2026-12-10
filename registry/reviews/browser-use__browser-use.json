@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "resource": "gh:browser-use/browser-use",
+  "repository": "https://github.com/browser-use/browser-use",
+  "use_case": "browser-automation",
+  "reviewed_commit": "8e6a1c11b8f869f066a8331f6c53975480946aee",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 121,
+  "skill_files": [
+    "skills/open-source",
+    "skills/x402",
+    "skills/qa",
+    "skills/browser-use",
+    "skills/cloud",
+    "skills/remote-browser",
+    "browser_use/skills/browser-use"
+  ],
+  "skill_file_count": 7,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "bin/setup.sh:31",
+      "skills/qa/SKILL.md:50",
+      "skills/cloud/references/quickstart.md:164",
+      "skills/cloud/references/sessions.md:92"
+    ],
+    "telemetry": [
+      "pyproject.toml:33",
+      "browser_use/cli.py:43",
+      "browser_use/legacy.py:34",
+      "browser_use/auth.py:27",
+      "browser_use/config.py:1"
+    ],
+    "privileged": [
+      "browser_use/mcp/cli_mcp.py:332"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Library and CLI that let an LLM agent drive a browser. MIT, large and active.",
+  "cautions": [
+    "Anonymized telemetry is on by default; set `ANONYMIZED_TELEMETRY=false` or run `browser-use telemetry disable`.",
+    "Some skills and docs target the paid cloud service; bin/setup.sh pipes a script to the shell."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

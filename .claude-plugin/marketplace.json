@@ -1,0 +1,12 @@
+{
+  "name": "v4skills",
+  "description": "V4Skills: a classified, safety-first index of agent skills, agents, MCP servers and tools.",
+  "owner": {"name": "Farhad (dahraf)"},
+  "plugins": [
+    {
+      "name": "v4skills",
+      "source": "./plugin",
+      "description": "Search 1,700+ agent skills, coding agents, MCP servers and tools by use case, from inside your agent."
+    }
+  ]
+}

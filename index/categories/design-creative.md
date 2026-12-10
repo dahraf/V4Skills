@@ -20,9 +20,9 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | 162060 | MIT | ui-ux-design, mobile | reviewed |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) Agent skills that give coding agents taste: art direction, reference images and a browser check instead of ge… | 127873 | MIT | ui-ux-design, browser-automation, frontend | reviewed |
 | [impeccable](https://github.com/pbakaus/impeccable) The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, ca… | 124864 | Apache-2.0 | ui-ux-design, frontend, code-review | reviewed |
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | 162060 | MIT | ui-ux-design, mobile | discovered |
-| [taste-skill](https://github.com/Leonxlnx/taste-skill) Agent skills that give coding agents taste: art direction, reference images and a browser check instead of ge… | 127873 | MIT | ui-ux-design, browser-automation, frontend | discovered |
 | [hyperframes](https://github.com/heygen-com/hyperframes) Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or… | 98241 | Apache-2.0 | media-generation | discovered |
 | [anatomy](https://github.com/wheresryan22/anatomy) An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex… | 31072 | MIT | media-generation | discovered |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe ca… | 26260 | Apache-2.0 | media-generation | discovered |

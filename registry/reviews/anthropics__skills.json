@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "resource": "gh:anthropics/skills",
+  "repository": "https://github.com/anthropics/skills",
+  "use_case": "ui-ux-design",
+  "reviewed_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "commit_date": "2026-12-04",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": null,
+  "files_inspected": 462,
+  "skill_files": [
+    "template",
+    "skills/canvas-design",
+    "skills/slack-gif-creator",
+    "skills/academy-guide",
+    "skills/web-artifacts-builder",
+    "skills/mcp-builder",
+    "skills/discernment-nudge",
+    "skills/skill-creator",
+    "skills/algorithmic-art",
+    "skills/webapp-testing",
+    "skills/internal-comms",
+    "skills/brand-guidelines",
+    "skills/claude-api",
+    "skills/docx",
+    "skills/theme-factory",
+    "skills/frontend-design",
+    "skills/xlsx",
+    "skills/doc-coauthoring",
+    "skills/pptx",
+    "skills/pdf"
+  ],
+  "skill_file_count": 20,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "skills/claude-api/shared/managed-agents-onboarding-from-url.md:32"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Anthropic's public skills (documents, design, testing and more). Active and well maintained.",
+  "cautions": [
+    "There is no single root license: each skill carries its own. Some document skills are source-available, not open source.",
+    "One reference file shows a curl-to-shell example for an onboarding flow; do not run it blindly."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

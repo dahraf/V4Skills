@@ -9,7 +9,7 @@
       "repository": "https://github.com/VoltAgent/awesome-design-md",
       "kind": "directory",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 138541,
       "license": "MIT",
       "cost": "free-oss",
@@ -24,7 +24,7 @@
       "repository": "https://github.com/JuliusBrussee/caveman",
       "kind": "agent-app",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 125978,
       "license": "Apache-2.0",
       "cost": "free-oss",
@@ -35,6 +35,53 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+    },
+    {
+      "name": "rtk",
+      "repository": "https://github.com/rtk-ai/rtk",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 89392,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+    },
+    {
+      "name": "headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 81826,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
+    },
+    {
+      "name": "repomix",
+      "repository": "https://github.com/yamadashy/repomix",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 29795,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…"
     },
     {
       "name": "OmniRoute",
@@ -56,38 +103,6 @@
       "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching,…"
     },
     {
-      "name": "rtk",
-      "repository": "https://github.com/rtk-ai/rtk",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 89392,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
-    },
-    {
-      "name": "headroom",
-      "repository": "https://github.com/headroomlabs-ai/headroom",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 81826,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "cursor",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
-    },
-    {
       "name": "context-mode",
       "repository": "https://github.com/mksglu/context-mode",
       "kind": "coding-agent",
@@ -105,7 +120,8 @@
         "github-copilot"
       ],
       "flags": [
-        "no-license: reference only"
+        "no-license: reference only",
+        "review-caution: read the review cautions before use"
       ],
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…"
     },
@@ -127,21 +143,6 @@
       ],
       "flags": [],
       "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40%…"
-    },
-    {
-      "name": "repomix",
-      "repository": "https://github.com/yamadashy/repomix",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 29795,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…"
     },
     {
       "name": "img2threejs",

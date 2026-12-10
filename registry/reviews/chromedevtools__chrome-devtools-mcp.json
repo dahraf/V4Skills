@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "resource": "gh:chromedevtools/chrome-devtools-mcp",
+  "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "use_case": "browser-automation",
+  "reviewed_commit": "6bf1ebcb7358946483ab3c295fc0a9193c2ef1a5",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 267,
+  "skill_files": [
+    "skills/inspect-in-devtools",
+    "skills/a11y-debugging",
+    "skills/chrome-devtools-cli",
+    "skills/memory-leak-debugging",
+    "skills/cookie-debugging",
+    "skills/chrome-devtools",
+    "skills/debug-optimize-lcp",
+    "skills/troubleshooting"
+  ],
+  "skill_file_count": 8,
+  "mcp_server_code": true,
+  "install_hooks": [
+    "package.json: prepare: node scripts/prepare.ts"
+  ],
+  "committed_binaries": [],
+  "findings": {
+    "telemetry": [
+      "src/index.ts:22",
+      "src/ToolHandler.ts:16",
+      "scripts/update_metrics.ts:12",
+      "scripts/profile/footprint_mcp.ts:13",
+      "src/telemetry/flagUtils.ts:27"
+    ],
+    "privileged": [
+      ".github/workflows/test-memory-leaks.yml:44",
+      ".github/workflows/run-tests.yml:57"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Official Chrome DevTools MCP server for debugging and performance traces. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "Usage statistics are sent to Google by default; opt out with `--no-usage-statistics`.",
+    "It controls a real Chrome; use a separate profile."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

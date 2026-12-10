@@ -5,26 +5,11 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
-      "name": "impeccable",
-      "repository": "https://github.com/pbakaus/impeccable",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "reviewed",
-      "stars": 124864,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
       "name": "taste-skill",
       "repository": "https://github.com/Leonxlnx/taste-skill",
       "kind": "skill-collection",
       "category": "design-creative",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 127873,
       "license": "MIT",
       "cost": "free-oss",
@@ -38,6 +23,21 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+    },
+    {
+      "name": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "reviewed",
+      "stars": 124864,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
       "name": "RuView",

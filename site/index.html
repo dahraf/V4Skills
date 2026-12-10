@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V4Skills: find agent skills, agents and MCP servers</title>
+<meta name="description" content="Search 1,700+ agent skills, free coding agents, MCP servers and tools by what you want to do. English and Persian.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28"><span>V4Skills</span></a>
+  <nav class="top-links">
+    <button type="button" id="lang" class="link-button" data-i18n="switchLang">فارسی</button>
+    <a href="https://github.com/dahraf/V4Skills" data-i18n="github">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 data-i18n="title">What should your agent be able to do?</h1>
+    <p class="lede" data-i18n="lede">Search agent skills, free coding agents, MCP servers and tools by the job you need done.</p>
+    <form class="search" role="search" id="search-form">
+      <label for="q" class="visually-hidden" data-i18n="searchLabel">Search</label>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="placeholder" placeholder="cut token usage, remember past sessions, test my UI…">
+    </form>
+    <div class="uses" id="uses" aria-label="Use cases"></div>
+    <div class="filters">
+      <label><span data-i18n="kind">Kind</span> <select id="kind"><option value="" data-i18n="any">Any</option></select></label>
+      <label><span data-i18n="agent">Works with</span> <select id="agent"><option value="" data-i18n="any">Any</option></select></label>
+      <label class="check"><input type="checkbox" id="reviewed"> <span data-i18n="reviewedOnly">Reviewed only</span></label>
+    </div>
+  </section>
+
+  <section class="results-wrap" aria-live="polite">
+    <p class="count" id="count"></p>
+    <ol class="results" id="results"></ol>
+    <button type="button" class="more" id="more" hidden data-i18n="more">Show more</button>
+  </section>
+
+  <section class="use-it">
+    <h2 data-i18n="useTitle">Use it from your agent</h2>
+    <div class="ways">
+      <div>
+        <h3 data-i18n="wayPlugin">Claude Code plugin</h3>
+        <pre><code>/plugin marketplace add dahraf/V4Skills
+/plugin install v4skills@v4skills</code></pre>
+      </div>
+      <div>
+        <h3 data-i18n="wayMcp">Any MCP client</h3>
+        <pre><code>git clone https://github.com/dahraf/V4Skills
+python3 V4Skills/plugin/server/mcp_server.py</code></pre>
+      </div>
+      <div>
+        <h3 data-i18n="wayFile">Plain files</h3>
+        <p data-i18n="wayFileText">Agents can read llms.txt, or one small JSON list per use case in index/tags/.</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="notice" data-i18n="notice">Listed is not endorsed. “Discovered” means found on GitHub and not yet reviewed. Stars measure popularity, not quality or safety. Descriptions come from each project. Check the source and license before you install anything.</p>
+</main>
+
+<footer class="foot">
+  <span data-i18n="foot">MIT licensed. Suggest a resource or fix a listing on GitHub.</span>
+  <span id="updated"></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "resource": "gh:mem0ai/mem0",
+  "repository": "https://github.com/mem0ai/mem0",
+  "use_case": "memory-learning",
+  "reviewed_commit": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
+  "commit_date": "2026-12-08",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 963,
+  "skill_files": [
+    "integrations/openclaw/skills/memory-triage",
+    "integrations/kimi-plugin/skills/remember",
+    "integrations/kimi-plugin/skills/resume",
+    "integrations/kimi-plugin/skills/pause",
+    "integrations/kimi-plugin/skills/search",
+    "integrations/kimi-plugin/skills/forget",
+    "integrations/kimi-plugin/skills/status",
+    "integrations/antigravity-plugin/skills/remember",
+    "integrations/antigravity-plugin/skills/resume",
+    "integrations/antigravity-plugin/skills/pause",
+    "integrations/antigravity-plugin/skills/search",
+    "integrations/antigravity-plugin/skills/forget",
+    "integrations/antigravity-plugin/skills/status",
+    "integrations/opencode-plugin/opencode-skills/mem0-remember",
+    "integrations/opencode-plugin/opencode-skills/mem0-status",
+    "integrations/opencode-plugin/opencode-skills/mem0-scope",
+    "integrations/opencode-plugin/opencode-skills/mem0-tour",
+    "integrations/opencode-plugin/opencode-skills/mem0-forget",
+    "integrations/opencode-plugin/opencode-skills/mem0-context-loader",
+    "integrations/opencode-plugin/opencode-skills/mem0-search"
+  ],
+  "skill_file_count": 56,
+  "mcp_server_code": true,
+  "install_hooks": [
+    "mem0-ts/src/oss/package.json: prepare: npm run build"
+  ],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "integrations/hermes-plugin-mem0/_setup.py:363",
+      "skills/mem0-oss-to-platform/references/gotchas.md:14"
+    ],
+    "telemetry": [
+      "pyproject.toml:21",
+      "server/main.py:7",
+      "server/telemetry.py:1",
+      "scripts/oss-to-platform-migrate.sh:31",
+      "mem0/client/main.py:31"
+    ],
+    "agent_config_write": [
+      "cli/python/src/mem0_cli/plugin_sync.py:18",
+      "cli/node/src/plugin-sync.ts:17"
+    ],
+    "privileged": [
+      "integrations/openclaw/Makefile:45",
+      ".github/workflows/ci.yml:87"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Memory layer for agents (library, server, MCP and skills). Licensed Apache-2.0, large and active.",
+  "cautions": [
+    "Telemetry is on by default; set `MEM0_TELEMETRY=False`.",
+    "The hosted platform is optional and paid; the open-source mode runs locally with your own model keys."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

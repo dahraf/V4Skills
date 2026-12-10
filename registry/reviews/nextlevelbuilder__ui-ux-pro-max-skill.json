@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "resource": "gh:nextlevelbuilder/ui-ux-pro-max-skill",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "use_case": "ui-ux-design",
+  "reviewed_commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 607,
+  "skill_files": [
+    ".claude/skills/banner-design",
+    ".claude/skills/design-system",
+    ".claude/skills/brand",
+    ".claude/skills/design",
+    ".claude/skills/slides",
+    ".claude/skills/ui-ux-pro-max",
+    ".claude/skills/ui-styling",
+    "cli/assets/skills/banner-design",
+    "cli/assets/skills/design-system",
+    "cli/assets/skills/brand",
+    "cli/assets/skills/design",
+    "cli/assets/skills/slides",
+    "cli/assets/skills/ui-styling"
+  ],
+  "skill_file_count": 13,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "agent_config_write": [
+      ".gitignore:51",
+      "stack/.gitignore:14"
+    ]
+  },
+  "verdict": "pass",
+  "summary": "Design-intelligence skill for UI/UX work: styles, palettes and patterns as data plus a search script. MIT, active, no risky patterns found.",
+  "cautions": [],
+  "reviewer": "Claude (AI), static review"
+}

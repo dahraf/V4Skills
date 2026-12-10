@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "resource": "gh:graphify-labs/graphify",
+  "repository": "https://github.com/Graphify-Labs/graphify",
+  "use_case": "memory-learning",
+  "reviewed_commit": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 513,
+  "skill_files": [
+    "skills/graphify"
+  ],
+  "skill_file_count": 1,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "README.md:194"
+    ],
+    "telemetry": [
+      "graphify/querylog.py:20",
+      "worked/rsl-siege-manager/manifest.json:66"
+    ],
+    "agent_config_write": [
+      "graphify/install.py:2433"
+    ],
+    "privileged": [
+      "graphify/cli.py:1364"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Builds a knowledge graph of a codebase for agents, with an MCP server. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "Its installer writes agent configuration files; read what it changes.",
+    "It keeps a local query log."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

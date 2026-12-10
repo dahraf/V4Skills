@@ -22,26 +22,11 @@
       "description": "Public repository for Agent Skills"
     },
     {
-      "name": "impeccable",
-      "repository": "https://github.com/pbakaus/impeccable",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "reviewed",
-      "stars": 124864,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
       "name": "ui-ux-pro-max-skill",
       "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "kind": "skill-collection",
       "category": "design-creative",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 162060,
       "license": "MIT",
       "cost": "free-oss",
@@ -56,6 +41,56 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "name": "awesome-design-md",
+      "repository": "https://github.com/VoltAgent/awesome-design-md",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 138541,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "name": "taste-skill",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "reviewed",
+      "stars": 127873,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+    },
+    {
+      "name": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "reviewed",
+      "stars": 124864,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
       "name": "open-webui",
@@ -73,41 +108,6 @@
         "no-license: reference only"
       ],
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    },
-    {
-      "name": "awesome-design-md",
-      "repository": "https://github.com/VoltAgent/awesome-design-md",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 138541,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
-    },
-    {
-      "name": "taste-skill",
-      "repository": "https://github.com/Leonxlnx/taste-skill",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 127873,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
     },
     {
       "name": "LibreChat",

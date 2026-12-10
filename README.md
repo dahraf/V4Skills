@@ -7,6 +7,26 @@ V4Skills is a vendor-neutral, agent-agnostic library for discovering, evaluating
 
 Its goal is to make high-quality engineering capabilities reusable across projects and supported coding agents, without duplicating skills or silently executing untrusted code.
 
+## Use it from your agent
+
+**Claude Code plugin** (search tool plus the `find-agent-skills` skill):
+
+```
+/plugin marketplace add dahraf/V4Skills
+/plugin install v4skills@v4skills
+```
+
+**Any MCP client** (Codex, Cursor, Gemini CLI, OpenCode, Claude Desktop and others): run
+`python3 plugin/server/mcp_server.py` from a checkout as a stdio server. It needs only
+Python 3.10+, is read-only, and offers `search_resources`, `list_use_cases` and
+`get_resource`. Outside a checkout it downloads the index once a week and caches it.
+
+```json
+{"mcpServers": {"v4skills": {"command": "python3", "args": ["/path/to/V4Skills/plugin/server/mcp_server.py"]}}}
+```
+
+**Website:** search in English or Persian at https://dahraf.github.io/V4Skills/
+
 ## Find a skill, agent or tool
 
 The [index](index/README.md) classifies **1,764 actively maintained resources**
@@ -29,6 +49,10 @@ python3 scripts/catalog.py find --kind coding-agent --limit 20
   `index/tags/<use-case>.json` gives a small list per use case, and the
   [find-agent-skills](skills/find-agent-skills/SKILL.md) skill teaches an agent
   to search the index and shortlist options without installing anything.
+- **Reviewed resources:** the top 5 for token saving, memory, UI/UX design and
+  browser automation have a [static review](registry/reviews/README.md) pinned
+  to a commit: license, install hooks, telemetry defaults, config writes, and a
+  verdict with cautions. Reviewed means read, not endorsed or runtime-tested.
 - **Discovered is not approved.** Listed resources are leads. Stars are not a
   quality rating, descriptions are upstream text, and only lockfile-pinned
   V4Skills skills are installable.
@@ -50,14 +74,14 @@ then `python3 scripts/catalog.py build`. Fix a wrong classification in
 
 ## Autopilot and future public platform
 
-V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bulk mirror of third-party skills. The [Autopilot public-platform RFC](docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md) describes discovery, reproducible benchmarks, an adaptive skill router, tool entries such as Graphify, opt-in learning from real work, and controlled proposal-based updates. This is a **design**, not an implemented or enabled autonomous updater. Public launch, licensing, external automation privileges and telemetry require separate review and approval.
+V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bulk mirror of third-party skills. The [Autopilot public-platform RFC](docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md) describes discovery, reproducible benchmarks, an adaptive skill router, tool entries such as Graphify, opt-in learning from real work, and controlled proposal-based updates. This is a **design**, not an implemented or enabled autonomous updater. The repository is public and MIT licensed; external automation privileges and any telemetry still require separate review and approval.
 
 ## Repository status
 
 The library works end to end for the original pilot skills: they are pinned in
 the lockfile, listed in the registry, checked by `verify`, and can be installed
-and removed for **Codex, OpenCode and Claude Code**. Third-party skills are still
-catalogued only; none is approved or redistributed. The discovery index and
+and removed for **Codex, OpenCode and Claude Code**. Third-party resources are
+catalogued and some statically reviewed; none is approved or redistributed. The discovery index and
 taxonomy implement milestone M0 of the
 [taxonomy RFC](docs/architecture/TAXONOMY_COMMUNITY_RFC.md).
 
@@ -98,13 +122,16 @@ python3 scripts/skills.py uninstall --agent claude-code --apply
 registry/       Reviewed catalog, taxonomy, discovery queries, discovered leads, overrides
 index/          Generated index: index.json, per-use-case JSON, per-category pages
 llms.txt        Entry point for agents
+plugin/         Claude Code plugin: MCP server (plugin/server) and the find skill
+site/           Static search site published to GitHub Pages
+.claude-plugin/ Marketplace file that makes this repository installable
 skills/         Original V4Skills skills
 packs/          Curated bundles for common engineering workflows
 adapters/       Per-agent discovery paths (Codex, OpenCode, Claude Code)
 manifests/      Lockfile with SHA-256 pins
-scripts/        skills.py (install, verify) and catalog.py (discover, build, find)
-tests/          Installer, catalog and index tests
-docs/           Policies, architecture, research and handoff notes
+scripts/        skills.py (install, verify), catalog.py (discover, build, find), review.py (static review)
+tests/          Installer, catalog, index, MCP and review tests
+docs/           Policies, architecture, research, handoff notes and the launch kit
 ```
 
 Run the tests with `python3 -m unittest discover -s tests`.

@@ -5,6 +5,27 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
+      "name": "ui-ux-pro-max-skill",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "reviewed",
+      "stars": 162060,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
       "name": "rea",
       "repository": "https://github.com/morluto/rea",
       "kind": "skill-collection",
@@ -40,27 +61,6 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "name": "ui-ux-pro-max-skill",
-      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 162060,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "github-copilot",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
       "name": "cleanyourtv",

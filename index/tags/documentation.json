@@ -5,26 +5,11 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
-      "name": "context7",
-      "repository": "https://github.com/upstash/context7",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "reviewed",
-      "stars": 66208,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Context7 Platform -- Up-to-date docs for AI agents"
-    },
-    {
       "name": "graphify",
       "repository": "https://github.com/Graphify-Labs/graphify",
       "kind": "skill",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 159383,
       "license": "Apache-2.0",
       "cost": "free-oss",
@@ -39,6 +24,21 @@
         "rapid-star-growth: verify popularity independently"
       ],
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…"
+    },
+    {
+      "name": "context7",
+      "repository": "https://github.com/upstash/context7",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "reviewed",
+      "stars": 66208,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Context7 Platform -- Up-to-date docs for AI agents"
     },
     {
       "name": "codebase-memory-mcp",
@@ -57,7 +57,9 @@
         "aider",
         "any-mcp-client"
       ],
-      "flags": [],
+      "flags": [
+        "review-caution: read the review cautions before use"
+      ],
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
     },
     {

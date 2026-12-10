@@ -1,0 +1,45 @@
+name: Refresh index
+
+# Weekly: re-run GitHub discovery (metadata only), rebuild the index, run the
+# tests, and commit the result to main. Nothing listed is cloned or executed.
+on:
+  schedule:
+    - cron: "17 4 * * 1" # Mondays 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-index
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'dahraf/V4Skills'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install PyYAML
+        run: python3 -m venv /tmp/venv && /tmp/venv/bin/pip install --quiet pyyaml==6.0.2
+      - name: Discover
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: /tmp/venv/bin/python scripts/catalog.py discover
+      - name: Build
+        run: /tmp/venv/bin/python scripts/catalog.py build
+      - name: Test
+        run: |
+          /tmp/venv/bin/python -m unittest discover -s tests
+          /tmp/venv/bin/python scripts/skills.py verify
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- registry/discovered.json index/; then
+            echo "No changes"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry/discovered.json index/
+          git commit -m "index: weekly refresh $(date -u +%Y-%m-%d)"
+          git push origin HEAD:main
