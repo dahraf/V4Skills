@@ -1,0 +1,637 @@
+{
+  "tag": "backend",
+  "label": "Backend, APIs and databases",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "graphify",
+      "repository": "https://github.com/Graphify-Labs/graphify",
+      "kind": "skill",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 159383,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…"
+    },
+    {
+      "name": "worldmonitor",
+      "repository": "https://github.com/koala73/worldmonitor",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 92083,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "gemini-cli",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "name": "netdata",
+      "repository": "https://github.com/netdata/netdata",
+      "kind": "cli-tool",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 81851,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry ·…"
+    },
+    {
+      "name": "scientific-agent-skills",
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 60165,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus…"
+    },
+    {
+      "name": "open-code-review",
+      "repository": "https://github.com/alibaba/open-code-review",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 59161,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…"
+    },
+    {
+      "name": "OpenViking",
+      "repository": "https://github.com/volcengine/OpenViking",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 43484,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills."
+    },
+    {
+      "name": "tidb",
+      "repository": "https://github.com/pingcap/tidb",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 40817,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si…"
+    },
+    {
+      "name": "cognee",
+      "repository": "https://github.com/topoteretes/cognee",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 33927,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free"
+    },
+    {
+      "name": "dbx",
+      "repository": "https://github.com/t8y2/dbx",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 32899,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI…"
+    },
+    {
+      "name": "supermemory",
+      "repository": "https://github.com/supermemoryai/supermemory",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 32161,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era."
+    },
+    {
+      "name": "Chat2DB",
+      "repository": "https://github.com/OtterMind/Chat2DB",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 28393,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, mana…"
+    },
+    {
+      "name": "xerj",
+      "repository": "https://github.com/xerj-org/xerj",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26815,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…"
+    },
+    {
+      "name": "dolt",
+      "repository": "https://github.com/dolthub/dolt",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 25101,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Dolt – Git for Data"
+    },
+    {
+      "name": "Douyin_TikTok_Download_API",
+      "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 21851,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
+    },
+    {
+      "name": "zvec",
+      "repository": "https://github.com/alibaba/zvec",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16338,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A lightweight, lightning-fast, in-process vector database"
+    },
+    {
+      "name": "nightingale",
+      "repository": "https://github.com/ccfos/nightingale",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 13569,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server."
+    },
+    {
+      "name": "xiaozhi-esp32-server",
+      "repository": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11563,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server."
+    },
+    {
+      "name": "drawio-skill",
+      "repository": "https://github.com/Agents365-ai/drawio-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11234,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture d…"
+    },
+    {
+      "name": "utopia",
+      "repository": "https://github.com/deeplethe/utopia",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 9051,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "World's first open-source enterprise world model."
+    },
+    {
+      "name": "google-maps-scraper",
+      "repository": "https://github.com/gosom/google-maps-scraper",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 8723,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web U…"
+    },
+    {
+      "name": "waha",
+      "repository": "https://github.com/devlikeapro/waha",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 8056,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!"
+    },
+    {
+      "name": "destructive_command_guard",
+      "repository": "https://github.com/Dicklesworthstone/destructive_command_guard",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 6425,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "github-copilot"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI coding agents run them. 50+ security packs (databases, Kubernetes…"
+    },
+    {
+      "name": "riot",
+      "repository": "https://github.com/vcaesar/riot",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6072,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Go Open Source, Distributed, Simple and fastest efficient text/vector Search Engine"
+    },
+    {
+      "name": "tabularis",
+      "repository": "https://github.com/TabularisDB/tabularis",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 5645,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built…"
+    },
+    {
+      "name": "code-graph-rag",
+      "repository": "https://github.com/vitali87/code-graph-rag",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5477,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs"
+    },
+    {
+      "name": "mirrord",
+      "repository": "https://github.com/metalbear-co/mirrord",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 5452,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic."
+    },
+    {
+      "name": "MROffice",
+      "repository": "https://github.com/XinaTian/MROffice",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 5123,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF…"
+    },
+    {
+      "name": "whodb",
+      "repository": "https://github.com/clidey/whodb",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 5083,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Where data access meets operational intelligence"
+    },
+    {
+      "name": "dagu",
+      "repository": "https://github.com/dagucloud/dagu",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 4798,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep work…"
+    },
+    {
+      "name": "oracle-ai-developer-hub",
+      "repository": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 4521,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangC…"
+    },
+    {
+      "name": "wacrm",
+      "repository": "https://github.com/ArnasDon/wacrm",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4250,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "name": "dbhub",
+      "repository": "https://github.com/bytebase/dbhub",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4116,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse."
+    },
+    {
+      "name": "datamodel-code-generator",
+      "repository": "https://github.com/datamodel-code-generator/datamodel-code-generator",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 4077,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Generate Pydantic v2 models, dataclasses, TypedDict, and msgspec.Struct from OpenAPI, JSON Schema, GraphQL, Avro, Protobuf, and raw JSON/YAML/CSV, plus FastAPI…"
+    },
+    {
+      "name": "onecli",
+      "repository": "https://github.com/onecli/onecli",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 3683,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "OneCLI is an open-source vault for the keys your AI agents use."
+    },
+    {
+      "name": "FlyEnv",
+      "repository": "https://github.com/xpf0000/FlyEnv",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 3418,
+      "license": "BSD-3-Clause",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web s…"
+    },
+    {
+      "name": "aoci-code",
+      "repository": "https://github.com/aoci-spec/aoci-code",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3288,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in…"
+    },
+    {
+      "name": "cortex",
+      "repository": "https://github.com/cortex-docs/cortex",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3284,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown."
+    },
+    {
+      "name": "deeporg",
+      "repository": "https://github.com/dosco/deeporg",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3262,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP"
+    },
+    {
+      "name": "agent-skills",
+      "repository": "https://github.com/supabase/agent-skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3224,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent Skills to help developers using AI agents with Supabase"
+    },
+    {
+      "name": "carbon",
+      "repository": "https://github.com/crbnos/carbon",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2886,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API an…"
+    }
+  ]
+}

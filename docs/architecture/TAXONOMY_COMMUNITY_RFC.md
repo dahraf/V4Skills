@@ -1,6 +1,6 @@
 # RFC — V4Skills Taxonomy, Discovery UX & Community Contribution Model
 
-Status: **Proposed product design; not released or implemented**  
+Status: **M0 implemented 2026-12-10** (taxonomy, classification, discovery index and search in `registry/taxonomy.json` and `scripts/catalog.py`); M1 onward proposed  
 Date: 2026-11-15  
 Relation: Complements `docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md`; does not override existing security, license or publication gates.
 

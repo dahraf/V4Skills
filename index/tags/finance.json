@@ -1,0 +1,483 @@
+{
+  "tag": "finance",
+  "label": "Finance and markets",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "MiroFish",
+      "repository": "https://github.com/666ghj/MiroFish",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 88037,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物"
+    },
+    {
+      "name": "Vibe-Trading",
+      "repository": "https://github.com/HKUDS/Vibe-Trading",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 39921,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "name": "ai-berkshire",
+      "repository": "https://github.com/xbtlin/ai-berkshire",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 17412,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / C…"
+    },
+    {
+      "name": "QuantDinger",
+      "repository": "https://github.com/OpenByteInc/QuantDinger",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 14312,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-ass…"
+    },
+    {
+      "name": "a-stock-data",
+      "repository": "https://github.com/simonlin1212/a-stock-data",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 12430,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, repo…"
+    },
+    {
+      "name": "day-trader-skill",
+      "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 11637,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
+    },
+    {
+      "name": "skill",
+      "repository": "https://github.com/anbeime/skill",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 10348,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated…"
+    },
+    {
+      "name": "FinanceToolkit",
+      "repository": "https://github.com/JerBouma/FinanceToolkit",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5617,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Transparent and Efficient Financial Analysis"
+    },
+    {
+      "name": "tradingmcp",
+      "repository": "https://github.com/atilaahmettaner/tradingmcp",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5399,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and me…"
+    },
+    {
+      "name": "serenity-skill",
+      "repository": "https://github.com/muxuuu/serenity-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 4217,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Serenity-inspired Agent Skill for supply-chain bottleneck stock research"
+    },
+    {
+      "name": "TradingAgents-astock",
+      "repository": "https://github.com/simonlin1212/TradingAgents-astock",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 4202,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debat…"
+    },
+    {
+      "name": "ctf-skills",
+      "repository": "https://github.com/ljagiello/ctf-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3865,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "gemini-cli",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more"
+    },
+    {
+      "name": "finance-skills",
+      "repository": "https://github.com/himself65/finance-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3663,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A collection of skills for AI financial analysis."
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/AlphaGBM/skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3396,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits."
+    },
+    {
+      "name": "trader-skill",
+      "repository": "https://github.com/Jakeschincariol/trader-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 2480,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes."
+    },
+    {
+      "name": "agent-master-skills",
+      "repository": "https://github.com/LeoYeAI/agent-master-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 2254,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gem…"
+    },
+    {
+      "name": "wallstreet-explainer",
+      "repository": "https://github.com/HeyChengC/wallstreet-explainer",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1536,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。"
+    },
+    {
+      "name": "awesome-trading-agents",
+      "repository": "https://github.com/LLMQuant/awesome-trading-agents",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1084,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
+    },
+    {
+      "name": "Awesome-finance-skills",
+      "repository": "https://github.com/RKiding/Awesome-finance-skills",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3158,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A collection of Awesome Finance Agent Skills for free and easy to start | 一系列开源免费的金融分析Agent Skills"
+    },
+    {
+      "name": "itr-wala",
+      "repository": "https://github.com/karanb192/itr-wala",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 894,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill."
+    },
+    {
+      "name": "claude-equity-research",
+      "repository": "https://github.com/quant-sentiment-ai/claude-equity-research",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 776,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "🔌 Claude Code Plugin for institutional-grade equity research. Install with /plugin marketplace add. Generates professional buy/sell recommendations with compre…"
+    },
+    {
+      "name": "hypergrok-trading-desk",
+      "repository": "https://github.com/galleonlabs/hypergrok-trading-desk",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 686,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Hyperliquid trading desk for AI agents: 7 roles, 17 skills and keyless market tools. Research first; execution requires your API wallet and approved tickets. G…"
+    },
+    {
+      "name": "ai-trader",
+      "repository": "https://github.com/whchien/ai-trader",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1148,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI tools, and an integrated MCP server for p…"
+    },
+    {
+      "name": "alpaca-skills",
+      "repository": "https://github.com/alpacahq/alpaca-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 177,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding assistants"
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/longbridge/skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 79,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": ""
+    },
+    {
+      "name": "cloud-finops-skills",
+      "repository": "https://github.com/OptimNow/cloud-finops-skills",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 79,
+      "license": "CC-BY-SA-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, da…"
+    },
+    {
+      "name": "canadian-finance-planner-skill",
+      "repository": "https://github.com/cjpatten/canadian-finance-planner-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 73,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free Canadian financial planning skill for Claude. Explore a sample household plan and the Northplan demo."
+    },
+    {
+      "name": "ai-hedge-fund-API",
+      "repository": "https://github.com/tbdavid2019/ai-hedge-fund-API",
+      "kind": "skill",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 64,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md"
+    },
+    {
+      "name": "Money-Atlas-Intelligence-OS",
+      "repository": "https://github.com/ElmatadorZ/Money-Atlas-Intelligence-OS",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 61,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Money Atlas Skill.md (Skill) For AI Agent A Genesis Protocol-powered intelligence system for financial markets, macroeconomics, and geopolitics. Core Systems -…"
+    }
+  ]
+}

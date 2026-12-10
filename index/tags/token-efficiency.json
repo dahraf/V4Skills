@@ -1,0 +1,685 @@
+{
+  "tag": "token-efficiency",
+  "label": "Token and cost saving",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "awesome-design-md",
+      "repository": "https://github.com/VoltAgent/awesome-design-md",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 138541,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "name": "caveman",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 125978,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+    },
+    {
+      "name": "OmniRoute",
+      "repository": "https://github.com/cheaper-inference/OmniRoute",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 93350,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "cline"
+      ],
+      "flags": [],
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching,…"
+    },
+    {
+      "name": "rtk",
+      "repository": "https://github.com/rtk-ai/rtk",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 89392,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+    },
+    {
+      "name": "headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 81826,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
+    },
+    {
+      "name": "context-mode",
+      "repository": "https://github.com/mksglu/context-mode",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 35720,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "gemini-cli",
+        "cursor",
+        "github-copilot"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…"
+    },
+    {
+      "name": "9router",
+      "repository": "https://github.com/decolua/9router",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 33338,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "cline"
+      ],
+      "flags": [],
+      "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40%…"
+    },
+    {
+      "name": "repomix",
+      "repository": "https://github.com/yamadashy/repomix",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 29795,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…"
+    },
+    {
+      "name": "img2threejs",
+      "repository": "https://github.com/img2threejs/img2threejs",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 22967,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D."
+    },
+    {
+      "name": "prompt-master",
+      "repository": "https://github.com/nidhinjs/prompt-master",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16791,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention"
+    },
+    {
+      "name": "MemOS",
+      "repository": "https://github.com/MemTensor/MemOS",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12616,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harn…"
+    },
+    {
+      "name": "codeburn",
+      "repository": "https://github.com/getagentseal/codeburn",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12071,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.…"
+    },
+    {
+      "name": "semble",
+      "repository": "https://github.com/MinishLab/semble",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6555,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read"
+    },
+    {
+      "name": "coral",
+      "repository": "https://github.com/withcoral/coral",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5041,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with few…"
+    },
+    {
+      "name": "Unity-MCP",
+      "repository": "https://github.com/IvanMurzak/Unity-MCP",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 4823,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method ma…"
+    },
+    {
+      "name": "abtop",
+      "repository": "https://github.com/graykode/abtop",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3909,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Like htop, but for AI coding agents. Monitor Claude Code & Codex CLI sessions, tokens, context window, rate limits, and ports in real-time."
+    },
+    {
+      "name": "Vibe-Skills",
+      "repository": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3867,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE."
+    },
+    {
+      "name": "argent",
+      "repository": "https://github.com/software-mansion/argent",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3353,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real…"
+    },
+    {
+      "name": "token-optimizer",
+      "repository": "https://github.com/alexgreensh/token-optimizer",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3305,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay."
+    },
+    {
+      "name": "ux-ui-agent-skills",
+      "repository": "https://github.com/plugin87/ux-ui-agent-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3301,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework co…"
+    },
+    {
+      "name": "cocoindex-code",
+      "repository": "https://github.com/cocoindex-io/cocoindex-code",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3007,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli"
+      ],
+      "flags": [],
+      "description": "A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent 🌟 Star if you like it!"
+    },
+    {
+      "name": "sapper-v2",
+      "repository": "https://github.com/N1nEmAn/sapper-v2",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2992,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by desig…"
+    },
+    {
+      "name": "jcodemunch-mcp",
+      "repository": "https://github.com/jgravelle/jcodemunch-mcp",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2900,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "cline",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-an…"
+    },
+    {
+      "name": "gortex",
+      "repository": "https://github.com/zzet/gortex",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2895,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, a…"
+    },
+    {
+      "name": "ripwire",
+      "repository": "https://github.com/redhat-et/ripwire",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2600,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then kee…"
+    },
+    {
+      "name": "TokenWise",
+      "repository": "https://github.com/HKUDS/TokenWise",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2296,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "TokenWise: Self-Evolving Context with Up to 50% Token Savings"
+    },
+    {
+      "name": "powercontext",
+      "repository": "https://github.com/oceanbase/powercontext",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2100,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained…"
+    },
+    {
+      "name": "memorilla",
+      "repository": "https://github.com/snap-stanford/memorilla",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1730,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "🦍 Memorilla: Latent Semantic Memory for LLMs"
+    },
+    {
+      "name": "pi-mcp-adapter",
+      "repository": "https://github.com/nicobailon/pi-mcp-adapter",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1675,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Token-efficient MCP adapter for Pi coding agent"
+    },
+    {
+      "name": "attention-span",
+      "repository": "https://github.com/alexgreensh/attention-span",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1651,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens."
+    },
+    {
+      "name": "kanzo",
+      "repository": "https://github.com/emanuele-em/kanzo",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1480,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup."
+    },
+    {
+      "name": "paritok-4b-v1",
+      "repository": "https://github.com/Paritok-official/paritok-4b-v1",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1418,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in…"
+    },
+    {
+      "name": "Chisle",
+      "repository": "https://github.com/JayPokale/Chisle",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1349,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 8 mor…"
+    },
+    {
+      "name": "ref-tools-mcp",
+      "repository": "https://github.com/ref-tools/ref-tools-mcp",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1190,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Helping coding agents never make mistakes working with public or private libraries without wasting the context window."
+    },
+    {
+      "name": "claude-code-memory-setup",
+      "repository": "https://github.com/lucasrosati/claude-code-memory-setup",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1095,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR…"
+    },
+    {
+      "name": "styleseed",
+      "repository": "https://github.com/bitjaru/styleseed",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1091,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, sema…"
+    },
+    {
+      "name": "octocode",
+      "repository": "https://github.com/bgauryy/octocode",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 981,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Code research platform for AI agents; find, understand, and prove context across your code and all of GitHub, in a fraction of the tokens. One toolset, MCP or…"
+    },
+    {
+      "name": "clawcodex",
+      "repository": "https://github.com/agentforce314/clawcodex",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 927,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Token efficient Claude Code full Python rebuild. AI Coding Agent in 310K LoC Python."
+    },
+    {
+      "name": "axiomcodegraph",
+      "repository": "https://github.com/AxiomCodeAI/axiomcodegraph",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 862,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Turn any codebase into a knowledge graph grounded in formal methods. Your AI agents get exact answers for any code-related task, ensure correctness, and optimi…"
+    },
+    {
+      "name": "context-attachment-manager",
+      "repository": "https://github.com/chipfighter/context-attachment-manager",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 847,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli"
+      ],
+      "flags": [],
+      "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeho…"
+    }
+  ]
+}

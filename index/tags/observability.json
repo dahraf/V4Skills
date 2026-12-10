@@ -1,0 +1,655 @@
+{
+  "tag": "observability",
+  "label": "Observability and monitoring",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "RuView",
+      "repository": "https://github.com/ruvnet/RuView",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 106802,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+    },
+    {
+      "name": "worldmonitor",
+      "repository": "https://github.com/koala73/worldmonitor",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 92083,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "gemini-cli",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "name": "headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 81826,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
+    },
+    {
+      "name": "netdata",
+      "repository": "https://github.com/netdata/netdata",
+      "kind": "cli-tool",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 81851,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry ·…"
+    },
+    {
+      "name": "context-mode",
+      "repository": "https://github.com/mksglu/context-mode",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 35720,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "gemini-cli",
+        "cursor",
+        "github-copilot"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…"
+    },
+    {
+      "name": "xerj",
+      "repository": "https://github.com/xerj-org/xerj",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26815,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…"
+    },
+    {
+      "name": "rocketride-server",
+      "repository": "https://github.com/rocketride-org/rocketride-server",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 19894,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in producti…"
+    },
+    {
+      "name": "OpenMetadata",
+      "repository": "https://github.com/open-metadata/OpenMetadata",
+      "kind": "directory",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 16003,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants,…"
+    },
+    {
+      "name": "QuantDinger",
+      "repository": "https://github.com/OpenByteInc/QuantDinger",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 14312,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-ass…"
+    },
+    {
+      "name": "nightingale",
+      "repository": "https://github.com/ccfos/nightingale",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 13569,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server."
+    },
+    {
+      "name": "codeburn",
+      "repository": "https://github.com/getagentseal/codeburn",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12071,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.…"
+    },
+    {
+      "name": "failproofai",
+      "repository": "https://github.com/FailproofAI/failproofai",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 10544,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement."
+    },
+    {
+      "name": "bifrost",
+      "repository": "https://github.com/maximhq/bifrost",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 10336,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with fail…"
+    },
+    {
+      "name": "openstatus",
+      "repository": "https://github.com/openstatusHQ/openstatus",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 9305,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source status page, incident response and uptime monitoring"
+    },
+    {
+      "name": "llm-gateway",
+      "repository": "https://github.com/mnfst/llm-gateway",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 7700,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Open Source LLM Gateway 🦚"
+    },
+    {
+      "name": "browser-tools-mcp",
+      "repository": "https://github.com/AgentDeskAI/browser-tools-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 7349,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Monitor browser logs directly from Cursor and other MCP compatible IDEs."
+    },
+    {
+      "name": "gpt-load",
+      "repository": "https://github.com/tbphp/gpt-load",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 7252,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关…"
+    },
+    {
+      "name": "skillhub",
+      "repository": "https://github.com/iflytek/skillhub",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5568,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker…"
+    },
+    {
+      "name": "awesome-harness-engineering",
+      "repository": "https://github.com/ai-boost/awesome-harness-engineering",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5338,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration."
+    },
+    {
+      "name": "openlit",
+      "repository": "https://github.com/openlit/openlit",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 3148,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring.…"
+    },
+    {
+      "name": "Claude-Code-Usage-Monitor",
+      "repository": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+      "kind": "cli-tool",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 8836,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Real-time Claude Code usage monitor with predictions and warnings"
+    },
+    {
+      "name": "vork",
+      "repository": "https://github.com/voyager-so/vork",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 2554,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU."
+    },
+    {
+      "name": "openwolf",
+      "repository": "https://github.com/cytostack/openwolf",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 2413,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode"
+      ],
+      "flags": [],
+      "description": "Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcripts. Local file I/O, no API calls, no telem…"
+    },
+    {
+      "name": "monoscope",
+      "repository": "https://github.com/monoscope-tech/monoscope",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 2192,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs."
+    },
+    {
+      "name": "monitor",
+      "repository": "https://github.com/BetterDB-inc/monitor",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 2014,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis"
+    },
+    {
+      "name": "hermes-hudui",
+      "repository": "https://github.com/joeynyc/hermes-hudui",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1872,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Web UI consciousness monitor for Hermes — the AI agent with persistent memory"
+    },
+    {
+      "name": "deja-vu",
+      "repository": "https://github.com/vshulcz/deja-vu",
+      "kind": "plugin",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1781,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "cline",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search."
+    },
+    {
+      "name": "awesome-claude-plugins",
+      "repository": "https://github.com/quemsah/awesome-claude-plugins",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1776,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Automated index of Claude Code plugins and adoption metrics across GitHub repositories, powered by a Node.js/TypeScript crawler"
+    },
+    {
+      "name": "golive-skill",
+      "repository": "https://github.com/mikehasa/golive-skill",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1676,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: dete…"
+    },
+    {
+      "name": "webperf-snippets",
+      "repository": "https://github.com/nucliweb/webperf-snippets",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 1463,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Tested JavaScript snippets that measure and debug web performance. Your AI agent runs them for you, or you run them yourself in DevTools: the same code every t…"
+    },
+    {
+      "name": "seo-skills",
+      "repository": "https://github.com/everyinfra/seo-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1311,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring…"
+    },
+    {
+      "name": "lot-map",
+      "repository": "https://github.com/alexeyw/lot-map",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1285,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they h…"
+    },
+    {
+      "name": "Claude-Code-Agent-Monitor",
+      "repository": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1236,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, a…"
+    },
+    {
+      "name": "Citadel",
+      "repository": "https://github.com/SethGammon/Citadel",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 943,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets."
+    },
+    {
+      "name": "PiBot",
+      "repository": "https://github.com/w01fb0ss/PiBot",
+      "kind": "coding-agent",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 944,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Gro…"
+    },
+    {
+      "name": "dscode",
+      "repository": "https://github.com/qiz029/dscode",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 936,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "A DeepSeek coding agent harness: persistent shell, Ultra subagents, auto approval, Chrome MCP and session telemetry"
+    },
+    {
+      "name": "agentacct",
+      "repository": "https://github.com/mikehasa/agentacct",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 754,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode"
+      ],
+      "flags": [],
+      "description": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tokens spent. Local-fi…"
+    },
+    {
+      "name": "ANOLISA",
+      "repository": "https://github.com/agentic-os-org/ANOLISA",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 704,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression…"
+    },
+    {
+      "name": "tokenfold",
+      "repository": "https://github.com/snchimata/tokenfold",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 704,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls."
+    },
+    {
+      "name": "vestige",
+      "repository": "https://github.com/samvallad33/vestige",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 666,
+      "license": "AGPL-3.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "gemini-cli",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Local Rust guardrails, signed audit logs, and cross-session memory that stop AI coding agents from breaking your repo or forgetting decisions."
+    }
+  ]
+}

@@ -219,6 +219,13 @@ skills:
     status: pilot
     overlap: v4-ui-audit
     value: Audit, fix and re-render loop for existing UI using real browser evidence.
+  - id: find-agent-skills
+    source: v4skills-original
+    path: skills/find-agent-skills
+    category: agent-operations
+    status: pilot
+    overlap: v4hub.find-skills
+    value: Searches the V4Skills index by use case, kind and agent and proposes reviewed options without installing anything.
 
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
   - id: ecc.skill-react-patterns

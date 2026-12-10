@@ -1,0 +1,171 @@
+# Design and creative (133)
+
+Generated 2026-12-10. Descriptions are upstream text; stars are not a quality rating. [All categories](../README.md)
+
+## Skill (9)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent s… | 86816 | AGPL-3.0 | media-generation | discovered |
+| [ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos. | 6860 | MIT | media-generation | discovered |
+| [bang-motion](https://github.com/bangtutorial/bang-motion) Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer st… | 3675 | MIT | media-generation, browser-automation | discovered |
+| [dream-loop](https://github.com/achimala/dream-loop) Agent skill for impressive 3D visuals using Blender + image gen + subagent critic | 2743 | MIT | media-generation, orchestration | discovered |
+| [story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) Agent skill: convert Chinese story copy or ordered images into a hand-drawn diary-comic animation (silent MP4… | 2605 | MIT | media-generation | discovered |
+| [v4-ui-audit](https://github.com/dahraf/V4Skills/tree/main/skills/v4-ui-audit) Use for reviewing a rendered dashboard, web app, or mobile UI for usability, interaction, accessibility, RTL/… |  | ? | accessibility, frontend, mobile | pilot |
+| [visual-design-qa-loop](https://github.com/dahraf/V4Skills/tree/main/skills/visual-design-qa-loop) Audit, improve, and verify existing product UI using real browser evidence, brand-aware design critique, focu… |  | ? | ui-ux-design, browser-automation, security-audit | pilot |
+| [storyboard-to-video-system](https://github.com/0xSero/storyboard-to-video-system) Story spec -&gt; consistent Codex stills -&gt; MiniMax H3 first/last-frame clips -&gt; stitched silent videos. Agent S… | 61 | ? | media-generation, planning | discovered |
+| [design-md-figma](https://github.com/bergside/design-md-figma) Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL.md files for AI tools suc… | 162 | MIT | ui-ux-design | discovered |
+
+## Skill collection (92)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [impeccable](https://github.com/pbakaus/impeccable) The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, ca… | 124864 | Apache-2.0 | ui-ux-design, frontend, code-review | reviewed |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | 162060 | MIT | ui-ux-design, mobile | discovered |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) Agent skills that give coding agents taste: art direction, reference images and a browser check instead of ge… | 127873 | MIT | ui-ux-design, browser-automation, frontend | discovered |
+| [hyperframes](https://github.com/heygen-com/hyperframes) Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or… | 98241 | Apache-2.0 | media-generation | discovered |
+| [anatomy](https://github.com/wheresryan22/anatomy) An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex… | 31072 | MIT | media-generation | discovered |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe ca… | 26260 | Apache-2.0 | media-generation | discovered |
+| [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) 🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登… | 25168 | Apache-2.0 | frontend, ui-ux-design | discovered |
+| [brag](https://github.com/latent-spaces/brag) You built it. Now brag. Turn the project you just created into a short, shareable launch video with one comma… | 23909 | MIT | media-generation | discovered |
+| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for… | 15678 | MIT | media-generation, devops-deploy | discovered |
+| [pixelfx](https://github.com/patch-gg/pixelfx) 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own. | 12152 | MIT | media-generation | discovered |
+| [frontend-slides](https://github.com/zarazhangrui/frontend-slides) Create beautiful slides on the web using a coding agent's frontend skills | 34253 | MIT | media-generation, frontend, ui-ux-design | discovered |
+| [universal-modder](https://github.com/rehan-remade/universal-modder) Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own:… | 10140 | MIT | media-generation, testing | discovered |
+| [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | 8543 | MIT | media-generation | discovered |
+| [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Co… | 8484 | MIT | media-generation, office-docs | discovered |
+| [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite ima… | 8400 | MIT | media-generation | discovered |
+| [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read.… | 6914 | MIT | media-generation | discovered |
+| [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip… | 6700 | Apache-2.0 | media-generation | discovered |
+| [blender-skills](https://github.com/arjun988/blender-skills) 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -&gt; MCP-powered production pipeline from bl… | 6590 | MIT | media-generation | discovered |
+| [opengame](https://github.com/nexu-io/opengame) The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code,… | 6573 | Apache-2.0 | marketing-seo, media-generation | discovered |
+| [melonJS](https://github.com/melonjs/melonJS) A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering,… | 6553 | MIT | media-generation | discovered |
+| [raea](https://github.com/shinyobjectz/raea) Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScr… | 6227 | ? | media-generation, frontend | discovered |
+| [scroll-craft](https://github.com/nateherkai/scroll-craft) An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and ot… | 6167 | MIT | ui-ux-design, accessibility, frontend | discovered |
+| [SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) Modular SenseNova skills for building AI-powered office assistants and productivity workflows | 6149 | MIT | media-generation, data-analysis, workflow-automation | discovered |
+| [appllama-skills](https://github.com/Appllama/appllama-skills) A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile… | 5896 | MIT | mobile, ui-ux-design | discovered |
+| [blender-skills](https://github.com/EL4CTEO/blender-skills) Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: mo… | 5575 | MIT | media-generation, testing | discovered |
+| [design-extract](https://github.com/Manavarya09/design-extract) Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP… | 5302 | MIT | mobile, ui-ux-design, accessibility | discovered |
+| [modlens](https://github.com/liustack/modlens) The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste a… | 5165 | MIT | media-generation | discovered |
+| [skills](https://github.com/scenario-labs/skills) Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price… | 4987 | MIT | media-generation | discovered |
+| [oil-ui](https://github.com/oil-oil/oil-ui) UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by… | 4527 | MIT | ui-ux-design, frontend | discovered |
+| [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation princip… | 4396 | MIT | ui-ux-design | discovered |
+| [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA… | 3621 | MIT | media-generation, browser-automation, testing | discovered |
+| [huashu-motion](https://github.com/alchaincyf/huashu-motion) 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to ch… | 3586 | MIT | media-generation | discovered |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skill… | 3570 | AGPL-3.0 | media-generation | discovered |
+| [vox-director](https://github.com/Alisa0808/vox-director) Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Clo… | 3520 | MIT | devops-deploy, media-generation | discovered |
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and… | 3503 | MIT | mobile, ui-ux-design, accessibility | discovered |
+| [oil-motion](https://github.com/oil-oil/oil-motion) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 | 3306 | MIT | frontend, media-generation | discovered |
+| [stack-diagram](https://github.com/caru-ini/stack-diagram) Agent skill: describe your stack in a sentence, get an architecture diagram with official logos | 3187 | MIT | media-generation | discovered |
+| [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) 视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘 | 3043 | MIT | media-generation, marketing-seo | discovered |
+| [anidoodle](https://github.com/alexgreensh/anidoodle) Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films… | 3018 | Apache-2.0 | media-generation | discovered |
+| [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source model… | 2998 | MIT | media-generation, browser-automation | discovered |
+| [Papermorph](https://github.com/DozenTwelve/Papermorph) An AI skill that turns books into animated, narrated, interactive web experiences | 2905 | MIT | media-generation | discovered |
+| [vuesion](https://github.com/vuesion/vuesion) The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authent… | 2868 | MIT | ui-ux-design, marketing-seo, testing | discovered |
+| [vork](https://github.com/voyager-so/vork) 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your… | 2554 | ? | media-generation, observability | discovered |
+| [pr-lens](https://github.com/coldteadotai/pr-lens) The fastest way to understand code | 2478 | MIT | media-generation | discovered |
+| [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or… | 2419 | MIT | media-generation | discovered |
+| [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel,… | 2401 | MIT | media-generation | discovered |
+| [typeui](https://github.com/bergside/typeui) Build better UI with AI | 2302 | ? | ui-ux-design | discovered |
+| [sprite-stacking](https://github.com/danielwh2/sprite-stacking) Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Curs… | 2180 | MIT | media-generation | discovered |
+| [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a mot… | 2070 | Apache-2.0 | media-generation | discovered |
+| [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) 一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可… | 2055 | ? | media-generation | discovered |
+| [cinetic](https://github.com/Leonxlnx/cinetic) Cinematic launch films and motion design from code, directed by your coding agent. | 1758 | MIT | media-generation | discovered |
+| [video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) Agent skill that turns a topic into a narrated explainer video. | 1748 | MIT | media-generation | discovered |
+| [cinematic-skill](https://github.com/Moh4696/cinematic-skill) Agent skill for narrated cinematic films built entirely from code. | 1729 | MIT | media-generation | discovered |
+| [cinema-dna-21x9x3](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) 梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation p… | 1688 | ? | media-generation, planning | discovered |
+| [COG-second-brain](https://github.com/huytieu/COG-second-brain) Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verif… | 1573 | MIT | marketing-seo, ui-ux-design | discovered |
+| [Visualize](https://github.com/Aaryan1524/Visualize) An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against… | 1563 | MIT | media-generation | discovered |
+| [gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled… | 1542 | Apache-2.0 | media-generation, office-docs | discovered |
+| [antialgorithm](https://github.com/mankidev/antialgorithm) Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo… | 1337 | MIT | ui-ux-design, writing | discovered |
+| [Claude-Skills](https://github.com/borghei/Claude-Skills) 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, market… | 1324 | ? | ui-ux-design, marketing-seo, web-research | discovered |
+| [reelbench-skills](https://github.com/eternityspring/reelbench-skills) Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill | 1281 | Apache-2.0 | media-generation | discovered |
+| [vibe-knowledge](https://github.com/andyhuo520/vibe-knowledge) Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片） | 1132 | MIT | media-generation | discovered |
+| [narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用 | 3474 | MIT | marketing-seo, media-generation | discovered |
+| [web-quality-skills](https://github.com/addyosmani/web-quality-skills) Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. | 3192 | MIT | accessibility, testing | discovered |
+| [cli](https://github.com/Gitruck/cli) 一条命令，把口播毛片变成可二次精修的剪辑工程。 | 980 | MIT | media-generation, writing | discovered |
+| [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) 13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video gener… | 971 | MIT | marketing-seo, media-generation | discovered |
+| [anymove](https://github.com/patch-gg/anymove) Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig f… | 723 | Apache-2.0 | media-generation | discovered |
+| [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills for narrated video recaps & Cap… | 683 | MIT | media-generation | discovered |
+| [gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) 半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 \| Editorial halftone paper-collage B-roll agent skill | 2131 | MIT | media-generation | discovered |
+| [spritecast](https://github.com/Sunghwan0112/spritecast) Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direct… | 650 | MIT | media-generation | discovered |
+| [opus-video-skills](https://github.com/tuzhechen2005/opus-video-skills) Video-making skills for Claude Opus 5.5 in Claude Code — every frame and note generated in code, one skill pe… | 633 | ? | media-generation | discovered |
+| [academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill) A Claude Skill for creating academic presentations (conference talks, seminar slides, thesis defenses, grant… | 1838 | MIT | media-generation, data-analysis, office-docs | discovered |
+| [craft](https://github.com/diego3g/craft) Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state f… | 576 | ? | ui-ux-design | discovered |
+| [PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode cont… | 545 | MIT | media-generation, office-docs | discovered |
+| [superdesign-skill](https://github.com/superdesigndev/superdesign-skill) The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippab… | 1131 | MIT | frontend, ui-ux-design | discovered |
+| [html-explainer](https://github.com/OneMoh/html-explainer) 把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。 | 350 | MIT | media-generation | discovered |
+| [riso-windowseat](https://github.com/sevenevesai/riso-windowseat) Procedural risograph films in single HTML files (Window Seat, Roost and more), with the Claude Code skills, d… | 329 | MIT | media-generation, documentation | discovered |
+| [bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai) Bambu Lab AI (Bambu Studio AI): agent skill for 3D printing on Bambu Lab. Finds models on MakerWorld & Printa… | 315 | MIT | media-generation | discovered |
+| [papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion librar… | 305 | MIT | media-generation | discovered |
+| [auteur](https://github.com/agiwhitelist/auteur) The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an execu… | 941 | MIT | code-review, ui-ux-design | discovered |
+| [symfony-ux-skills](https://github.com/smnandre/symfony-ux-skills) Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit,… | 192 | MIT | frontend, ui-ux-design | discovered |
+| [avenoxskills](https://github.com/avenoxai/avenoxskills) Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, mon… | 181 | MIT | code-review, media-generation | discovered |
+| [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音、封面A/B ·… | 179 | MIT | media-generation | discovered |
+| [meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) AI agent skills for Meshy AI 3D generation platform | 151 | MIT | media-generation | discovered |
+| [claude-skills](https://github.com/jianshuo/claude-skills) 13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) +… | 149 | MIT | media-generation, writing | discovered |
+| [cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) An agent skill that directs websites and apps the way films are made: cast a director, write a shot list, sho… | 147 | MIT | frontend, ui-ux-design | discovered |
+| [arvancloud-agent-skill](https://github.com/erfnzdeh/arvancloud-agent-skill) Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN,… | 137 | MIT | marketing-seo, media-generation | discovered |
+| [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) Agent skills for Claude Code, Codex, and Cursor to build Three.js apps and games with GLB 3D models from Mint… | 128 | MIT | media-generation | discovered |
+| [mini-program-engineering-skill-suite](https://github.com/NocodeMrLi/mini-program-engineering-skill-suite) Mini Program Engineering Skill Suite is an Agent Skill suite for evidence‑first mini‑program development. It… | 105 | MIT | devops-deploy, planning, ui-ux-design | discovered |
+| [codex-gpt-image](https://github.com/ningzimu/codex-gpt-image) OpenClaw/Claude Code SKILL.md for gpt-image-2 via Codex OAuth, no OPENAI_API_KEY required | 72 | MIT | media-generation | discovered |
+| [refactoring-ui-skill](https://github.com/jaywilburn/refactoring-ui-skill) Agent skill for professional UI design based on Refactoring UI principles. Covers hierarchy, typography, colo… | 119 | MIT | accessibility, frontend, ui-ux-design | discovered |
+| [paper-signal](https://github.com/jiahuiqu17/paper-signal) Subject-aware minimal-zine image production for Agent Skills: art direction, generation, series, evidence, an… | 110 | MIT | media-generation, testing | discovered |
+| [design-skill-os](https://github.com/frhscopex/design-skill-os) The elite design intelligence layer for AI agents, synthesized from 10+ legendary design books. It primes you… | 59 | MIT | ui-ux-design, accessibility | discovered |
+
+## MCP server (11)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 38190 | GPL-3.0 | media-generation | discovered |
+| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Cod… | 37495 | Apache-2.0 | frontend, media-generation | discovered |
+| [FunASR](https://github.com/modelscope/FunASR) Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diar… | 21276 | MIT | media-generation | discovered |
+| [nuclear](https://github.com/nukeop/nuclear) Streaming music player that finds free music for you | 19136 | AGPL-3.0 | frontend, media-generation | discovered |
+| [lamda](https://github.com/firerpa/lamda) Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, on… | 8809 | MIT | media-generation, mobile, model-routing | discovered |
+| [whodb](https://github.com/clidey/whodb) Where data access meets operational intelligence | 5083 | Apache-2.0 | backend, media-generation | discovered |
+| [google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehens… | 3650 | MIT | documentation, media-generation | discovered |
+| [remocn](https://github.com/Remocn/remocn) Production-ready animations, transitions, backgrounds, and scenes for Remotion | 2150 | MIT | frontend, media-generation | discovered |
+| [gflow-cli](https://github.com/ffroliva/gflow-cli) MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Clau… | 1977 | MIT | documentation, media-generation | discovered |
+| [claude-video-vision](https://github.com/jordanrendric/claude-video-vision) Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimo… | 1582 | MIT | media-generation | discovered |
+| [httprunner](https://github.com/httprunner/httprunner) HttpRunner 是一款开源的 API/UI 测试框架，简单易用，功能强大，具有丰富的插件化机制和高度的可扩展能力。 | 4303 | Apache-2.0 | testing, ui-ux-design | discovered |
+
+## Coding agent (8)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [openfilm](https://github.com/openfilm/openfilm) The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it… | 10668 | MIT | media-generation | discovered |
+| [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one f… | 6965 | AGPL-3.0 | devops-deploy, media-generation, model-routing | discovered |
+| [ohmygame](https://github.com/WhiteTowerAI/ohmygame) The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make… | 6076 | Apache-2.0 | media-generation | discovered |
+| [agy-fast](https://github.com/INK-Q/agy-fast) Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token qu… | 5218 | MIT | ui-ux-design | discovered |
+| [html-video](https://github.com/nexu-io/html-video) Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s wit… | 5011 | Apache-2.0 | frontend, media-generation | discovered |
+| [pi-web](https://github.com/jmfederico/pi-web) Web UI for Pi Coding Agent - A remote‑first workspace for AI agents. | 984 | MIT | ui-ux-design | discovered |
+| [piclaw](https://github.com/rcarmo/piclaw) pi coding agent in a technicolor web trenchcoat | 937 | MIT | devops-deploy, ui-ux-design | discovered |
+| [terseai](https://github.com/Terse-AI/terseai) Put everything on your wallpaper. Terse is a live 3D particle wallpaper for macOS & Windows: synced song lyri… | 79 | MIT | media-generation | discovered |
+
+## Plugin / extension (4)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [YesPlayMusic](https://github.com/qier222/YesPlayMusic) All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — wi… | 33996 | GPL-3.0 | media-generation, mobile | discovered |
+| [openpencil](https://github.com/ZSeven-W/openpencil) The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. D… | 7523 | MIT | media-generation, mobile, prompt-engineering | discovered |
+| [animate](https://github.com/cth9191/animate) Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and story… | 2903 | MIT | media-generation | discovered |
+| [EAC-design-world](https://github.com/Ebony-Vinyl/EAC-design-world) DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出 | 2083 | AGPL-3.0 | marketing-seo, media-generation | discovered |
+
+## Directory / awesome list (5)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-f… | 24217 | Apache-2.0 | media-generation, writing | discovered |
+| [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by… | 3690 | ? | media-generation, security-audit | discovered |
+| [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 307 live works (every… | 2441 | CC0-1.0 | media-generation, browser-automation | discovered |
+| [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic v… | 347 | CC0-1.0 | media-generation, testing | discovered |
+| [awesome-agent-video-skills](https://github.com/clonn/awesome-agent-video-skills)  | 50 | MIT | media-generation | discovered |
+
+## Agent app or platform (4)
+
+| Resource | Stars | License | Use cases | Status |
+| --- | ---: | --- | --- | --- |
+| [LocalAI](https://github.com/mudler/LocalAI) LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No… | 50796 | MIT | media-generation | discovered |
+| [onlook](https://github.com/onlook-dev/onlook) The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your… | 28268 | Apache-2.0 | ui-ux-design, frontend | discovered |
+| [apple-design-skill](https://github.com/dickwu/apple-design-skill) Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. C… | 7573 | MIT | ui-ux-design, mobile, frontend | discovered |
+| [openflowkit](https://github.com/openflowkit/openflowkit) Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Structurizr in), ask any AI model o… | 1049 | MIT | media-generation | discovered |

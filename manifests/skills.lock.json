@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "lock_status": "pilot-original-skills-only",
-  "generated_at": "2026-11-13",
+  "generated_at": "2026-12-10",
   "skills": [
     {
       "id": "v4-task-planning",
@@ -41,6 +41,16 @@
       "status": "pilot",
       "files": {
         "SKILL.md": "83dbdb67e9f2ca06d4f61a167b38daf070713230010a9a64f147de1af8e2da7b"
+      }
+    },
+    {
+      "id": "find-agent-skills",
+      "type": "original",
+      "path": "skills/find-agent-skills",
+      "license": "V4Skills-private-original-pending-license",
+      "status": "pilot",
+      "files": {
+        "SKILL.md": "2e5bf96046c3cb7350ea604f76cfed375cade82c33450a30983a292036107ae2"
       }
     }
   ],

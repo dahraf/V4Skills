@@ -1,0 +1,691 @@
+{
+  "tag": "skill-discovery",
+  "label": "Skill and tool discovery",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "awesome-openclaw-skills",
+      "repository": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 54190,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+    },
+    {
+      "name": "agents",
+      "repository": "https://github.com/wshobson/agents",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 43416,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapt…"
+    },
+    {
+      "name": "claude-code-templates",
+      "repository": "https://github.com/davila7/claude-code-templates",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 34945,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
+    },
+    {
+      "name": "nacos",
+      "repository": "https://github.com/alibaba/nacos",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 33565,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications."
+    },
+    {
+      "name": "pm-skills",
+      "repository": "https://github.com/phuryn/pm-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 28679,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth."
+    },
+    {
+      "name": "planning-with-files",
+      "repository": "https://github.com/OthmanAdi/planning-with-files",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 28469,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn…"
+    },
+    {
+      "name": "spree",
+      "repository": "https://github.com/spree/spree",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 15885,
+      "license": "BSD-3-Clause",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own…"
+    },
+    {
+      "name": "cc-haha",
+      "repository": "https://github.com/NanmiCoder/cc-haha",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 15793,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent des…"
+    },
+    {
+      "name": "claude-skills",
+      "repository": "https://github.com/Jeffallan/claude-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12654,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer."
+    },
+    {
+      "name": "skills-manager",
+      "repository": "https://github.com/xingkongliang/skills-manager",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 8057,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
+    },
+    {
+      "name": "registry",
+      "repository": "https://github.com/modelcontextprotocol/registry",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 7552,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A community driven registry service for Model Context Protocol (MCP) servers."
+    },
+    {
+      "name": "agent-skills",
+      "repository": "https://github.com/tech-leads-club/agent-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 7260,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence."
+    },
+    {
+      "name": "skillhub",
+      "repository": "https://github.com/iflytek/skillhub",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5568,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker…"
+    },
+    {
+      "name": "archestra",
+      "repository": "https://github.com/archestra-ai/archestra",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 4477,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator"
+    },
+    {
+      "name": "buildwithclaude",
+      "repository": "https://github.com/davepoon/buildwithclaude",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3851,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw"
+    },
+    {
+      "name": "solana-mcp-vybe",
+      "repository": "https://github.com/vybenetwork/solana-mcp-vybe",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3442,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Public Solana MCP registry metadata for Vybe Solana API"
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/wondelai/skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3271,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & ot…"
+    },
+    {
+      "name": "tons-of-skills-marketplace",
+      "repository": "https://github.com/jeremylongshore/tons-of-skills-marketplace",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2990,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com."
+    },
+    {
+      "name": "headcount",
+      "repository": "https://github.com/cbrock84/headcount",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2622,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle t…"
+    },
+    {
+      "name": "agent-skills-platform",
+      "repository": "https://github.com/FrancyJGLisboa/agent-skills-platform",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2420,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, updates, rollback, quarantine, and 17-platform di…"
+    },
+    {
+      "name": "awesome-claude-plugins",
+      "repository": "https://github.com/composio-community/awesome-claude-plugins",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2024,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system."
+    },
+    {
+      "name": "skills-hub",
+      "repository": "https://github.com/qufei1993/skills-hub",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1919,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync eve…"
+    },
+    {
+      "name": "pg-aiguide",
+      "repository": "https://github.com/timescale/pg-aiguide",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1893,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code."
+    },
+    {
+      "name": "awesome-claude-plugins",
+      "repository": "https://github.com/quemsah/awesome-claude-plugins",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1776,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Automated index of Claude Code plugins and adoption metrics across GitHub repositories, powered by a Node.js/TypeScript crawler"
+    },
+    {
+      "name": "awesome-codex-plugins",
+      "repository": "https://github.com/hashgraph-online/awesome-codex-plugins",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1663,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "codex"
+      ],
+      "flags": [],
+      "description": "A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plugins at: https://hol.org/plugins/best-co…"
+    },
+    {
+      "name": "power-platform-skills",
+      "repository": "https://github.com/microsoft/power-platform-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1219,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands f…"
+    },
+    {
+      "name": "ai-agent-skills",
+      "repository": "https://github.com/MoizIbnYousaf/ai-agent-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1167,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills"
+    },
+    {
+      "name": "agent-rules-books",
+      "repository": "https://github.com/ciembor/agent-rules-books",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3479,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming b…"
+    },
+    {
+      "name": "Skills-Manager",
+      "repository": "https://github.com/jiweiyeah/Skills-Manager",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1076,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via…"
+    },
+    {
+      "name": "product-engineering",
+      "repository": "https://github.com/phuryn/product-engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1002,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
+    },
+    {
+      "name": "claude-equity-research",
+      "repository": "https://github.com/quant-sentiment-ai/claude-equity-research",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 776,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "🔌 Claude Code Plugin for institutional-grade equity research. Install with /plugin marketplace add. Generates professional buy/sell recommendations with compre…"
+    },
+    {
+      "name": "claude-skill-registry",
+      "repository": "https://github.com/majiayu000/claude-skill-registry",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 763,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Searchable Claude Code skills catalog with source-linked guides and generated registry artifacts"
+    },
+    {
+      "name": "claude-ai-music-skills",
+      "repository": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 759,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Human + AI music production workflow for Suno - skills, templates, and tools"
+    },
+    {
+      "name": "ai-research-skills",
+      "repository": "https://github.com/WenyuChiou/ai-research-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 735,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claud…"
+    },
+    {
+      "name": "tinte",
+      "repository": "https://github.com/Railly/tinte",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 638,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens."
+    },
+    {
+      "name": "claude-code-hooks",
+      "repository": "https://github.com/karanb192/claude-code-hooks",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 596,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "🪝 Claude Code hooks + an installable plugin marketplace: safety, cost, observability, productivity."
+    },
+    {
+      "name": "the-startup",
+      "repository": "https://github.com/rsmdt/the-startup",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 590,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents."
+    },
+    {
+      "name": "marketplace",
+      "repository": "https://github.com/aiskillstore/marketplace",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 510,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Security-audited skills for Claude, Codex & Claude Code. One-click install, quality verified."
+    },
+    {
+      "name": "sloptrim",
+      "repository": "https://github.com/seyedehsanhadi/sloptrim",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 450,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A local detector for AI-writing patterns. Scores every prose file your agent saves. Python standard library only, no network, no model."
+    },
+    {
+      "name": "skilld",
+      "repository": "https://github.com/skilld-dev/skilld",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 339,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source, privacy friendly skills.sh alternative for humans and agents."
+    }
+  ]
+}
