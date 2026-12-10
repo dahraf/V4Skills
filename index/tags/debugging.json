@@ -1,0 +1,429 @@
+{
+  "tag": "debugging",
+  "label": "Debugging",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "chrome-devtools-mcp",
+      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 63258,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 37257,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+    },
+    {
+      "name": "ARTEX",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 36207,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
+      "name": "n8n-mcp",
+      "repository": "https://github.com/czlonkowski/n8n-mcp",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 23370,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance"
+    },
+    {
+      "name": "Agent-Skills-for-Context-Engineering",
+      "repository": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 18510,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or…"
+    },
+    {
+      "name": "replica-skill",
+      "repository": "https://github.com/Jakeschincariol/replica-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11947,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
+    },
+    {
+      "name": "mirrord",
+      "repository": "https://github.com/metalbear-co/mirrord",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 5452,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic."
+    },
+    {
+      "name": "hexstrike-ai",
+      "repository": "https://github.com/0x4m4/hexstrike-ai",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 14340,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…"
+    },
+    {
+      "name": "radar",
+      "repository": "https://github.com/skyhook-io/radar",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 4406,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Hel…"
+    },
+    {
+      "name": "Claude-OSINT",
+      "repository": "https://github.com/elementalsouls/Claude-OSINT",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3280,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines…"
+    },
+    {
+      "name": "x64dbg-mcp-server",
+      "repository": "https://github.com/duty1g/x64dbg-mcp-server",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2973,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatib…"
+    },
+    {
+      "name": "awesome-reverse-engineering",
+      "repository": "https://github.com/morluto/awesome-reverse-engineering",
+      "kind": "directory",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2511,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols."
+    },
+    {
+      "name": "inspector",
+      "repository": "https://github.com/MCPJam/inspector",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2375,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps."
+    },
+    {
+      "name": "jshookmcp",
+      "repository": "https://github.com/vmoranv/jshookmcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 2152,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server."
+    },
+    {
+      "name": "webperf-snippets",
+      "repository": "https://github.com/nucliweb/webperf-snippets",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 1463,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Tested JavaScript snippets that measure and debug web performance. Your AI agent runs them for you, or you run them yourself in DevTools: the same code every t…"
+    },
+    {
+      "name": "airecon",
+      "repository": "https://github.com/pikpikcu/airecon",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1155,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "AIRecon is an autonomous cybersecurity agent that combines a self-hosted Large Language Model (Ollama) with a Kali Linux Docker sandbox and a Textual TUI. It i…"
+    },
+    {
+      "name": "bug-bounty-hunting-prompts",
+      "repository": "https://github.com/mdpsec/bug-bounty-hunting-prompts",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1039,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow"
+    },
+    {
+      "name": "js-reverse-mcp",
+      "repository": "https://github.com/zhizhuodemao/js-reverse-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 3130,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。"
+    },
+    {
+      "name": "cli",
+      "repository": "https://github.com/ByteAsk/cli",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 963,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "codex"
+      ],
+      "flags": [],
+      "description": "AI coding agent for your terminal, with C/C++ build, debug, sanitizer and profiling tools. A fork of OpenAI Codex CLI."
+    },
+    {
+      "name": "flow-next",
+      "repository": "https://github.com/gmickel/flow-next",
+      "kind": "plugin",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 739,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Faster than your agent alone. And better. A workflow plugin that takes a bug, idea or ticket to a verified pull request: specs, cross-model review by risk, liv…"
+    },
+    {
+      "name": "awesome-claude-skills",
+      "repository": "https://github.com/karanb192/awesome-claude-skills",
+      "kind": "directory",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 623,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, d…"
+    },
+    {
+      "name": "bug-hunter",
+      "repository": "https://github.com/codexstar69/bug-hunter",
+      "kind": "skill",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 622,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more. Multi-agen…"
+    },
+    {
+      "name": "MisakaNet",
+      "repository": "https://github.com/Ikalus1988/MisakaNet",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 570,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus."
+    },
+    {
+      "name": "ai-learning-coach",
+      "repository": "https://github.com/chrichuang218/ai-learning-coach",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 228,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI private learning coach for Codex: learn through real projects, adaptive dialogue, debugging, evidence-based mastery, and visible progress."
+    },
+    {
+      "name": "mc-agent-toolkit",
+      "repository": "https://github.com/monte-carlo-data/mc-agent-toolkit",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 98,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Official Monte Carlo toolkit for AI coding agents. Skills and plugins that bring data and agent observability — monitoring, triaging, troubleshooting, health c…"
+    },
+    {
+      "name": "Kyoko",
+      "repository": "https://github.com/kayba-ai/Kyoko",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 99,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "🔨 Kyoko is the all-in-one, fully local tool for debugging and improving your AI agents."
+    }
+  ]
+}

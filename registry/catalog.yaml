@@ -8,6 +8,12 @@ policy:
   third_party_content_is_not_relicensed: true
 
 sources:
+  - id: v4skills-original
+    repository: https://github.com/dahraf/V4Skills
+    license: MIT
+    license_evidence: LICENSE file at the repository root (added 2026-12-10).
+    review_status: original
+    notes: Skills authored in this repository. Pinned by SHA-256 in manifests/skills.lock.json.
   - id: ecc
     repository: https://github.com/affaan-m/ECC
     license: MIT
@@ -122,7 +128,105 @@ sources:
     review_status: source-reviewed-license-conditions
     notes: Large token-savings claims are unverified; audit hooks, dependencies, global config changes and installer before considering.
 
+  # Sources discovered 2026-11-15; existence confirmed, NOT reviewed for license/security/installation.
+  - id: google-modern-web-guidance
+    repository: https://github.com/GoogleChrome/modern-web-guidance-src
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; web-platform; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: chrome-devtools-mcp
+    repository: https://github.com/ChromeDevTools/chrome-devtools-mcp
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; browser-tooling; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agent-skills
+    repository: https://github.com/google/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-skills; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-gemini-cli
+    repository: https://github.com/google-gemini/gemini-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-framework; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agents-cli
+    repository: https://github.com/google/agents-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-evaluation; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: github-awesome-copilot
+    repository: https://github.com/github/awesome-copilot
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; skill-discovery; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: openai-plugins
+    repository: https://github.com/openai/plugins
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-plugins; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: cloudflare-skills
+    repository: https://github.com/cloudflare/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; edge-cloud; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: huggingface-skills
+    repository: https://github.com/huggingface/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; ai-models; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: microsoft-skills
+    repository: https://github.com/microsoft/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; engineering; priority medium; review costs, license, permissions, and pinned revision before approval."
+
 skills:
+  # Original V4Skills pilot skills: pinned in manifests/skills.lock.json, installable by scripts/skills.py.
+  - id: v4-task-planning
+    source: v4skills-original
+    path: skills/v4-task-planning
+    category: engineering-process
+    status: pilot
+    value: Dependency-aware plan with acceptance criteria and risk gates for multi-step work.
+  - id: v4-ui-audit
+    source: v4skills-original
+    path: skills/v4-ui-audit
+    category: design
+    status: pilot
+    overlap: visual-design-qa-loop; vercel.web-design-guidelines
+    value: Rendered-UI review for usability, accessibility, RTL/LTR, responsive layout and light/dark parity.
+  - id: v4-graphify-workflow
+    source: v4skills-original
+    path: skills/v4-graphify-workflow
+    category: agent-operations
+    status: pilot
+    requirements: Graphify Cloud or a local Graphify CLI
+    value: Evidence-based repository navigation, change impact and handoff with Graphify.
+  - id: visual-design-qa-loop
+    source: v4skills-original
+    path: skills/visual-design-qa-loop
+    category: design
+    status: pilot
+    overlap: v4-ui-audit
+    value: Audit, fix and re-render loop for existing UI using real browser evidence.
+  - id: find-agent-skills
+    source: v4skills-original
+    path: skills/find-agent-skills
+    category: agent-operations
+    status: pilot
+    overlap: v4hub.find-skills
+    value: Searches the V4Skills index by use case, kind and agent and proposes reviewed options without installing anything.
+
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
   - id: ecc.skill-react-patterns
     source: ecc

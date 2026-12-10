@@ -1,0 +1,680 @@
+{
+  "tag": "documentation",
+  "label": "Documentation",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "context7",
+      "repository": "https://github.com/upstash/context7",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "reviewed",
+      "stars": 66208,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Context7 Platform -- Up-to-date docs for AI agents"
+    },
+    {
+      "name": "graphify",
+      "repository": "https://github.com/Graphify-Labs/graphify",
+      "kind": "skill",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 159383,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…"
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "repository": "https://github.com/DeusData/codebase-memory-mcp",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 49884,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "aider",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
+    },
+    {
+      "name": "cli",
+      "repository": "https://github.com/googleworkspace/cli",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 32712,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "gemini-cli",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Community CLI for Google Workspace APIs."
+    },
+    {
+      "name": "agentskills",
+      "repository": "https://github.com/agentskills/agentskills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 28044,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Specification and documentation for Agent Skills"
+    },
+    {
+      "name": "xerj",
+      "repository": "https://github.com/xerj-org/xerj",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26815,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…"
+    },
+    {
+      "name": "cli",
+      "repository": "https://github.com/larksuite/cli",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 18370,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base,…"
+    },
+    {
+      "name": "Skill_Seekers",
+      "repository": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 15471,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection"
+    },
+    {
+      "name": "genoffice",
+      "repository": "https://github.com/genspark-ai/genoffice",
+      "kind": "skill",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 13978,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Cla…"
+    },
+    {
+      "name": "repowise",
+      "repository": "https://github.com/repowise-dev/repowise",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 8576,
+      "license": "AGPL-3.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function."
+    },
+    {
+      "name": "open-knowledge",
+      "repository": "https://github.com/inkeep/open-knowledge",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4974,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Beautiful, AI-native markdown IDE and LLM wiki"
+    },
+    {
+      "name": "SimpleEnglish",
+      "repository": "https://github.com/AminBlg/SimpleEnglish",
+      "kind": "skill",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4850,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical"
+    },
+    {
+      "name": "awesome-openclaw-tutorial",
+      "repository": "https://github.com/xianyu110/awesome-openclaw-tutorial",
+      "kind": "directory",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 4579,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部"
+    },
+    {
+      "name": "google_workspace_mcp",
+      "repository": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 3650,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool"
+    },
+    {
+      "name": "cortex",
+      "repository": "https://github.com/cortex-docs/cortex",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3284,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown."
+    },
+    {
+      "name": "kotlin-footguns",
+      "repository": "https://github.com/maxrave-dev/kotlin-footguns",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3183,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentatio…"
+    },
+    {
+      "name": "readme-ai",
+      "repository": "https://github.com/eli64s/readme-ai",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3017,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "README file generator, powered by AI."
+    },
+    {
+      "name": "beautify-github-readme",
+      "repository": "https://github.com/oil-oil/beautify-github-readme",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2076,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。"
+    },
+    {
+      "name": "mcp",
+      "repository": "https://github.com/MicrosoftDocs/mcp",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2040,
+      "license": "CC-BY-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "github-copilot",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples."
+    },
+    {
+      "name": "gflow-cli",
+      "repository": "https://github.com/ffroliva/gflow-cli",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 1977,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or…"
+    },
+    {
+      "name": "pg-aiguide",
+      "repository": "https://github.com/timescale/pg-aiguide",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1893,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code."
+    },
+    {
+      "name": "mex",
+      "repository": "https://github.com/mex-memory/mex",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1808,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Team memory for engineers and their AI agents. Lives in your repo. Shared through Git."
+    },
+    {
+      "name": "awesome-design-skills",
+      "repository": "https://github.com/bergside/awesome-design-skills",
+      "kind": "directory",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 3991,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools"
+    },
+    {
+      "name": "artideck",
+      "repository": "https://github.com/Innei/artideck",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1205,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and p…"
+    },
+    {
+      "name": "ref-tools-mcp",
+      "repository": "https://github.com/ref-tools/ref-tools-mcp",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1190,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Helping coding agents never make mistakes working with public or private libraries without wasting the context window."
+    },
+    {
+      "name": "secfoo",
+      "repository": "https://github.com/secfoo-com/secfoo",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1104,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Security review, orchestrated by your coding agent. SAST, secret scanning, SCA, threat modeling and architecture review with Claude Code, Copilot, Codex, Gemin…"
+    },
+    {
+      "name": "agent-toolkit",
+      "repository": "https://github.com/softaworks/agent-toolkit",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2761,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentat…"
+    },
+    {
+      "name": "claude-token-optimizer",
+      "repository": "https://github.com/nadimtuhin/claude-token-optimizer",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 684,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small."
+    },
+    {
+      "name": "xiaobai-kanban",
+      "repository": "https://github.com/supercli-site/xiaobai-kanban",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 659,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [],
+      "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
+    },
+    {
+      "name": "memory.cpp",
+      "repository": "https://github.com/KirtiRamchandani/memory.cpp",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 639,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Your repo remembers: local-first AI memory and context control plane for developers and coding agents."
+    },
+    {
+      "name": "Pretty-mermaid-skills",
+      "repository": "https://github.com/imxv/Pretty-mermaid-skills",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 1609,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI Agent Skill to generate and render beautiful Mermaid diagrams as SVG or terminal ASCII — 15 themes, 6 diagram types, batch CLI, no browser."
+    },
+    {
+      "name": "tutor-skills",
+      "repository": "https://github.com/bevibing/tutor-skills",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 1457,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill that turns PDFs, docs, and codebases into Obsidian study vaults"
+    },
+    {
+      "name": "pdf-to-markdown",
+      "repository": "https://github.com/PSPDFKit/pdf-to-markdown",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 362,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Standalone CLI wrapper and docs for Nutrient's PDF-to-Markdown extractor"
+    },
+    {
+      "name": "riso-windowseat",
+      "repository": "https://github.com/sevenevesai/riso-windowseat",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 329,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Procedural risograph films in single HTML files (Window Seat, Roost and more), with the Claude Code skills, docs and tools to make your own."
+    },
+    {
+      "name": "ai-doc-gen",
+      "repository": "https://github.com/divar-ir/ai-doc-gen",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 773,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "AI-powered multi-agent system that automatically analyzes codebases and generates comprehensive documentation. Features GitLab integration, concurrent processi…"
+    },
+    {
+      "name": "iso-24495",
+      "repository": "https://github.com/GaZmagik/iso-24495",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 216,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "ISO 24495 Plain Language skills and plugin"
+    },
+    {
+      "name": "agent",
+      "repository": "https://github.com/taisly/agent",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 213,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Taisly Agent Kit: MCP server, CLI, SDK, and agent docs for publishing videos to TikTok, Reels, Shorts, X, and Facebook."
+    },
+    {
+      "name": "jdocmunch-mcp",
+      "repository": "https://github.com/jgravelle/jdocmunch-mcp",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 209,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Documentation retrieval for AI agents: fetch the section you need, not the whole doc. Markdown, RST, AsciiDoc, Jupyter, HTML, OpenAPI and more. Runs locally, w…"
+    },
+    {
+      "name": "context-docs",
+      "repository": "https://github.com/jaredchu/context-docs",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 164,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skills for Codex and Claude Code that preserve project context, decisions and next steps across AI sessions in plain Markdown."
+    },
+    {
+      "name": "agent-skills",
+      "repository": "https://github.com/tronghieu/agent-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 132,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Method-driven agent skills for knowledge work: strategy, research, critical thinking, data analysis, docs, slides. Works with Claude Code, Codex, Cursor and an…"
+    }
+  ]
+}

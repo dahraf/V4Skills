@@ -1,0 +1,682 @@
+{
+  "tag": "planning",
+  "label": "Planning and specs",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "archify",
+      "repository": "https://github.com/tt-a1i/archify",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 107287,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An…"
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "repository": "https://github.com/sickn33/agentic-awesome-skills",
+      "kind": "directory",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 51290,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…"
+    },
+    {
+      "name": "magpie",
+      "repository": "https://github.com/yetone/magpie",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 47552,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Wh…"
+    },
+    {
+      "name": "planning-with-files",
+      "repository": "https://github.com/OthmanAdi/planning-with-files",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 28469,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn…"
+    },
+    {
+      "name": "agentskills",
+      "repository": "https://github.com/agentskills/agentskills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 28044,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Specification and documentation for Agent Skills"
+    },
+    {
+      "name": "openGym",
+      "repository": "https://github.com/DuarteSantos8/openGym",
+      "kind": "cli-tool",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 26226,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are tr…"
+    },
+    {
+      "name": "editor",
+      "repository": "https://github.com/pascalorg/editor",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 26134,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI."
+    },
+    {
+      "name": "plannotator",
+      "repository": "https://github.com/backnotprop/plannotator",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 17125,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one…"
+    },
+    {
+      "name": "agent-orchestrator",
+      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 15734,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ cod…"
+    },
+    {
+      "name": "claude-code-system-prompts",
+      "repository": "https://github.com/Piebald-AI/claude-code-system-prompts",
+      "kind": "knowledge",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 13313,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts. Updated for each Claude Code ve…"
+    },
+    {
+      "name": "gsd-core",
+      "repository": "https://github.com/open-gsd/gsd-core",
+      "kind": "cli-tool",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 12171,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Git. Ship. Done - Core"
+    },
+    {
+      "name": "visual-explainer",
+      "repository": "https://github.com/nicobailon/visual-explainer",
+      "kind": "skill",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11685,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps"
+    },
+    {
+      "name": "zhangxuefeng-skill",
+      "repository": "https://github.com/alchaincyf/zhangxuefeng-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 10893,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。"
+    },
+    {
+      "name": "sellbird",
+      "repository": "https://github.com/ethanplusai/sellbird",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 10216,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, w…"
+    },
+    {
+      "name": "awesome-agentic-ai-zh",
+      "repository": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 9227,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文…"
+    },
+    {
+      "name": "thinkrail",
+      "repository": "https://github.com/JetBrains/thinkrail",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 8588,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "ThinkRail is the agentic IDE that gets better every time you use it"
+    },
+    {
+      "name": "Janus",
+      "repository": "https://github.com/janus-sh/Janus",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6563,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A free coding agent in your terminal. It runs on the smartest free model that is up today."
+    },
+    {
+      "name": "founder-skill",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 6376,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer pa…"
+    },
+    {
+      "name": "Jantt",
+      "repository": "https://github.com/AhmadHassan-BTed/Jantt",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 6232,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud…"
+    },
+    {
+      "name": "linkedin-agent-skill",
+      "repository": "https://github.com/Jakeschincariol/linkedin-agent-skill",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 4369,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips t…"
+    },
+    {
+      "name": "startup-skill",
+      "repository": "https://github.com/ferdinandobons/startup-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "reviewed",
+      "stars": 1351,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI agent skills for startup validation, competitive intelligence, and planning"
+    },
+    {
+      "name": "lazycodex",
+      "repository": "https://github.com/code-yeongyu/lazycodex",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3995,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex."
+    },
+    {
+      "name": "cc-sdd",
+      "repository": "https://github.com/gotalab/cc-sdd",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3800,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "windsurf",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Wi…"
+    },
+    {
+      "name": "textbee",
+      "repository": "https://github.com/textbee/textbee",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3442,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source SMS gateway. Turn your Android phone into an SMS API: send and receive SMS from your apps over REST and webhooks. Self-hostable, with a free hosted…"
+    },
+    {
+      "name": "comet",
+      "repository": "https://github.com/rpamis/comet",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3340,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Comet: agent skill harness for turning ideas into evaluated workflows"
+    },
+    {
+      "name": "open-ontologies",
+      "repository": "https://github.com/fabio-rovai/open-ontologies",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3210,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check."
+    },
+    {
+      "name": "AI-Agents-Projects-Tutorials",
+      "repository": "https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2955,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Multi-agent systems, memory, planning, reasoning loops"
+    },
+    {
+      "name": "arc-kit",
+      "repository": "https://github.com/tractorjuice/arc-kit",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2296,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design reviews."
+    },
+    {
+      "name": "qualitylayer",
+      "repository": "https://github.com/maxritter/qualitylayer",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2180,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app."
+    },
+    {
+      "name": "product-engineer-skills",
+      "repository": "https://github.com/Trystan-SA/product-engineer-skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2076,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and re…"
+    },
+    {
+      "name": "cinema-dna-21x9x3",
+      "repository": "https://github.com/dacnay816y62-hub/cinema-dna-21x9x3",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 1688,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提…"
+    },
+    {
+      "name": "golive-skill",
+      "repository": "https://github.com/mikehasa/golive-skill",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1676,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: dete…"
+    },
+    {
+      "name": "Empryo",
+      "repository": "https://github.com/proxysoul/Empryo",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1667,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you alre…"
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/dzhng/skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1541,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review.…"
+    },
+    {
+      "name": "agent-plugins-spec",
+      "repository": "https://github.com/agentplugins/agent-plugins-spec",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1513,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Agent Plugins — An open standard for packaging agent extensions as distributable plugins"
+    },
+    {
+      "name": "SWE-AF",
+      "repository": "https://github.com/Agent-Field/SWE-AF",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1154,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli"
+      ],
+      "flags": [],
+      "description": "Autonomous software engineering fleet of AI agents for production-grade PRs on AgentField: plan, code, test, and ship."
+    },
+    {
+      "name": "SeeCode",
+      "repository": "https://github.com/Aryanutkarsh/SeeCode",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1143,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec."
+    },
+    {
+      "name": "instagram-skills",
+      "repository": "https://github.com/sergebulaev/instagram-skills",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1029,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora…"
+    },
+    {
+      "name": "agent-toolkit",
+      "repository": "https://github.com/softaworks/agent-toolkit",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2761,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentat…"
+    },
+    {
+      "name": "codex-on-crack",
+      "repository": "https://github.com/ethanplusai/codex-on-crack",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 830,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Coordinate your models from Codex. Plan, delegate, use host tools, and review work across workspaces. Formerly Astra Flash Orchestrator."
+    }
+  ]
+}

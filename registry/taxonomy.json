@@ -1,0 +1,897 @@
+{
+  "schema_version": 1,
+  "about": "Controlled vocabulary for classifying every catalogued resource. Dimensions are independent: one kind, one category, any number of use-case tags, agents and a cost model. Keywords drive automatic classification of discovered resources and search; aliases include Persian search terms. Implements M0 of docs/architecture/TAXONOMY_COMMUNITY_RFC.md.",
+  "kinds": {
+    "skill": {
+      "label": "Skill",
+      "keywords": [
+        "skill.md",
+        "agent skill",
+        "claude skill",
+        "skill for"
+      ]
+    },
+    "skill-collection": {
+      "label": "Skill collection",
+      "keywords": [
+        "skills collection",
+        "collection of skills",
+        "skill library",
+        "skills for claude",
+        "agent skills",
+        "skills pack",
+        "skills",
+        "agentic skills"
+      ]
+    },
+    "mcp-server": {
+      "label": "MCP server",
+      "keywords": [
+        "mcp server",
+        "mcp-server",
+        "model context protocol"
+      ]
+    },
+    "coding-agent": {
+      "label": "Coding agent",
+      "keywords": [
+        "coding agent",
+        "ai coding",
+        "terminal agent",
+        "pair programming",
+        "ai pair programmer",
+        "agentic coding",
+        "software engineering agent",
+        "code agent"
+      ]
+    },
+    "agent-framework": {
+      "label": "Agent framework",
+      "keywords": [
+        "agent framework",
+        "multi-agent framework",
+        "build agents",
+        "agent sdk",
+        "agents sdk",
+        "llm framework"
+      ]
+    },
+    "plugin": {
+      "label": "Plugin / extension",
+      "keywords": [
+        "plugin",
+        "extension",
+        "vscode extension",
+        "hooks"
+      ]
+    },
+    "cli-tool": {
+      "label": "CLI / tool",
+      "keywords": [
+        "cli",
+        "command line",
+        "command-line",
+        "tool"
+      ]
+    },
+    "directory": {
+      "label": "Directory / awesome list",
+      "keywords": [
+        "awesome",
+        "curated list",
+        "directory",
+        "marketplace",
+        "registry",
+        "catalog"
+      ]
+    },
+    "knowledge": {
+      "label": "Guide / knowledge",
+      "keywords": [
+        "guide",
+        "best practices",
+        "tutorial",
+        "course",
+        "prompts",
+        "cheatsheet",
+        "handbook"
+      ]
+    },
+    "agent-app": {
+      "label": "Agent app or platform",
+      "keywords": [
+        "agent",
+        "agents",
+        "assistant",
+        "platform",
+        "interface",
+        "desktop app",
+        "chatbot",
+        "self-hosted",
+        "web ui",
+        "webui"
+      ]
+    }
+  },
+  "kind_priority": [
+    "directory",
+    "mcp-server",
+    "skill-collection",
+    "skill",
+    "coding-agent",
+    "agent-framework",
+    "plugin",
+    "knowledge",
+    "agent-app",
+    "cli-tool"
+  ],
+  "categories": {
+    "ai-agents": {
+      "label": "AI agents and agent operations",
+      "aliases": [
+        "ایجنت",
+        "عامل هوشمند"
+      ]
+    },
+    "software-engineering": {
+      "label": "Software engineering",
+      "aliases": [
+        "برنامه نویسی",
+        "توسعه نرم افزار"
+      ]
+    },
+    "design-creative": {
+      "label": "Design and creative",
+      "aliases": [
+        "طراحی",
+        "رابط کاربری"
+      ]
+    },
+    "security-devops": {
+      "label": "Security and DevOps",
+      "aliases": [
+        "امنیت",
+        "دواپس",
+        "استقرار"
+      ]
+    },
+    "data-research": {
+      "label": "Data and research",
+      "aliases": [
+        "داده",
+        "تحقیق",
+        "پژوهش"
+      ]
+    },
+    "product-business": {
+      "label": "Product and business",
+      "aliases": [
+        "محصول",
+        "کسب و کار"
+      ]
+    },
+    "marketing-content": {
+      "label": "Marketing and content",
+      "aliases": [
+        "بازاریابی",
+        "محتوا"
+      ]
+    },
+    "automation-productivity": {
+      "label": "Automation and productivity",
+      "aliases": [
+        "اتوماسیون",
+        "بهره وری"
+      ]
+    }
+  },
+  "tags": {
+    "token-efficiency": {
+      "category": "ai-agents",
+      "label": "Token and cost saving",
+      "keywords": [
+        "tokens",
+        "token usage",
+        "token savings",
+        "token saving",
+        "save tokens",
+        "token cost",
+        "token efficient",
+        "token-efficient",
+        "context compression",
+        "compress",
+        "compression",
+        "cost saving",
+        "reduce cost",
+        "context window",
+        "context-window",
+        "token optimization",
+        "token budget"
+      ],
+      "aliases": [
+        "توکن",
+        "مصرف توکن",
+        "کاهش هزینه",
+        "صرفه جویی"
+      ]
+    },
+    "memory-learning": {
+      "category": "ai-agents",
+      "label": "Memory and learning",
+      "keywords": [
+        "memory",
+        "long-term memory",
+        "remember",
+        "self-improving",
+        "self improving",
+        "continual learning",
+        "knowledge graph",
+        "lessons",
+        "reflection",
+        "learn from",
+        "learns",
+        "agent learning",
+        "persistent memory"
+      ],
+      "aliases": [
+        "حافظه",
+        "یادگیری",
+        "یادگیرنده"
+      ]
+    },
+    "context-retrieval": {
+      "category": "ai-agents",
+      "label": "Code search and context",
+      "keywords": [
+        "code search",
+        "codebase",
+        "code graph",
+        "repository map",
+        "repo map",
+        "semantic search",
+        "rag",
+        "retrieval",
+        "embeddings",
+        "indexing",
+        "documentation lookup",
+        "context engine"
+      ],
+      "aliases": [
+        "جستجوی کد",
+        "کانتکست"
+      ]
+    },
+    "skill-discovery": {
+      "category": "ai-agents",
+      "label": "Skill and tool discovery",
+      "keywords": [
+        "find skills",
+        "skill discovery",
+        "skill manager",
+        "skills manager",
+        "install skills",
+        "skill installer",
+        "marketplace",
+        "registry"
+      ],
+      "aliases": [
+        "پیدا کردن مهارت",
+        "مهارت",
+        "اسکیل"
+      ]
+    },
+    "orchestration": {
+      "category": "ai-agents",
+      "label": "Multi-agent orchestration",
+      "keywords": [
+        "multi-agent",
+        "orchestration",
+        "orchestrator",
+        "subagent",
+        "sub-agent",
+        "swarm",
+        "parallel agents",
+        "workflow engine"
+      ],
+      "aliases": [
+        "چند عاملی",
+        "هماهنگی"
+      ]
+    },
+    "model-routing": {
+      "category": "ai-agents",
+      "label": "Model routing and local models",
+      "keywords": [
+        "router",
+        "routing",
+        "local model",
+        "local llm",
+        "ollama",
+        "openrouter",
+        "llama.cpp",
+        "byok",
+        "proxy",
+        "gateway"
+      ],
+      "aliases": [
+        "مدل محلی",
+        "مسیریابی مدل"
+      ]
+    },
+    "prompt-engineering": {
+      "category": "ai-agents",
+      "label": "Prompts and agent instructions",
+      "keywords": [
+        "prompt",
+        "prompts",
+        "system prompt",
+        "agents.md",
+        "claude.md",
+        "instructions",
+        "rules",
+        "cursor rules"
+      ],
+      "aliases": [
+        "پرامپت",
+        "دستورالعمل"
+      ]
+    },
+    "planning": {
+      "category": "software-engineering",
+      "label": "Planning and specs",
+      "keywords": [
+        "plan",
+        "planning",
+        "spec",
+        "specification",
+        "prd",
+        "requirements",
+        "task breakdown",
+        "roadmap"
+      ],
+      "aliases": [
+        "برنامه ریزی",
+        "مشخصات"
+      ]
+    },
+    "code-review": {
+      "category": "software-engineering",
+      "label": "Code review",
+      "keywords": [
+        "code review",
+        "review",
+        "pull request",
+        "pr review",
+        "lint",
+        "linter",
+        "refactor"
+      ],
+      "aliases": [
+        "بازبینی کد",
+        "ریویو"
+      ]
+    },
+    "testing": {
+      "category": "software-engineering",
+      "label": "Testing and TDD",
+      "keywords": [
+        "test",
+        "tests",
+        "testing",
+        "tdd",
+        "unit test",
+        "e2e",
+        "qa"
+      ],
+      "aliases": [
+        "تست",
+        "آزمون"
+      ]
+    },
+    "debugging": {
+      "category": "software-engineering",
+      "label": "Debugging",
+      "keywords": [
+        "debug",
+        "debugging",
+        "bug",
+        "bugs",
+        "root cause",
+        "troubleshoot",
+        "troubleshooting"
+      ],
+      "aliases": [
+        "دیباگ",
+        "رفع اشکال"
+      ]
+    },
+    "frontend": {
+      "category": "software-engineering",
+      "label": "Frontend and web",
+      "keywords": [
+        "frontend",
+        "front-end",
+        "react",
+        "next.js",
+        "nextjs",
+        "vue",
+        "svelte",
+        "tailwind",
+        "css",
+        "web app"
+      ],
+      "aliases": [
+        "فرانت اند",
+        "وب"
+      ]
+    },
+    "backend": {
+      "category": "software-engineering",
+      "label": "Backend, APIs and databases",
+      "keywords": [
+        "backend",
+        "back-end",
+        "rest api",
+        "graphql",
+        "database",
+        "databases",
+        "sql",
+        "postgres",
+        "postgresql",
+        "supabase",
+        "mysql",
+        "mongodb"
+      ],
+      "aliases": [
+        "بک اند",
+        "پایگاه داده"
+      ]
+    },
+    "mobile": {
+      "category": "software-engineering",
+      "label": "Mobile apps",
+      "keywords": [
+        "mobile",
+        "ios",
+        "android",
+        "react native",
+        "flutter",
+        "swift",
+        "kotlin"
+      ],
+      "aliases": [
+        "موبایل",
+        "اپلیکیشن"
+      ]
+    },
+    "documentation": {
+      "category": "software-engineering",
+      "label": "Documentation",
+      "keywords": [
+        "documentation",
+        "docs",
+        "readme",
+        "docstring",
+        "technical writing"
+      ],
+      "aliases": [
+        "مستندات",
+        "مستندسازی"
+      ]
+    },
+    "ui-ux-design": {
+      "category": "design-creative",
+      "label": "UI/UX design",
+      "keywords": [
+        "ui",
+        "ux",
+        "ui/ux",
+        "design system",
+        "figma",
+        "user interface",
+        "visual design",
+        "taste",
+        "landing page"
+      ],
+      "aliases": [
+        "طراحی رابط",
+        "یو آی",
+        "تجربه کاربری"
+      ]
+    },
+    "accessibility": {
+      "category": "design-creative",
+      "label": "Accessibility",
+      "keywords": [
+        "accessibility",
+        "a11y",
+        "wcag",
+        "screen reader"
+      ],
+      "aliases": [
+        "دسترس پذیری"
+      ]
+    },
+    "media-generation": {
+      "category": "design-creative",
+      "label": "Image, video and audio",
+      "keywords": [
+        "image",
+        "video",
+        "audio",
+        "music",
+        "slides",
+        "presentation",
+        "diagram",
+        "canvas",
+        "3d"
+      ],
+      "aliases": [
+        "تصویر",
+        "ویدیو",
+        "اسلاید"
+      ]
+    },
+    "browser-automation": {
+      "category": "automation-productivity",
+      "label": "Browser automation",
+      "keywords": [
+        "browser",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "chrome",
+        "devtools",
+        "web automation",
+        "scraping",
+        "scraper",
+        "crawl"
+      ],
+      "aliases": [
+        "مرورگر",
+        "اتوماسیون وب",
+        "اسکرپ"
+      ]
+    },
+    "workflow-automation": {
+      "category": "automation-productivity",
+      "label": "Workflow automation",
+      "keywords": [
+        "automation",
+        "automate",
+        "workflow",
+        "n8n",
+        "zapier",
+        "cron",
+        "integrations"
+      ],
+      "aliases": [
+        "گردش کار",
+        "خودکارسازی"
+      ]
+    },
+    "office-docs": {
+      "category": "automation-productivity",
+      "label": "Office documents",
+      "keywords": [
+        "pdf",
+        "docx",
+        "xlsx",
+        "pptx",
+        "excel",
+        "word",
+        "spreadsheet",
+        "notion",
+        "obsidian"
+      ],
+      "aliases": [
+        "پی دی اف",
+        "اکسل",
+        "ورد"
+      ]
+    },
+    "security-audit": {
+      "category": "security-devops",
+      "label": "Security audit",
+      "keywords": [
+        "security",
+        "vulnerability",
+        "audit",
+        "pentest",
+        "secure",
+        "owasp",
+        "secrets",
+        "threat"
+      ],
+      "aliases": [
+        "امنیت",
+        "آسیب پذیری"
+      ]
+    },
+    "devops-deploy": {
+      "category": "security-devops",
+      "label": "DevOps and deployment",
+      "keywords": [
+        "devops",
+        "deploy",
+        "deployment",
+        "docker",
+        "kubernetes",
+        "ci/cd",
+        "github actions",
+        "terraform",
+        "cloud",
+        "aws",
+        "cloudflare",
+        "infrastructure"
+      ],
+      "aliases": [
+        "استقرار",
+        "دیپلوی",
+        "زیرساخت"
+      ]
+    },
+    "observability": {
+      "category": "security-devops",
+      "label": "Observability and monitoring",
+      "keywords": [
+        "observability",
+        "monitoring",
+        "logs",
+        "tracing",
+        "telemetry",
+        "metrics",
+        "sentry"
+      ],
+      "aliases": [
+        "مانیتورینگ",
+        "لاگ"
+      ]
+    },
+    "web-research": {
+      "category": "data-research",
+      "label": "Web search and research",
+      "keywords": [
+        "web search",
+        "search engine",
+        "research",
+        "deep research",
+        "fetch",
+        "news",
+        "arxiv"
+      ],
+      "aliases": [
+        "جستجوی وب",
+        "تحقیق"
+      ]
+    },
+    "data-analysis": {
+      "category": "data-research",
+      "label": "Data analysis",
+      "keywords": [
+        "data analysis",
+        "analytics",
+        "dataframe",
+        "pandas",
+        "notebook",
+        "jupyter",
+        "visualization",
+        "chart",
+        "bigquery",
+        "csv"
+      ],
+      "aliases": [
+        "تحلیل داده",
+        "نمودار"
+      ]
+    },
+    "finance": {
+      "category": "data-research",
+      "label": "Finance and markets",
+      "keywords": [
+        "finance",
+        "financial",
+        "stock",
+        "trading",
+        "crypto",
+        "market data",
+        "investment"
+      ],
+      "aliases": [
+        "مالی",
+        "بورس",
+        "سرمایه گذاری"
+      ]
+    },
+    "product-management": {
+      "category": "product-business",
+      "label": "Product management",
+      "keywords": [
+        "product manager",
+        "product management",
+        "user research",
+        "startup",
+        "pitch",
+        "okr",
+        "strategy"
+      ],
+      "aliases": [
+        "مدیریت محصول",
+        "استارتاپ"
+      ]
+    },
+    "marketing-seo": {
+      "category": "marketing-content",
+      "label": "Marketing and SEO",
+      "keywords": [
+        "marketing",
+        "seo",
+        "copywriting",
+        "social media",
+        "instagram",
+        "twitter",
+        "youtube",
+        "content creation",
+        "newsletter",
+        "ads"
+      ],
+      "aliases": [
+        "بازاریابی",
+        "سئو",
+        "شبکه اجتماعی",
+        "اینستاگرام"
+      ]
+    },
+    "writing": {
+      "category": "marketing-content",
+      "label": "Writing and editing",
+      "keywords": [
+        "writing",
+        "writer",
+        "editing",
+        "blog",
+        "humanize",
+        "translation",
+        "translate"
+      ],
+      "aliases": [
+        "نویسندگی",
+        "ترجمه"
+      ]
+    }
+  },
+  "agents": {
+    "claude-code": {
+      "label": "Claude Code",
+      "keywords": [
+        "claude code",
+        "claude-code",
+        "claude"
+      ]
+    },
+    "codex": {
+      "label": "Codex",
+      "keywords": [
+        "codex"
+      ]
+    },
+    "opencode": {
+      "label": "OpenCode",
+      "keywords": [
+        "opencode"
+      ]
+    },
+    "gemini-cli": {
+      "label": "Gemini CLI",
+      "keywords": [
+        "gemini cli",
+        "gemini-cli"
+      ]
+    },
+    "cursor": {
+      "label": "Cursor",
+      "keywords": [
+        "cursor"
+      ]
+    },
+    "github-copilot": {
+      "label": "GitHub Copilot",
+      "keywords": [
+        "copilot"
+      ]
+    },
+    "cline": {
+      "label": "Cline / Roo Code",
+      "keywords": [
+        "cline",
+        "roo code",
+        "roo-code",
+        "kilo code"
+      ]
+    },
+    "goose": {
+      "label": "Goose",
+      "keywords": [
+        "goose"
+      ]
+    },
+    "aider": {
+      "label": "Aider",
+      "keywords": [
+        "aider"
+      ]
+    },
+    "windsurf": {
+      "label": "Windsurf",
+      "keywords": [
+        "windsurf"
+      ]
+    },
+    "any-mcp-client": {
+      "label": "Any MCP client",
+      "keywords": [
+        "mcp"
+      ]
+    },
+    "any-agent-skills": {
+      "label": "Any Agent Skills agent",
+      "keywords": [
+        "skill.md",
+        "agent skills",
+        "agentskills"
+      ]
+    }
+  },
+  "cost": {
+    "free-oss": "Open-source license; runs locally or self-hosted with no fee.",
+    "free-byok": "Free software, but you bring your own model API key or local model.",
+    "freemium": "Usable free tier with paid upgrades.",
+    "paid": "Requires payment.",
+    "unknown": "Not yet established."
+  },
+  "statuses": [
+    "discovered",
+    "reviewed",
+    "pilot",
+    "approved",
+    "rejected",
+    "deprecated"
+  ],
+  "skill_topics": [
+    "agent-skills",
+    "claude-skills",
+    "claude-code-skills",
+    "skill-md",
+    "codex-skills",
+    "skills",
+    "agent-skill",
+    "claude-skill"
+  ],
+  "relevance_keywords": [
+    "ai",
+    "llm",
+    "llms",
+    "agent",
+    "agents",
+    "agentic",
+    "claude",
+    "codex",
+    "gpt",
+    "openai",
+    "mcp",
+    "skill",
+    "skills",
+    "copilot",
+    "cursor",
+    "gemini",
+    "prompt",
+    "prompts",
+    "model",
+    "models",
+    "chatgpt",
+    "anthropic",
+    "ollama",
+    "rag",
+    "opencode"
+  ]
+}

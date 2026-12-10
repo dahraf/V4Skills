@@ -1,0 +1,262 @@
+{
+  "tag": "accessibility",
+  "label": "Accessibility",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "agent-desktop",
+      "repository": "https://github.com/vercel-labs/agent-desktop",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 28723,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Computer use CLI for AI agents"
+    },
+    {
+      "name": "app-store-compliance",
+      "repository": "https://github.com/mjmirza/app-store-compliance",
+      "kind": "skill",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11697,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest an…"
+    },
+    {
+      "name": "anti-slop",
+      "repository": "https://github.com/miqdadbadjuber/anti-slop",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 11199,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code."
+    },
+    {
+      "name": "scroll-craft",
+      "repository": "https://github.com/nateherkai/scroll-craft",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 6167,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code…"
+    },
+    {
+      "name": "design-extract",
+      "repository": "https://github.com/Manavarya09/design-extract",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 5302,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "windsurf",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-pla…"
+    },
+    {
+      "name": "unslop-anything",
+      "repository": "https://github.com/erkamyaman/unslop-anything",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 3503,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+    },
+    {
+      "name": "ux-ui-agent-skills",
+      "repository": "https://github.com/plugin87/ux-ui-agent-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3301,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework co…"
+    },
+    {
+      "name": "lcu",
+      "repository": "https://github.com/amontlabs/lcu",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 2633,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Codex computer use, decoupled from the app, for usage inside any harness."
+    },
+    {
+      "name": "seo-audit-skill",
+      "repository": "https://github.com/seo-skills/seo-audit-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1234,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security he…"
+    },
+    {
+      "name": "web-quality-skills",
+      "repository": "https://github.com/addyosmani/web-quality-skills",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 3192,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
+    },
+    {
+      "name": "swift-ios-skills",
+      "repository": "https://github.com/dpearson2699/swift-ios-skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1347,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks"
+    },
+    {
+      "name": "Agent-Skills",
+      "repository": "https://github.com/TheGoat395/Agent-Skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 141,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "80 Agent Skills for frontend, accessibility, motion and QA work, with a public benchmark graded by hidden checks. Works in Codex, Claude Code, Grok Build, Gemi…"
+    },
+    {
+      "name": "v4-ui-audit",
+      "repository": "https://github.com/dahraf/V4Skills/tree/main/skills/v4-ui-audit",
+      "kind": "skill",
+      "category": "design-creative",
+      "status": "pilot",
+      "stars": 0,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Use for reviewing a rendered dashboard, web app, or mobile UI for usability, interaction, accessibility, RTL/LTR, responsive layout and light/dark parity befor…"
+    },
+    {
+      "name": "refactoring-ui-skill",
+      "repository": "https://github.com/jaywilburn/refactoring-ui-skill",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 119,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill for professional UI design based on Refactoring UI principles. Covers hierarchy, typography, color, spacing, dark mode, forms, accessibility, and a…"
+    },
+    {
+      "name": "design-skill-os",
+      "repository": "https://github.com/frhscopex/design-skill-os",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 59,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The elite design intelligence layer for AI agents, synthesized from 10+ legendary design books. It primes your AI with the collective strategic wisdom of maste…"
+    }
+  ]
+}

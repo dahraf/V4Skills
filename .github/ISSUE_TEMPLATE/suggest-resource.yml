@@ -1,0 +1,35 @@
+name: Suggest a resource
+description: Suggest a skill, agent, MCP server or tool for the index
+labels: ["type:resource", "status:needs-triage"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [skill, skill-collection, mcp-server, coding-agent, agent-framework, plugin, cli-tool, agent-app, directory, knowledge]
+    validations:
+      required: true
+  - type: input
+    id: use-cases
+    attributes:
+      label: Use cases
+      description: Tags from registry/taxonomy.json, e.g. token-efficiency, memory-learning, browser-automation
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do and which agents does it work with?
+      description: Say what you checked yourself and what is only claimed by its README.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and cost
+      placeholder: MIT, free; or needs an API key

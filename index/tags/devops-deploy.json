@@ -1,0 +1,650 @@
+{
+  "tag": "devops-deploy",
+  "label": "DevOps and deployment",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "n8n",
+      "repository": "https://github.com/n8n-io/n8n",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 213688,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "name": "AutoGPT",
+      "repository": "https://github.com/Significant-Gravitas/AutoGPT",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 188423,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mod…"
+    },
+    {
+      "name": "dify",
+      "repository": "https://github.com/langgenius/dify",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 162780,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move…"
+    },
+    {
+      "name": "browser-use",
+      "repository": "https://github.com/browser-use/browser-use",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 123182,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7."
+    },
+    {
+      "name": "Agent-Reach",
+      "repository": "https://github.com/Panniantong/Agent-Reach",
+      "kind": "agent-app",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 119242,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+    },
+    {
+      "name": "crawl4ai",
+      "repository": "https://github.com/unclecode/crawl4ai",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 88789,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…"
+    },
+    {
+      "name": "ruflo",
+      "repository": "https://github.com/ruvnet/ruflo",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 84004,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive m…"
+    },
+    {
+      "name": "netdata",
+      "repository": "https://github.com/netdata/netdata",
+      "kind": "cli-tool",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 81851,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry ·…"
+    },
+    {
+      "name": "TrendRadar",
+      "repository": "https://github.com/sansan0/TrendRadar",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 64284,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 +…"
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "repository": "https://github.com/DeusData/codebase-memory-mcp",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 49884,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "aider",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
+    },
+    {
+      "name": "AstrBot",
+      "repository": "https://github.com/AstrBotDevs/AstrBot",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 48240,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨"
+    },
+    {
+      "name": "kong",
+      "repository": "https://github.com/Kong/kong",
+      "kind": "cli-tool",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 44475,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "🦍 The API and AI Gateway"
+    },
+    {
+      "name": "postiz-app",
+      "repository": "https://github.com/gitroomhq/postiz-app",
+      "kind": "agent-app",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 43486,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "📨 The ultimate agentic social media scheduling tool 🤖"
+    },
+    {
+      "name": "tidb",
+      "repository": "https://github.com/pingcap/tidb",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 40817,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si…"
+    },
+    {
+      "name": "PDFMathTranslate",
+      "repository": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+      "kind": "cli-tool",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 38966,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/…"
+    },
+    {
+      "name": "QwenPaw",
+      "repository": "https://github.com/agentscope-ai/QwenPaw",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 38673,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities."
+    },
+    {
+      "name": "Anthropic-Cybersecurity-Skills",
+      "repository": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 37369,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Frau…"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 37257,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+    },
+    {
+      "name": "ARTEX",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 36207,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
+      "name": "nacos",
+      "repository": "https://github.com/alibaba/nacos",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 33565,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications."
+    },
+    {
+      "name": "dbx",
+      "repository": "https://github.com/t8y2/dbx",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 32899,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI…"
+    },
+    {
+      "name": "supermemory",
+      "repository": "https://github.com/supermemoryai/supermemory",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 32161,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era."
+    },
+    {
+      "name": "OpenMausBot",
+      "repository": "https://github.com/milind-soni/OpenMausBot",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 31697,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use"
+    },
+    {
+      "name": "nanoclaw",
+      "repository": "https://github.com/nanocoai/nanoclaw",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 31252,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude…"
+    },
+    {
+      "name": "FastGPT",
+      "repository": "https://github.com/labring/FastGPT",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 30189,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an…"
+    },
+    {
+      "name": "Chat2DB",
+      "repository": "https://github.com/OtterMind/Chat2DB",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 28393,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, mana…"
+    },
+    {
+      "name": "awesome-n8n-templates",
+      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26766,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
+    },
+    {
+      "name": "stagehand",
+      "repository": "https://github.com/browserbase/stagehand",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 26298,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
+    },
+    {
+      "name": "openGym",
+      "repository": "https://github.com/DuarteSantos8/openGym",
+      "kind": "cli-tool",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 26226,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are tr…"
+    },
+    {
+      "name": "kratos",
+      "repository": "https://github.com/go-kratos/kratos",
+      "kind": "cli-tool",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 26053,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Your ultimate Go microservices framework for the cloud-native era."
+    },
+    {
+      "name": "theia",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 21818,
+      "license": "EPL-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platfo…"
+    },
+    {
+      "name": "Douyin_TikTok_Download_API",
+      "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 21851,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
+    },
+    {
+      "name": "CompanyOS",
+      "repository": "https://github.com/kortix-ai/CompanyOS",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 20890,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and…"
+    },
+    {
+      "name": "browser-harness",
+      "repository": "https://github.com/browser-use/browser-harness",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 19440,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT."
+    },
+    {
+      "name": "Memori",
+      "repository": "https://github.com/MemoriLabs/Memori",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 18383,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production…"
+    },
+    {
+      "name": "trigger.dev",
+      "repository": "https://github.com/triggerdotdev/trigger.dev",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 16935,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Trigger.dev – build and deploy durable AI agents and workflows"
+    },
+    {
+      "name": "docker-android",
+      "repository": "https://github.com/budtmo/docker-android",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 16285,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent"
+    },
+    {
+      "name": "TREK",
+      "repository": "https://github.com/liketrek/TREK",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16245,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server,…"
+    },
+    {
+      "name": "spree",
+      "repository": "https://github.com/spree/spree",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 15885,
+      "license": "BSD-3-Clause",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own…"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "repository": "https://github.com/kajisho5/ffmpeg-skill",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 15678,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, ref…"
+    }
+  ]
+}

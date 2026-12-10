@@ -66,7 +66,7 @@ Autopilot may autonomously **discover, inspect public metadata, calculate candid
 - Distinguish security scan, behavioral validation, visual design review, and public redistribution rights. One does not imply the others.
 - Separate discovery credentials from PR-writing credentials; use least-privilege short-lived GitHub permissions, protected branches and required checks. Manual review of release policy and privilege changes.
 - Privacy: opt-in telemetry, no private source/prompts/customer records by default; share only sanitized measures or user-approved reproducible fixtures. Support deletion and transparent provenance.
-- No license for original material has yet been selected: **do not make this private repository public** until original code license, third-party notices, dependency redistribution, security and secret history review are approved.
+- The repository was made public by the owner on 2026-12-10. A secret scan of the full history (gitleaks, 2026-12-10) found nothing. Original material is MIT licensed (2026-12-10); a third-party notice review is still required before anything is redistributed.
 
 ## Lifecycle and release contracts
 

@@ -1,0 +1,661 @@
+{
+  "tag": "web-research",
+  "label": "Web search and research",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "ECC",
+      "repository": "https://github.com/affaan-m/ECC",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 320673,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor…"
+    },
+    {
+      "name": "hermes-agent",
+      "repository": "https://github.com/NousResearch/hermes-agent",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 269978,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently",
+        "no-license: reference only"
+      ],
+      "description": "The agent that grows with you"
+    },
+    {
+      "name": "AutoGPT",
+      "repository": "https://github.com/Significant-Gravitas/AutoGPT",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 188423,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mod…"
+    },
+    {
+      "name": "worldmonitor",
+      "repository": "https://github.com/koala73/worldmonitor",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 92083,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "gemini-cli",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/trailofbits/skills",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "reviewed",
+      "stars": 8753,
+      "license": "CC-BY-SA-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows"
+    },
+    {
+      "name": "deer-flow",
+      "repository": "https://github.com/bytedance/deer-flow",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 86342,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message g…"
+    },
+    {
+      "name": "last30days-skill",
+      "repository": "https://github.com/mvanhorn/last30days-skill",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 83094,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+      "name": "TrendRadar",
+      "repository": "https://github.com/sansan0/TrendRadar",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 64284,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 +…"
+    },
+    {
+      "name": "academic-research-skills",
+      "repository": "https://github.com/Imbad0202/academic-research-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 60354,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize"
+    },
+    {
+      "name": "scientific-agent-skills",
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 60165,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus…"
+    },
+    {
+      "name": "LibreChat",
+      "repository": "https://github.com/LibreChat-AI/LibreChat",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 48062,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Art…"
+    },
+    {
+      "name": "claude-skills",
+      "repository": "https://github.com/alirezarezvani/claude-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 31136,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI…"
+    },
+    {
+      "name": "gpt-researcher",
+      "repository": "https://github.com/assafelovic/gpt-researcher",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 31131,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "An autonomous agent that conducts deep research on any data using any LLM providers"
+    },
+    {
+      "name": "awesome-generative-ai-guide",
+      "repository": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 30579,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!"
+    },
+    {
+      "name": "open-seo",
+      "repository": "https://github.com/every-app/open-seo",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 30260,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open source alternative to Semrush and Ahrefs"
+    },
+    {
+      "name": "Auto-claude-code-research-in-sleep",
+      "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 20694,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automa…"
+    },
+    {
+      "name": "ai-berkshire",
+      "repository": "https://github.com/xbtlin/ai-berkshire",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 17412,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / C…"
+    },
+    {
+      "name": "zvec",
+      "repository": "https://github.com/alibaba/zvec",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16338,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A lightweight, lightning-fast, in-process vector database"
+    },
+    {
+      "name": "AI-Research-SKILLs",
+      "repository": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 15156,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an…"
+    },
+    {
+      "name": "QuantDinger",
+      "repository": "https://github.com/OpenByteInc/QuantDinger",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 14312,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-ass…"
+    },
+    {
+      "name": "a-stock-data",
+      "repository": "https://github.com/simonlin1212/a-stock-data",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 12430,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, repo…"
+    },
+    {
+      "name": "open-seo-mcp-claude-skills",
+      "repository": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 11779,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector."
+    },
+    {
+      "name": "day-trader-skill",
+      "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 11637,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
+    },
+    {
+      "name": "awesome-ai-research-writing",
+      "repository": "https://github.com/Leey21/awesome-ai-research-writing",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 36679,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Elevate your AI research writing, no more tedious polishing ✨"
+    },
+    {
+      "name": "Kun",
+      "repository": "https://github.com/KunAgent/Kun",
+      "kind": "coding-agent",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 6397,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI."
+    },
+    {
+      "name": "zotero-mcp",
+      "repository": "https://github.com/54yyyu/zotero-mcp",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6374,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze…"
+    },
+    {
+      "name": "awesome-hermes-agent",
+      "repository": "https://github.com/0xNyk/awesome-hermes-agent",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6150,
+      "license": "CC-BY-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent."
+    },
+    {
+      "name": "riot",
+      "repository": "https://github.com/vcaesar/riot",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6072,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Go Open Source, Distributed, Simple and fastest efficient text/vector Search Engine"
+    },
+    {
+      "name": "obsidian-second-brain",
+      "repository": "https://github.com/eugeniughelbur/obsidian-second-brain",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5632,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code,…"
+    },
+    {
+      "name": "wigolo",
+      "repository": "https://github.com/KnockOutEZ/wigolo",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5581,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta."
+    },
+    {
+      "name": "Auto-Empirical-Research-Skills",
+      "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5541,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的…"
+    },
+    {
+      "name": "tradingmcp",
+      "repository": "https://github.com/atilaahmettaner/tradingmcp",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5399,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and me…"
+    },
+    {
+      "name": "exa-mcp-server",
+      "repository": "https://github.com/exa-labs/exa-mcp-server",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 5318,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Exa MCP for web search and web crawling!"
+    },
+    {
+      "name": "hyperresearch",
+      "repository": "https://github.com/jordan-gibbs/hyperresearch",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5310,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki tha…"
+    },
+    {
+      "name": "open-science",
+      "repository": "https://github.com/aipoch/open-science",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5045,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools an…"
+    },
+    {
+      "name": "OpenMythos",
+      "repository": "https://github.com/kyegomez/OpenMythos",
+      "kind": "plugin",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 14926,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature."
+    },
+    {
+      "name": "claude-octopus",
+      "repository": "https://github.com/nyldn/claude-octopus",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 4563,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "github-copilot"
+      ],
+      "flags": [],
+      "description": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship."
+    },
+    {
+      "name": "hexstrike-ai",
+      "repository": "https://github.com/0x4m4/hexstrike-ai",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 14340,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…"
+    },
+    {
+      "name": "startup-skill",
+      "repository": "https://github.com/ferdinandobons/startup-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "reviewed",
+      "stars": 1351,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI agent skills for startup validation, competitive intelligence, and planning"
+    },
+    {
+      "name": "serenity-skill",
+      "repository": "https://github.com/muxuuu/serenity-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 4217,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Serenity-inspired Agent Skill for supply-chain bottleneck stock research"
+    }
+  ]
+}

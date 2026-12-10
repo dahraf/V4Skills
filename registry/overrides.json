@@ -1,0 +1,19 @@
+{
+  "about": "Hand corrections applied on top of automatic classification during build. Keys are lowercase owner/repo. exclude drops off-topic repositories.",
+  "exclude": ["snailclimb/javaguide"],
+  "records": {
+    "google-gemini/gemini-cli": {"kind": "coding-agent", "category": "software-engineering", "cost": "freemium"},
+    "openhands/openhands": {"kind": "coding-agent", "category": "software-engineering"},
+    "swe-agent/swe-agent": {"kind": "coding-agent", "category": "software-engineering"},
+    "gptme/gptme": {"kind": "coding-agent", "category": "software-engineering"},
+    "openai/codex": {"cost": "freemium"},
+    "rtk-ai/rtk": {"kind": "cli-tool", "tags": ["token-efficiency", "context-retrieval"]},
+    "yamadashy/repomix": {"kind": "cli-tool", "tags": ["context-retrieval", "token-efficiency"]},
+    "pbakaus/impeccable": {"category": "design-creative", "tags": ["ui-ux-design", "frontend", "code-review"]},
+    "mem0ai/mem0": {"kind": "agent-framework", "tags": ["memory-learning"]},
+    "letta-ai/letta": {"kind": "agent-framework", "tags": ["memory-learning"]},
+    "openai/openai-agents-python": {"kind": "agent-framework"},
+    "ollama/ollama": {"kind": "cli-tool", "tags": ["model-routing"], "cost": "free-oss"},
+    "anthropics/skills": {"tags": ["office-docs", "media-generation", "ui-ux-design"]}
+  }
+}

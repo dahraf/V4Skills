@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "opencode",
+  "name": "OpenCode",
+  "skill_file": "SKILL.md",
+  "user_dir": "~/.config/opencode/skills",
+  "project_dir": ".opencode/skills",
+  "also_discovers": ["~/.agents/skills", ".agents/skills", "~/.claude/skills", ".claude/skills"],
+  "notes": "Also discovers the shared ~/.agents/skills location, so one copy there serves Codex and OpenCode. Later sources override earlier ones with the same ID; see docs/agent-compatibility.md.",
+  "runtime_verified": true,
+  "runtime_evidence": "opencode 1.19.5 listed systematic-debugging from ~/.agents/skills (docs/v4hub-pilot-handoff.md)."
+}

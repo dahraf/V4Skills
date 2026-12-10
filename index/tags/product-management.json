@@ -1,0 +1,417 @@
+{
+  "tag": "product-management",
+  "label": "Product management",
+  "generated_at": "2026-12-10",
+  "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
+  "resources": [
+    {
+      "name": "pm-skills",
+      "repository": "https://github.com/phuryn/pm-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 28679,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth."
+    },
+    {
+      "name": "Product-Manager-Skills",
+      "repository": "https://github.com/deanpeters/Product-Manager-Skills",
+      "kind": "skill-collection",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 8326,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents."
+    },
+    {
+      "name": "founder-skill",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 6376,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer pa…"
+    },
+    {
+      "name": "startup-skill",
+      "repository": "https://github.com/ferdinandobons/startup-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "reviewed",
+      "stars": 1351,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI agent skills for startup validation, competitive intelligence, and planning"
+    },
+    {
+      "name": "inference-optimisation-skill",
+      "repository": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3343,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
+    },
+    {
+      "name": "solon",
+      "repository": "https://github.com/opensolon/solon",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2810,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🔥 Java enterprise application development framework for full scenario: Restrained, Efficient, Open, Ecologicalll!!! 700% higher concurrency 50% memory savings…"
+    },
+    {
+      "name": "ecommerce-visual-copywriting-skill",
+      "repository": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1725,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main im…"
+    },
+    {
+      "name": "x-mentor-skill",
+      "repository": "https://github.com/alchaincyf/x-mentor-skill",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1370,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill"
+    },
+    {
+      "name": "claude-skills",
+      "repository": "https://github.com/rampstackco/claude-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1170,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize."
+    },
+    {
+      "name": "awesome-trading-agents",
+      "repository": "https://github.com/LLMQuant/awesome-trading-agents",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1084,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
+    },
+    {
+      "name": "instagram-skills",
+      "repository": "https://github.com/sergebulaev/instagram-skills",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1029,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora…"
+    },
+    {
+      "name": "digital-marketing-pro",
+      "repository": "https://github.com/indranilbanerjee/digital-marketing-pro",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1017,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, hum…"
+    },
+    {
+      "name": "claude-skills-founder",
+      "repository": "https://github.com/emotixco/claude-skills-founder",
+      "kind": "skill-collection",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 1007,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal"
+    },
+    {
+      "name": "product-engineering",
+      "repository": "https://github.com/phuryn/product-engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1002,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
+    },
+    {
+      "name": "claude-token-optimizer",
+      "repository": "https://github.com/nadimtuhin/claude-token-optimizer",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 684,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small."
+    },
+    {
+      "name": "the-startup",
+      "repository": "https://github.com/rsmdt/the-startup",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 590,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents."
+    },
+    {
+      "name": "agentty",
+      "repository": "https://github.com/agentty-org/agentty",
+      "kind": "coding-agent",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 564,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI pair programming in your terminal — one static binary, sub-ms startup, any model"
+    },
+    {
+      "name": "skills-for-architects",
+      "repository": "https://github.com/AlpacaLabsLLC/skills-for-architects",
+      "kind": "skill-collection",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 475,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go."
+    },
+    {
+      "name": "coco",
+      "repository": "https://github.com/coco-research/coco",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 395,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex and other AI coding tools."
+    },
+    {
+      "name": "mckinsey-style-visualization-skill",
+      "repository": "https://github.com/kgraph57/mckinsey-style-visualization-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 199,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent Skill that turns messy notes into rendered strategy-consulting visuals, with SVG examples and validation."
+    },
+    {
+      "name": "business-plan-skill",
+      "repository": "https://github.com/huaxialucaicaizi/business-plan-skill",
+      "kind": "skill-collection",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 167,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "这是一个用于沉淀商业计划书、路演材料、孵化器申请材料和项目介绍口径的 Codex skill 模板。"
+    },
+    {
+      "name": "agent-skills",
+      "repository": "https://github.com/tronghieu/agent-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 132,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Method-driven agent skills for knowledge work: strategy, research, critical thinking, data analysis, docs, slides. Works with Claude Code, Codex, Cursor and an…"
+    },
+    {
+      "name": "product-manager-skills",
+      "repository": "https://github.com/Digidai/product-manager-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 212,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "PM skill for Claude Code, Codex, Cursor, and Windsurf: diagnose SaaS metrics, critique PRDs, plan roadmaps, run discovery, and coach PM career transitions."
+    },
+    {
+      "name": "tweakidea",
+      "repository": "https://github.com/eph5xx/tweakidea",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 57,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill for Claude Code, Codex & Cursor that evaluates startup ideas across 14 weighted dimensions with cited web research"
+    }
+  ]
+}

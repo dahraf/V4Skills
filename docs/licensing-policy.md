@@ -23,6 +23,6 @@ A repository-level license applies only to material owned by V4Skills authors an
 - Do not infer a skill's license from the repository's package.json alone. Inspect the skill, assets, data, and bundled dependencies separately.
 - Conflicting or ambiguous licensing means the item remains a candidate and is not redistributed.
 
-## Public release gate
+## Licensing status and release gate
 
-Before making V4Skills public, select and add a license for original V4Skills-owned material, audit every vendored item, and publish a third-party notices inventory.
+Original V4Skills-owned material is MIT licensed (LICENSE, 2026-12-10). Before vendoring any third-party item, audit it and publish a third-party notices inventory; today nothing third-party is vendored, the index only links to upstream repositories.

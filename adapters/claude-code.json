@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "claude-code",
+  "name": "Claude Code",
+  "skill_file": "SKILL.md",
+  "user_dir": "~/.claude/skills",
+  "project_dir": ".claude/skills",
+  "also_discovers": [],
+  "notes": "Does not read ~/.agents/skills; needs its own copy. V4Hub already keeps project skills in .claude/skills.",
+  "runtime_verified": false
+}
