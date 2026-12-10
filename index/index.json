@@ -59,6 +59,304 @@
       "accessibility": 15
     }
   },
+  "taxonomy": {
+    "tags": {
+      "token-efficiency": {
+        "label": "Token and cost saving",
+        "category": "ai-agents",
+        "aliases": [
+          "توکن",
+          "مصرف توکن",
+          "کاهش هزینه",
+          "صرفه جویی"
+        ]
+      },
+      "memory-learning": {
+        "label": "Memory and learning",
+        "category": "ai-agents",
+        "aliases": [
+          "حافظه",
+          "یادگیری",
+          "یادگیرنده"
+        ]
+      },
+      "context-retrieval": {
+        "label": "Code search and context",
+        "category": "ai-agents",
+        "aliases": [
+          "جستجوی کد",
+          "کانتکست"
+        ]
+      },
+      "skill-discovery": {
+        "label": "Skill and tool discovery",
+        "category": "ai-agents",
+        "aliases": [
+          "پیدا کردن مهارت",
+          "مهارت",
+          "اسکیل"
+        ]
+      },
+      "orchestration": {
+        "label": "Multi-agent orchestration",
+        "category": "ai-agents",
+        "aliases": [
+          "چند عاملی",
+          "هماهنگی"
+        ]
+      },
+      "model-routing": {
+        "label": "Model routing and local models",
+        "category": "ai-agents",
+        "aliases": [
+          "مدل محلی",
+          "مسیریابی مدل"
+        ]
+      },
+      "prompt-engineering": {
+        "label": "Prompts and agent instructions",
+        "category": "ai-agents",
+        "aliases": [
+          "پرامپت",
+          "دستورالعمل"
+        ]
+      },
+      "planning": {
+        "label": "Planning and specs",
+        "category": "software-engineering",
+        "aliases": [
+          "برنامه ریزی",
+          "مشخصات"
+        ]
+      },
+      "code-review": {
+        "label": "Code review",
+        "category": "software-engineering",
+        "aliases": [
+          "بازبینی کد",
+          "ریویو"
+        ]
+      },
+      "testing": {
+        "label": "Testing and TDD",
+        "category": "software-engineering",
+        "aliases": [
+          "تست",
+          "آزمون"
+        ]
+      },
+      "debugging": {
+        "label": "Debugging",
+        "category": "software-engineering",
+        "aliases": [
+          "دیباگ",
+          "رفع اشکال"
+        ]
+      },
+      "frontend": {
+        "label": "Frontend and web",
+        "category": "software-engineering",
+        "aliases": [
+          "فرانت اند",
+          "وب"
+        ]
+      },
+      "backend": {
+        "label": "Backend, APIs and databases",
+        "category": "software-engineering",
+        "aliases": [
+          "بک اند",
+          "پایگاه داده"
+        ]
+      },
+      "mobile": {
+        "label": "Mobile apps",
+        "category": "software-engineering",
+        "aliases": [
+          "موبایل",
+          "اپلیکیشن"
+        ]
+      },
+      "documentation": {
+        "label": "Documentation",
+        "category": "software-engineering",
+        "aliases": [
+          "مستندات",
+          "مستندسازی"
+        ]
+      },
+      "ui-ux-design": {
+        "label": "UI/UX design",
+        "category": "design-creative",
+        "aliases": [
+          "طراحی رابط",
+          "یو آی",
+          "تجربه کاربری"
+        ]
+      },
+      "accessibility": {
+        "label": "Accessibility",
+        "category": "design-creative",
+        "aliases": [
+          "دسترس پذیری"
+        ]
+      },
+      "media-generation": {
+        "label": "Image, video and audio",
+        "category": "design-creative",
+        "aliases": [
+          "تصویر",
+          "ویدیو",
+          "اسلاید"
+        ]
+      },
+      "browser-automation": {
+        "label": "Browser automation",
+        "category": "automation-productivity",
+        "aliases": [
+          "مرورگر",
+          "اتوماسیون وب",
+          "اسکرپ"
+        ]
+      },
+      "workflow-automation": {
+        "label": "Workflow automation",
+        "category": "automation-productivity",
+        "aliases": [
+          "گردش کار",
+          "خودکارسازی"
+        ]
+      },
+      "office-docs": {
+        "label": "Office documents",
+        "category": "automation-productivity",
+        "aliases": [
+          "پی دی اف",
+          "اکسل",
+          "ورد"
+        ]
+      },
+      "security-audit": {
+        "label": "Security audit",
+        "category": "security-devops",
+        "aliases": [
+          "امنیت",
+          "آسیب پذیری"
+        ]
+      },
+      "devops-deploy": {
+        "label": "DevOps and deployment",
+        "category": "security-devops",
+        "aliases": [
+          "استقرار",
+          "دیپلوی",
+          "زیرساخت"
+        ]
+      },
+      "observability": {
+        "label": "Observability and monitoring",
+        "category": "security-devops",
+        "aliases": [
+          "مانیتورینگ",
+          "لاگ"
+        ]
+      },
+      "web-research": {
+        "label": "Web search and research",
+        "category": "data-research",
+        "aliases": [
+          "جستجوی وب",
+          "تحقیق"
+        ]
+      },
+      "data-analysis": {
+        "label": "Data analysis",
+        "category": "data-research",
+        "aliases": [
+          "تحلیل داده",
+          "نمودار"
+        ]
+      },
+      "finance": {
+        "label": "Finance and markets",
+        "category": "data-research",
+        "aliases": [
+          "مالی",
+          "بورس",
+          "سرمایه گذاری"
+        ]
+      },
+      "product-management": {
+        "label": "Product management",
+        "category": "product-business",
+        "aliases": [
+          "مدیریت محصول",
+          "استارتاپ"
+        ]
+      },
+      "marketing-seo": {
+        "label": "Marketing and SEO",
+        "category": "marketing-content",
+        "aliases": [
+          "بازاریابی",
+          "سئو",
+          "شبکه اجتماعی",
+          "اینستاگرام"
+        ]
+      },
+      "writing": {
+        "label": "Writing and editing",
+        "category": "marketing-content",
+        "aliases": [
+          "نویسندگی",
+          "ترجمه"
+        ]
+      }
+    },
+    "kinds": {
+      "skill": "Skill",
+      "skill-collection": "Skill collection",
+      "mcp-server": "MCP server",
+      "coding-agent": "Coding agent",
+      "agent-framework": "Agent framework",
+      "plugin": "Plugin / extension",
+      "cli-tool": "CLI / tool",
+      "directory": "Directory / awesome list",
+      "knowledge": "Guide / knowledge",
+      "agent-app": "Agent app or platform"
+    },
+    "categories": {
+      "ai-agents": "AI agents and agent operations",
+      "software-engineering": "Software engineering",
+      "design-creative": "Design and creative",
+      "security-devops": "Security and DevOps",
+      "data-research": "Data and research",
+      "product-business": "Product and business",
+      "marketing-content": "Marketing and content",
+      "automation-productivity": "Automation and productivity"
+    },
+    "agents": {
+      "claude-code": "Claude Code",
+      "codex": "Codex",
+      "opencode": "OpenCode",
+      "gemini-cli": "Gemini CLI",
+      "cursor": "Cursor",
+      "github-copilot": "GitHub Copilot",
+      "cline": "Cline / Roo Code",
+      "goose": "Goose",
+      "aider": "Aider",
+      "windsurf": "Windsurf",
+      "any-mcp-client": "Any MCP client",
+      "any-agent-skills": "Any Agent Skills agent"
+    },
+    "cost": {
+      "free-oss": "Open-source license; runs locally or self-hosted with no fee.",
+      "free-byok": "Free software, but you bring your own model API key or local model.",
+      "freemium": "Usable free tier with paid upgrades.",
+      "paid": "Requires payment.",
+      "unknown": "Not yet established."
+    }
+  },
   "resources": [
     {"id":"gh:mattpocock/skills","name":"skills","repository":"https://github.com/mattpocock/skills","description":"Skills for Real Engineers. Straight from my .agents directory.","license":"MIT","stars":344181,"created_at":"2026-02-03T11:15:53Z","pushed_at":"2026-12-10T09:16:14Z","status":"reviewed","discovered_via":["seed"],"fetched_at":"2026-12-10","kind":"directory","category":"ai-agents","tags":[],"agents":[],"cost":"free-oss","review_status":"source-reviewed","score":7.537,"flags":["rapid-star-growth: verify popularity independently"]},
     {"id":"gh:obra/superpowers","name":"superpowers","repository":"https://github.com/obra/superpowers","description":"An agentic skills framework & software development methodology that works.","license":"MIT","stars":335848,"created_at":"2025-10-09T19:45:18Z","pushed_at":"2026-12-10T08:17:53Z","status":"reviewed","discovered_via":["\"agent skills\" in:name,description"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["orchestration"],"agents":["any-agent-skills"],"cost":"free-oss","review_status":"source-reviewed","score":7.526,"flags":["rapid-star-growth: verify popularity independently"]},
@@ -573,7 +871,6 @@
     {"id":"gh:yuzehao2023/awesome-mcp-servers","name":"Awesome-MCP-Servers","repository":"https://github.com/YuzeHao2023/Awesome-MCP-Servers","description":"A curated list of Model Context Protocol (MCP) servers","license":"Apache-2.0","stars":1100,"created_at":"2025-11-06T02:53:15Z","pushed_at":"2026-11-13T12:52:02Z","status":"discovered","discovered_via":["awesome mcp in:name"],"fetched_at":"2026-12-10","kind":"directory","category":"ai-agents","tags":[],"agents":["any-mcp-client"],"cost":"free-oss","score":4.042,"flags":[]},
     {"id":"gh:lucasrosati/claude-code-memory-setup","name":"claude-code-memory-setup","repository":"https://github.com/lucasrosati/claude-code-memory-setup","description":"Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR included.","license":"MIT","stars":1095,"created_at":"2026-04-12T21:24:16Z","pushed_at":"2026-12-04T00:25:48Z","status":"discovered","discovered_via":["topic:coding-agent","topic:token-optimization"],"fetched_at":"2026-12-10","kind":"coding-agent","category":"ai-agents","tags":["memory-learning","token-efficiency","context-retrieval","office-docs"],"agents":["claude-code"],"cost":"free-byok","score":4.04,"flags":[]},
     {"id":"gh:bitjaru/styleseed","name":"styleseed","repository":"https://github.com/bitjaru/styleseed","description":"Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and evidence-verified UI. MIT.","license":"MIT","stars":1091,"created_at":"2026-04-07T02:32:20Z","pushed_at":"2026-12-07T03:58:25Z","status":"discovered","discovered_via":["topic:claude-skills"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["ui-ux-design","token-efficiency"],"agents":["claude-code","codex","cursor","any-agent-skills"],"cost":"free-oss","score":4.038,"flags":[]},
-    {"id":"gh:jiweiyeah/skills-manager","name":"Skills-Manager","repository":"https://github.com/jiweiyeah/Skills-Manager","description":"Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via symlinks. Local-first, MIT licensed. macOS, Windows, Linux.","license":"MIT","stars":1076,"created_at":"2026-02-06T05:25:20Z","pushed_at":"2026-09-10T16:28:40Z","status":"discovered","discovered_via":["topic:claude-code-skills","topic:codex-skills"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["frontend","skill-discovery"],"agents":["claude-code","codex","gemini-cli","cursor","any-agent-skills"],"cost":"free-oss","score":4.032,"flags":[]},
     {"id":"gh:oleksandrchekhovskyi/hax","name":"hax","repository":"https://github.com/OleksandrChekhovskyi/hax","description":"A minimalist, terminal-native coding agent written in C.","license":"MIT","stars":1062,"created_at":"2026-04-24T12:12:50Z","pushed_at":"2026-12-10T13:32:25Z","status":"discovered","discovered_via":["topic:coding-agent"],"fetched_at":"2026-12-10","kind":"coding-agent","category":"ai-agents","tags":["model-routing"],"agents":[],"cost":"free-byok","score":4.027,"flags":[]},
     {"id":"gh:fuyuxiang/echo-agent","name":"echo-agent","repository":"https://github.com/fuyuxiang/echo-agent","description":"面向长期运行与桌面协作的开源 AI Agent，提供常驻 Runtime、桌面 Agent、长期记忆与持续学习能力，可用于个人助理、自动化任务与本地工作流。","license":"AGPL-3.0","stars":1039,"created_at":"2026-03-15T03:17:38Z","pushed_at":"2026-12-10T00:09:22Z","status":"discovered","discovered_via":["topic:agent-memory"],"fetched_at":"2026-12-10","kind":"agent-app","category":"ai-agents","tags":["memory-learning"],"agents":[],"cost":"free-oss","score":4.017,"flags":[]},
     {"id":"gh:mdpsec/bug-bounty-hunting-prompts","name":"bug-bounty-hunting-prompts","repository":"https://github.com/mdpsec/bug-bounty-hunting-prompts","description":"Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow","license":"MIT","stars":1039,"created_at":"2026-09-30T05:43:35Z","pushed_at":"2026-12-07T07:36:34Z","status":"discovered","discovered_via":["topic:claude-code-plugin"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["debugging","prompt-engineering","security-audit","testing","workflow-automation"],"agents":["claude-code","codex","any-agent-skills"],"cost":"free-oss","score":4.017,"flags":[]},
@@ -774,6 +1071,7 @@
     {"id":"gh:thushan/olla","name":"olla","repository":"https://github.com/thushan/olla","description":"High-performance lightweight proxy and load balancer for LLM infrastructure. Intelligent routing, automatic failover and unified model discovery across local and remote inference backends.","license":"Apache-2.0","stars":352,"created_at":"2025-05-23T11:40:13Z","pushed_at":"2026-12-04T15:03:09Z","status":"discovered","discovered_via":["topic:llm-router"],"fetched_at":"2026-12-10","kind":"cli-tool","category":"ai-agents","tags":["model-routing","devops-deploy"],"agents":[],"cost":"free-oss","score":3.548,"flags":[]},
     {"id":"gh:protocol-zero-0/compound-memory","name":"compound-memory","repository":"https://github.com/Protocol-zero-0/compound-memory","description":"Long-term memory for Claude Code and Codex: turns your daily AI sessions into a persistent memory of your preferences, decisions and open threads, injected at the start of every new session, on any machine. Local-first, zero dependencies. 让 AI 跨会话、跨机器、跨工具记住你。","license":"MIT","stars":348,"created_at":"2026-09-22T20:49:29Z","pushed_at":"2026-11-25T20:20:02Z","status":"discovered","discovered_via":["topic:llm-memory"],"fetched_at":"2026-12-10","kind":"coding-agent","category":"ai-agents","tags":["memory-learning"],"agents":["claude-code","codex"],"cost":"free-byok","score":3.543,"flags":[]},
     {"id":"gh:lap-platform/lap","name":"LAP","repository":"https://github.com/Lap-Platform/LAP","description":"Your agents are guessing at APIs. Give them the actual Agent-Native spec. 1500+ API's Ready To-Use skills, Compile any API spec into a lean, agent-native format. 10× smaller. OpenAPI, GraphQL, AsyncAPI, Protobuf, Postman.","license":"Apache-2.0","stars":347,"created_at":"2026-02-08T14:29:28Z","pushed_at":"2026-10-26T15:46:14Z","status":"discovered","discovered_via":["topic:token-optimization"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["backend","planning","token-efficiency"],"agents":["claude-code","any-agent-skills"],"cost":"free-oss","score":3.542,"flags":[]},
+    {"id":"gh:jiweiyeah/skills-manager","name":"Skills-Manager","repository":"https://github.com/jiweiyeah/Skills-Manager","description":"Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via symlinks. Local-first, MIT licensed. macOS, Windows, Linux.","license":"MIT","stars":1076,"created_at":"2026-02-06T05:25:20Z","pushed_at":"2026-09-10T16:28:40Z","status":"discovered","discovered_via":["topic:claude-code-skills","topic:codex-skills"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["frontend","skill-discovery"],"agents":["claude-code","codex","gemini-cli","cursor","any-agent-skills"],"cost":"free-oss","score":3.532,"flags":[]},
     {"id":"gh:skilld-dev/skilld","name":"skilld","repository":"https://github.com/skilld-dev/skilld","description":"Open-source, privacy friendly skills.sh alternative for humans and agents.","license":"MIT","stars":339,"created_at":"2026-02-03T14:45:44Z","pushed_at":"2026-12-07T03:50:01Z","status":"discovered","discovered_via":["topic:skill-md"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":["skill-discovery"],"agents":["claude-code","codex","gemini-cli","cursor","any-agent-skills"],"cost":"free-oss","score":3.531,"flags":[]},
     {"id":"gh:alchaincyf/karpathy-skill","name":"karpathy-skill","repository":"https://github.com/alchaincyf/karpathy-skill","description":"Andrej Karpathy的认知操作系统。不是语录合集，是可运行的思维框架。Made with 女娲.skill","license":"MIT","stars":338,"created_at":"2026-04-06T16:46:27Z","pushed_at":"2026-12-08T03:57:53Z","status":"discovered","discovered_via":["topic:claude-code-skills"],"fetched_at":"2026-12-10","kind":"skill-collection","category":"ai-agents","tags":[],"agents":["claude-code","codex","gemini-cli","cursor","any-agent-skills"],"cost":"free-oss","score":3.53,"flags":[]},
     {"id":"gh:yanstd888/9routerx","name":"9routerx","repository":"https://github.com/yanstd888/9routerx","description":"Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.","license":null,"stars":336,"created_at":"2026-11-07T11:54:33Z","pushed_at":"2026-12-10T15:08:18Z","status":"discovered","discovered_via":["topic:llm-router"],"fetched_at":"2026-12-10","kind":"agent-app","category":"ai-agents","tags":["model-routing"],"agents":["claude-code","codex","cursor","cline"],"cost":"unknown","score":3.528,"flags":["no-license: reference only"]},

@@ -27,6 +27,10 @@ Useful filters: kind (`skill`, `skill-collection`, `mcp-server`,
 
 ## 2. Search
 
+If the `v4skills` MCP tools are available (the V4Skills plugin or MCP server),
+call `search_resources` with the user's words and any filters, and
+`list_use_cases` when unsure which tag fits.
+
 With a V4Skills checkout:
 
 ```sh

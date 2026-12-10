@@ -1,0 +1,11 @@
+{
+  "name": "v4skills",
+  "displayName": "V4Skills",
+  "version": "0.2.0",
+  "description": "Find agent skills, free coding agents, MCP servers and tools for any task (token saving, memory, UI, browser automation and 26 more use cases). Read-only search; English and Persian.",
+  "author": {"name": "Farhad (dahraf) and V4Skills contributors", "url": "https://github.com/dahraf"},
+  "homepage": "https://github.com/dahraf/V4Skills",
+  "repository": "https://github.com/dahraf/V4Skills",
+  "license": "MIT",
+  "keywords": ["skills", "mcp", "agents", "discovery", "token-saving", "memory", "persian"]
+}
