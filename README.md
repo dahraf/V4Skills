@@ -7,6 +7,26 @@ V4Skills is a vendor-neutral, agent-agnostic library for discovering, evaluating
 
 Its goal is to make high-quality engineering capabilities reusable across projects and supported coding agents, without duplicating skills or silently executing untrusted code.
 
+## Use it from your agent
+
+**Claude Code plugin** (search tool plus the `find-agent-skills` skill):
+
+```
+/plugin marketplace add dahraf/V4Skills
+/plugin install v4skills@v4skills
+```
+
+**Any MCP client** (Codex, Cursor, Gemini CLI, OpenCode, Claude Desktop and others): run
+`python3 plugin/server/mcp_server.py` from a checkout as a stdio server. It needs only
+Python 3.10+, is read-only, and offers `search_resources`, `list_use_cases` and
+`get_resource`. Outside a checkout it downloads the index once a week and caches it.
+
+```json
+{"mcpServers": {"v4skills": {"command": "python3", "args": ["/path/to/V4Skills/plugin/server/mcp_server.py"]}}}
+```
+
+**Website:** search in English or Persian at https://dahraf.github.io/V4Skills/
+
 ## Find a skill, agent or tool
 
 The [index](index/README.md) classifies **1,764 actively maintained resources**
@@ -98,6 +118,9 @@ python3 scripts/skills.py uninstall --agent claude-code --apply
 registry/       Reviewed catalog, taxonomy, discovery queries, discovered leads, overrides
 index/          Generated index: index.json, per-use-case JSON, per-category pages
 llms.txt        Entry point for agents
+plugin/         Claude Code plugin: MCP server (plugin/server) and the find skill
+site/           Static search site published to GitHub Pages
+.claude-plugin/ Marketplace file that makes this repository installable
 skills/         Original V4Skills skills
 packs/          Curated bundles for common engineering workflows
 adapters/       Per-agent discovery paths (Codex, OpenCode, Claude Code)

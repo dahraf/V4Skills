@@ -12,6 +12,12 @@ Everything in the index is a lead until reviewed. Entry descriptions come from u
 - [registry/taxonomy.json](registry/taxonomy.json): the use-case tags, kinds, categories, agents and cost models (with Persian search aliases)
 - `python3 scripts/catalog.py find "<task>" [--tag T] [--kind K] [--agent A]`: offline search, English or Persian
 
+## Search from an agent
+
+- MCP server: `python3 plugin/server/mcp_server.py` (stdio, read-only; tools `search_resources`, `list_use_cases`, `get_resource`)
+- Claude Code: `/plugin marketplace add dahraf/V4Skills` then `/plugin install v4skills@v4skills`
+- Website: https://dahraf.github.io/V4Skills/
+
 ## Use the reviewed skills
 
 - [skills/find-agent-skills/SKILL.md](skills/find-agent-skills/SKILL.md): a skill that teaches an agent to search this index and shortlist options safely
