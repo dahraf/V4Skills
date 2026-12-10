@@ -128,6 +128,68 @@ sources:
     review_status: source-reviewed-license-conditions
     notes: Large token-savings claims are unverified; audit hooks, dependencies, global config changes and installer before considering.
 
+  # Sources discovered 2026-11-15; existence confirmed, NOT reviewed for license/security/installation.
+  - id: google-modern-web-guidance
+    repository: https://github.com/GoogleChrome/modern-web-guidance-src
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; web-platform; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: chrome-devtools-mcp
+    repository: https://github.com/ChromeDevTools/chrome-devtools-mcp
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; browser-tooling; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agent-skills
+    repository: https://github.com/google/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-skills; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-gemini-cli
+    repository: https://github.com/google-gemini/gemini-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-framework; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: google-agents-cli
+    repository: https://github.com/google/agents-cli
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-evaluation; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: github-awesome-copilot
+    repository: https://github.com/github/awesome-copilot
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; skill-discovery; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: openai-plugins
+    repository: https://github.com/openai/plugins
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; agent-plugins; priority high; review costs, license, permissions, and pinned revision before approval."
+  - id: cloudflare-skills
+    repository: https://github.com/cloudflare/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; edge-cloud; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: huggingface-skills
+    repository: https://github.com/huggingface/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; ai-models; priority medium; review costs, license, permissions, and pinned revision before approval."
+  - id: microsoft-skills
+    repository: https://github.com/microsoft/skills
+    license: review-required
+    license_evidence: not-yet-reviewed-per-artifact
+    review_status: discovered
+    notes: "Discovery only; engineering; priority medium; review costs, license, permissions, and pinned revision before approval."
+
 skills:
   # Original V4Skills pilot skills: pinned in manifests/skills.lock.json, installable by scripts/skills.py.
   - id: v4-task-planning
