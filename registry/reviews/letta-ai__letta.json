@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "resource": "gh:letta-ai/letta",
+  "repository": "https://github.com/letta-ai/letta",
+  "use_case": "memory-learning",
+  "reviewed_commit": "8816d3a8516893bfdc0fa14bfb1235226012e295",
+  "commit_date": "2026-10-18",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 12,
+  "skill_files": [],
+  "skill_file_count": 0,
+  "mcp_server_code": false,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {},
+  "verdict": "pass-with-cautions",
+  "summary": "Stateful agent framework with long-term memory. Licensed Apache-2.0; no install hooks or risky patterns found in the scan.",
+  "cautions": [
+    "It runs a server that stores agent state; protect its port and database.",
+    "Last commit in the reviewed snapshot was 2026-10-18; check it is still maintained."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "resource": "gh:unclecode/crawl4ai",
+  "repository": "https://github.com/unclecode/crawl4ai",
+  "use_case": "browser-automation",
+  "reviewed_commit": "4e4bab5d44a7557eb403f137ec589833368a3e38",
+  "commit_date": "2026-11-23",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 172,
+  "skill_files": [],
+  "skill_file_count": 0,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "telemetry": [
+      "crawl4ai/browser_manager.py:1397",
+      "crawl4ai/deep_crawling/crazy.py:260"
+    ],
+    "privileged": [
+      "crawl4ai/install.py:144",
+      ".github/workflows/docker-release.yml:34"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Open-source crawler that turns web pages into LLM-ready Markdown. Licensed Apache-2.0.",
+  "cautions": [
+    "Setup downloads browser binaries through Playwright.",
+    "Respect site terms and robots rules when crawling."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

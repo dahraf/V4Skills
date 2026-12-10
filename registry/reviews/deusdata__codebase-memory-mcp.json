@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "resource": "gh:deusdata/codebase-memory-mcp",
+  "repository": "https://github.com/DeusData/codebase-memory-mcp",
+  "use_case": "memory-learning",
+  "reviewed_commit": "253ed635aaeea10d5d83de87beb3436b47ec8c63",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 3105,
+  "skill_files": [],
+  "skill_file_count": 0,
+  "mcp_server_code": true,
+  "install_hooks": [
+    "pkg/npm/package.json: postinstall: node install.js"
+  ],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "README.md:73",
+      "install.sh:7",
+      "scripts/setup.sh:170"
+    ],
+    "telemetry": [
+      "scripts/security-ui.sh:127",
+      ".github/ISSUE_TEMPLATE/bug_report.yml:111",
+      "graph-ui/tools/smoke-w11b.mjs:1283",
+      "graph-ui/src/projects/projects-model.ts:246",
+      "graph-ui/src/agents/agent-motion.ts:240"
+    ],
+    "agent_config_write": [
+      "scripts/smoke-test.sh:126",
+      "scripts/security-install.sh:56",
+      "graph-ui/agents/hooks/test_atlas_trace.py:123",
+      "graph-ui/src/agents/AgentSetup.tsx:38",
+      "graph-ui/verification/pr-2068/final-agent-boundary-initial-unavailable.json:16"
+    ],
+    "privileged": [
+      "scripts/setup-windows.ps1:175",
+      ".github/workflows/_lint.yml:41",
+      ".github/workflows/cache-warm.yml:40",
+      ".github/workflows/fast-repro.yml:30",
+      ".github/workflows/bug-repro.yml:59"
+    ]
+  },
+  "verdict": "caution",
+  "summary": "Code-indexing memory MCP server. MIT and active, but the install path runs code on install.",
+  "cautions": [
+    "The npm package runs `node install.js` on postinstall, and the main installer pipes a script to the shell.",
+    "Setup scripts write agent configuration files. Read the scripts and prefer a release binary you checked."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

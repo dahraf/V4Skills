@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "resource": "gh:headroomlabs-ai/headroom",
+  "repository": "https://github.com/headroomlabs-ai/headroom",
+  "use_case": "token-efficiency",
+  "reviewed_commit": "af9f752c802aa9f249aa5be89e10f3f6bccb5623",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 1205,
+  "skill_files": [
+    "plugins/headroom-skill/skills/headroom",
+    "skills/headroom"
+  ],
+  "skill_file_count": 2,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "README.md:585",
+      "wiki/quickstart.md:41",
+      "wiki/docker-install.md:10",
+      "wiki/getting-started.md:42"
+    ],
+    "telemetry": [
+      "pyproject.toml:73",
+      "scripts/verify_mem0_dependency_boundaries.py:1",
+      "scripts/install.ps1:432",
+      "scripts/replay_codex_ws_load.py:41",
+      "scripts/install.sh:347"
+    ],
+    "agent_config_write": [
+      "headroom/context_tool_cleanup.py:47",
+      "headroom/fsutil.py:80",
+      "e2e/init/run.py:384",
+      "headroom/mcp_registry/claude.py:3",
+      "headroom/mcp_registry/codex.py:4"
+    ],
+    "privileged": [
+      ".devcontainer/post-create.sh:20",
+      "headroom/transforms/content_router.py:1040",
+      ".github/workflows/security.yml:354",
+      ".github/workflows/ci.yml:683",
+      ".github/actions/headroom-e2e-setup/action.yml:69"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Context-compression proxy and library for agents. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "Telemetry is on by default; turn off with `HEADROOM_TELEMETRY=off` (and `HEADROOM_BEACON=off`).",
+    "As a proxy it sits in the path of every model request; run it locally and check what it logs.",
+    "Some install docs pipe a script to the shell."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

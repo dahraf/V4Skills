@@ -5,6 +5,23 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
+      "name": "headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 81826,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
+    },
+    {
       "name": "RuView",
       "repository": "https://github.com/ruvnet/RuView",
       "kind": "agent-app",
@@ -35,23 +52,6 @@
       ],
       "flags": [],
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    },
-    {
-      "name": "headroom",
-      "repository": "https://github.com/headroomlabs-ai/headroom",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 81826,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "cursor",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
     },
     {
       "name": "netdata",
@@ -86,7 +86,8 @@
         "github-copilot"
       ],
       "flags": [
-        "no-license: reference only"
+        "no-license: reference only",
+        "review-caution: read the review cautions before use"
       ],
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…"
     },

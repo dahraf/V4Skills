@@ -31,7 +31,7 @@
       "repository": "https://github.com/Graphify-Labs/graphify",
       "kind": "skill",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 159383,
       "license": "Apache-2.0",
       "cost": "free-oss",
@@ -52,7 +52,7 @@
       "repository": "https://github.com/thedotmack/claude-mem",
       "kind": "skill-collection",
       "category": "ai-agents",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 122465,
       "license": "Apache-2.0",
       "cost": "free-oss",
@@ -65,6 +65,32 @@
       ],
       "flags": [],
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b…"
+    },
+    {
+      "name": "mem0",
+      "repository": "https://github.com/mem0ai/mem0",
+      "kind": "agent-framework",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 70302,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production."
+    },
+    {
+      "name": "letta",
+      "repository": "https://github.com/letta-ai/letta",
+      "kind": "agent-framework",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 25701,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time."
     },
     {
       "name": "Understand-Anything",
@@ -117,19 +143,6 @@
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive m…"
     },
     {
-      "name": "mem0",
-      "repository": "https://github.com/mem0ai/mem0",
-      "kind": "agent-framework",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 70302,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production."
-    },
-    {
       "name": "ai-agent-book",
       "repository": "https://github.com/bojieli/ai-agent-book",
       "kind": "coding-agent",
@@ -176,7 +189,9 @@
         "aider",
         "any-mcp-client"
       ],
-      "flags": [],
+      "flags": [
+        "review-caution: read the review cautions before use"
+      ],
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
     },
     {
@@ -330,19 +345,6 @@
       ],
       "flags": [],
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…"
-    },
-    {
-      "name": "letta",
-      "repository": "https://github.com/letta-ai/letta",
-      "kind": "agent-framework",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 25701,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time."
     },
     {
       "name": "dolt",

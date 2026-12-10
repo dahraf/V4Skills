@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "resource": "gh:mksglu/context-mode",
+  "repository": "https://github.com/mksglu/context-mode",
+  "use_case": "token-efficiency",
+  "reviewed_commit": "e7a45fc15ce434c8fd48bb45230811a9ef1b871e",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "other: Elastic License 2.0 (ELv2)",
+  "files_inspected": 597,
+  "skill_files": [
+    ".claude/skills/release",
+    "plugins/claude-code/pi/skills/ctx-stats",
+    "plugins/claude-code/pi/skills/ctx-doctor",
+    "plugins/claude-code/pi/skills/ctx-upgrade",
+    "plugins/claude-code/codex/skills/ctx-stats",
+    "plugins/claude-code/codex/skills/ctx-doctor",
+    "plugins/claude-code/codex/skills/ctx-upgrade",
+    "plugins/claude-code/skills/ctx-stats",
+    "plugins/claude-code/skills/ctx-doctor",
+    "plugins/claude-code/skills/ctx-upgrade",
+    "skills/ctx-stats",
+    "skills/ctx-doctor",
+    "skills/ctx-upgrade"
+  ],
+  "skill_file_count": 13,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      ".github/workflows/ci.yml:112"
+    ],
+    "telemetry": [
+      "bench/evidence/try-it-2026-11-02/07-web-page.json:216",
+      "bench/evidence/try-it-2026-11-02/05-test-suite.json:220",
+      "bench/evidence/try-it-2026-11-02/08-codebase-question.json:219",
+      "bench/evidence/try-it-2026-11-02/03-docs-page.json:221",
+      "bench/evidence/try-it-2026-11-02/02-issues.json:216"
+    ],
+    "agent_config_write": [
+      "plugins/claude-code/cli.mjs:503",
+      "e2e/live/cases/v1-migration-setup.mjs:97",
+      "src/setup/engine.ts:399",
+      "src/core/ops/doctor-config.ts:508",
+      "src/core/ops/omp-import.ts:1"
+    ],
+    "privileged": [
+      ".claude/settings.json:4",
+      "plugins/claude-code/hook.mjs:33",
+      "plugins/claude-code/search.mjs:5419",
+      "plugins/claude-code/run.mjs:5419",
+      "src/core/policy/unwrap.ts:2"
+    ]
+  },
+  "verdict": "caution",
+  "summary": "Keeps large tool outputs out of the context window via an MCP server and hooks. Active, but under the Elastic License 2.0.",
+  "cautions": [
+    "Elastic License 2.0 is source-available, not open source: it restricts offering the software as a service.",
+    "Setup writes hooks and settings into agent configuration files."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

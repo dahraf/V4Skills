@@ -274,6 +274,26 @@ def curated_records(root: Path, taxonomy: dict) -> list[dict]:
     return records
 
 
+REVIEW_PASS = {'pass', 'pass-with-cautions'}
+
+
+def load_reviews(root: Path) -> dict:
+    """Static reviews in registry/reviews, keyed by resource id. Only reviews with a verdict count."""
+    reviews = {}
+    for path in sorted((root / 'registry/reviews').glob('*.json')):
+        data = load_json(path)
+        if data.get('verdict'):
+            reviews[data['resource']] = {
+                'verdict': data['verdict'],
+                'summary': data.get('summary', ''),
+                'cautions': data.get('cautions', []),
+                'commit': data['reviewed_commit'][:12],
+                'reviewed_at': data['reviewed_at'],
+                'file': f'registry/reviews/{path.name}',
+            }
+    return reviews
+
+
 def score(record: dict, now: datetime) -> float:
     """Discovery order only: status, popularity (log scale) and freshness. Not a quality score."""
     popularity = math.log10(record.get('stars', 0) + 1)
@@ -289,6 +309,8 @@ def flags(record: dict, now: datetime) -> list[str]:
         out.append('rapid-star-growth: verify popularity independently')
     if not record.get('license'):
         out.append('no-license: reference only')
+    if record.get('review', {}).get('verdict') == 'caution':
+        out.append('review-caution: read the review cautions before use')
     return out
 
 
@@ -317,6 +339,13 @@ def build(root: Path, now: datetime | None = None) -> dict:
                 base['license'] = record['license']
         else:
             merged[record['id']] = record
+    for rid, review in load_reviews(root).items():
+        record = merged.get(rid)
+        if record is None:
+            continue
+        record['review'] = review
+        if review['verdict'] in REVIEW_PASS and record.get('status') == 'discovered':
+            record['status'] = 'reviewed'
     for record in merged.values():
         record['score'] = score(record, now)
         record['flags'] = flags(record, now)

@@ -20,7 +20,8 @@ const TEXT = {
     loadError: 'The index could not be loaded. Reload the page, or browse it on GitHub.',
     stars: n => `★ ${n.toLocaleString('en')}`, noLicense: 'no license', status: { reviewed: 'Reviewed', pilot: 'V4Skills pilot', approved: 'Approved' },
     cost: { 'free-oss': 'free, open source', 'free-byok': 'free, bring your own model key', freemium: 'free tier', paid: 'paid', unknown: 'cost unknown' },
-    flag: { 'rapid-star-growth': 'stars grew unusually fast', 'no-license': 'no license' },
+    flag: { 'rapid-star-growth': 'stars grew unusually fast', 'no-license': 'no license', 'review-caution': 'reviewed: use with care' },
+    reviewNotes: n => n ? `Review notes (${n} caution${n > 1 ? 's' : ''})` : 'Review notes', reviewFile: 'Full review',
   },
   fa: {
     switchLang: 'English', github: 'گیت‌هاب',
@@ -39,7 +40,8 @@ const TEXT = {
     loadError: 'فهرست بارگذاری نشد. صفحه را دوباره باز کنید یا آن را در گیت‌هاب ببینید.',
     stars: n => `★ ${n.toLocaleString('fa')}`, noLicense: 'بدون لایسنس', status: { reviewed: 'بررسی‌شده', pilot: 'آزمایشی V4Skills', approved: 'تأییدشده' },
     cost: { 'free-oss': 'رایگان و متن‌باز', 'free-byok': 'رایگان، با کلید مدل خودتان', freemium: 'نسخهٔ رایگان دارد', paid: 'پولی', unknown: 'هزینه نامشخص' },
-    flag: { 'rapid-star-growth': 'رشد غیرعادی ستاره', 'no-license': 'بدون لایسنس' },
+    flag: { 'rapid-star-growth': 'رشد غیرعادی ستاره', 'no-license': 'بدون لایسنس', 'review-caution': 'بررسی شد: با احتیاط' },
+    reviewNotes: n => n ? `یادداشت بررسی (${n.toLocaleString('fa')} نکتهٔ احتیاط)` : 'یادداشت بررسی', reviewFile: 'متن کامل بررسی',
   },
 };
 
@@ -174,7 +176,19 @@ function renderResult(r) {
     type: 'button', class: 'tag', text: label(k, tax.tags[k] ? tax.tags[k].label : k),
     onclick: () => { state.tag = k; state.shown = PAGE; update(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
   })));
-  return el('li', { class: 'result' }, head, el('p', { class: 'desc', dir: 'auto', text: r.description }), facts, tags);
+  const item = el('li', { class: 'result' }, head, el('p', { class: 'desc', dir: 'auto', text: r.description }), facts, tags);
+  if (r.review) item.append(renderReview(r.review, t));
+  return item;
+}
+
+function renderReview(review, t) {
+  const cautions = review.cautions || [];
+  const body = el('div', { class: 'review-body', dir: 'ltr', lang: 'en' }, el('p', { text: review.summary }));
+  if (cautions.length) body.append(el('ul', {}, ...cautions.map(c => el('li', { text: c }))));
+  if (/^registry\/reviews\/[a-z0-9._-]+\.json$/.test(review.file)) {
+    body.append(el('a', { href: `https://github.com/dahraf/V4Skills/blob/main/${review.file}`, rel: 'noopener noreferrer', target: '_blank', dir: 'auto', text: `${t.reviewFile} (${review.commit.slice(0, 7)}, ${review.reviewed_at})` }));
+  }
+  return el('details', { class: 'review' }, el('summary', { text: t.reviewNotes(cautions.length) }), body);
 }
 
 function update() {

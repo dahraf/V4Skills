@@ -147,3 +147,11 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+.review { margin-top: .25rem; font-size: .9rem; }
+.review summary { cursor: pointer; font-weight: 600; color: var(--teal); width: fit-content; }
+.review summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+.review-body { margin-top: .4rem; padding-inline-start: .8rem; border-inline-start: 3px solid var(--saffron); text-align: start; }
+.review-body p { margin: 0 0 .3rem; max-width: 72ch; }
+.review-body ul { margin: 0 0 .3rem; padding-inline-start: 1.1rem; max-width: 72ch; }
+.review-body a { color: var(--teal); font-size: .85rem; }

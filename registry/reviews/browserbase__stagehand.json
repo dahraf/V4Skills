@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "resource": "gh:browserbase/stagehand",
+  "repository": "https://github.com/browserbase/stagehand",
+  "use_case": "browser-automation",
+  "reviewed_commit": "18481c2eb0bfb4c0287a0400aedc0da0ad7cc5a7",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 1046,
+  "skill_files": [
+    "packages/cli/skills/browse",
+    "packages/integrations/fx/skills/stagehand-facade"
+  ],
+  "skill_file_count": 2,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "packages/sdk-python/README.md:214",
+      "packages/evals/tui/commands/doctorHarnesses.ts:494",
+      "packages/integrations/fx/README.md:23"
+    ],
+    "telemetry": [
+      "pnpm-lock.yaml:2354",
+      "packages/protocol/schemas.ts:2016",
+      "packages/protocol/stagehand.v4.json:1287",
+      "packages/protocol/types.ts:275",
+      "packages/extension/tracing.ts:17"
+    ],
+    "agent_config_write": [
+      "packages/integrations/codex/config.toml:2"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Browser-automation framework mixing code and natural-language steps. MIT and active.",
+  "cautions": [
+    "The hosted Browserbase backend is optional and paid; it runs locally too.",
+    "Natural-language steps send page content to your model provider."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

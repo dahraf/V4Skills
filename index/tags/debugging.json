@@ -9,7 +9,7 @@
       "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "kind": "mcp-server",
       "category": "automation-productivity",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 63258,
       "license": "Apache-2.0",
       "cost": "free-oss",

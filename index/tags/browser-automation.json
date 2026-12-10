@@ -9,7 +9,7 @@
       "repository": "https://github.com/Leonxlnx/taste-skill",
       "kind": "skill-collection",
       "category": "design-creative",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 127873,
       "license": "MIT",
       "cost": "free-oss",
@@ -29,7 +29,7 @@
       "repository": "https://github.com/browser-use/browser-use",
       "kind": "agent-app",
       "category": "automation-productivity",
-      "status": "discovered",
+      "status": "reviewed",
       "stars": 123182,
       "license": "MIT",
       "cost": "free-oss",
@@ -38,6 +38,67 @@
       ],
       "flags": [],
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7."
+    },
+    {
+      "name": "crawl4ai",
+      "repository": "https://github.com/unclecode/crawl4ai",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 88789,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…"
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 63258,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "name": "playwright-mcp",
+      "repository": "https://github.com/microsoft/playwright-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 40871,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Playwright MCP server"
+    },
+    {
+      "name": "stagehand",
+      "repository": "https://github.com/browserbase/stagehand",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 26298,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
     },
     {
       "name": "Scrapling",
@@ -55,36 +116,6 @@
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ…"
     },
     {
-      "name": "crawl4ai",
-      "repository": "https://github.com/unclecode/crawl4ai",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 88789,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…"
-    },
-    {
-      "name": "chrome-devtools-mcp",
-      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 63258,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Chrome DevTools for coding agents"
-    },
-    {
       "name": "herdr",
       "repository": "https://github.com/herdrdev/herdr",
       "kind": "agent-app",
@@ -99,21 +130,6 @@
       ],
       "flags": [],
       "description": "the runtime your coding agents live on"
-    },
-    {
-      "name": "playwright-mcp",
-      "repository": "https://github.com/microsoft/playwright-mcp",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 40871,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Playwright MCP server"
     },
     {
       "name": "OpenCLI",
@@ -163,22 +179,6 @@
       ],
       "flags": [],
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, wit…"
-    },
-    {
-      "name": "stagehand",
-      "repository": "https://github.com/browserbase/stagehand",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 26298,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
     },
     {
       "name": "editor",

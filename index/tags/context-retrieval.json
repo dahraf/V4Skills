@@ -5,6 +5,89 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
+      "name": "graphify",
+      "repository": "https://github.com/Graphify-Labs/graphify",
+      "kind": "skill",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 159383,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…"
+    },
+    {
+      "name": "rtk",
+      "repository": "https://github.com/rtk-ai/rtk",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 89392,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+    },
+    {
+      "name": "crawl4ai",
+      "repository": "https://github.com/unclecode/crawl4ai",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 88789,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…"
+    },
+    {
+      "name": "headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 81826,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
+    },
+    {
+      "name": "repomix",
+      "repository": "https://github.com/yamadashy/repomix",
+      "kind": "cli-tool",
+      "category": "ai-agents",
+      "status": "reviewed",
+      "stars": 29795,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…"
+    },
+    {
       "name": "dify",
       "repository": "https://github.com/langgenius/dify",
       "kind": "agent-app",
@@ -37,27 +120,6 @@
         "no-license: reference only"
       ],
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    },
-    {
-      "name": "graphify",
-      "repository": "https://github.com/Graphify-Labs/graphify",
-      "kind": "skill",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 159383,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…"
     },
     {
       "name": "awesome-llm-apps",
@@ -115,36 +177,6 @@
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude…"
     },
     {
-      "name": "rtk",
-      "repository": "https://github.com/rtk-ai/rtk",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 89392,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
-    },
-    {
-      "name": "crawl4ai",
-      "repository": "https://github.com/unclecode/crawl4ai",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 88789,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this…"
-    },
-    {
       "name": "ruflo",
       "repository": "https://github.com/ruvnet/ruflo",
       "kind": "mcp-server",
@@ -160,23 +192,6 @@
       ],
       "flags": [],
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive m…"
-    },
-    {
-      "name": "headroom",
-      "repository": "https://github.com/headroomlabs-ai/headroom",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 81826,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "cursor",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. L…"
     },
     {
       "name": "ai-agent-book",
@@ -210,7 +225,9 @@
         "aider",
         "any-mcp-client"
       ],
-      "flags": [],
+      "flags": [
+        "review-caution: read the review cautions before use"
+      ],
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
     },
     {
@@ -336,21 +353,6 @@
         "no-license: reference only"
       ],
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an…"
-    },
-    {
-      "name": "repomix",
-      "repository": "https://github.com/yamadashy/repomix",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 29795,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…"
     },
     {
       "name": "haystack",

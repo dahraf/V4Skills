@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "resource": "gh:pbakaus/impeccable",
+  "repository": "https://github.com/pbakaus/impeccable",
+  "use_case": "ui-ux-design",
+  "reviewed_commit": "06493d77ec5f6cef2d6feca5d7d5f96ed4566f38",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 2235,
+  "skill_files": [
+    ".agents/skills/impeccable",
+    ".claude/skills/impeccable",
+    ".opencode/skills/impeccable",
+    ".trae-cn/skills/impeccable",
+    ".hermes/skills/impeccable",
+    ".trae/skills/impeccable",
+    ".agent/skills/impeccable",
+    ".veto/skills/impeccable",
+    ".kiro/skills/impeccable",
+    ".grok/skills/impeccable",
+    ".rovodev/skills/impeccable",
+    "plugin/skills/impeccable",
+    ".pi/skills/impeccable",
+    "workspace/custom-skills/impeccable",
+    ".github/skills/impeccable",
+    ".cursor/skills/impeccable",
+    ".omp/skills/impeccable",
+    ".gemini/skills/impeccable",
+    ".vibe/skills/impeccable",
+    ".dsh/skills/impeccable"
+  ],
+  "skill_file_count": 23,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "telemetry": [
+      "scripts/try-branch.mjs:357",
+      "extension/walks/consent-rules.js:41",
+      "crates/context/src/channel.rs:10",
+      "crates/context/src/seed_text.rs:53",
+      "crates/context/src/context_cli.rs:1057"
+    ],
+    "agent_config_write": [
+      ".gitignore:38",
+      "scripts/launch-smoke.sh:184",
+      "scripts/staging-cli-e2e.sh:291",
+      "scripts/smoke-provider-hooks.mjs:254",
+      "scripts/lib/transformers/providers.js:47"
+    ],
+    "privileged": [
+      "crates/context/src/critique_storage.rs:1359",
+      "crates/context/src/telemetry.rs:211",
+      "crates/cli/src/walkthrough.rs:146",
+      ".github/workflows/release-engine.yml:61",
+      ".github/workflows/release.yml:153"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Design skills and commands that critique and improve frontend output. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "The optional CLI and browser extension contain telemetry and consent code; check the consent prompt before enabling them. The skills alone do not need them."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

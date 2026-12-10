@@ -49,6 +49,10 @@ python3 scripts/catalog.py find --kind coding-agent --limit 20
   `index/tags/<use-case>.json` gives a small list per use case, and the
   [find-agent-skills](skills/find-agent-skills/SKILL.md) skill teaches an agent
   to search the index and shortlist options without installing anything.
+- **Reviewed resources:** the top 5 for token saving, memory, UI/UX design and
+  browser automation have a [static review](registry/reviews/README.md) pinned
+  to a commit: license, install hooks, telemetry defaults, config writes, and a
+  verdict with cautions. Reviewed means read, not endorsed or runtime-tested.
 - **Discovered is not approved.** Listed resources are leads. Stars are not a
   quality rating, descriptions are upstream text, and only lockfile-pinned
   V4Skills skills are installable.
@@ -70,14 +74,14 @@ then `python3 scripts/catalog.py build`. Fix a wrong classification in
 
 ## Autopilot and future public platform
 
-V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bulk mirror of third-party skills. The [Autopilot public-platform RFC](docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md) describes discovery, reproducible benchmarks, an adaptive skill router, tool entries such as Graphify, opt-in learning from real work, and controlled proposal-based updates. This is a **design**, not an implemented or enabled autonomous updater. Public launch, licensing, external automation privileges and telemetry require separate review and approval.
+V4Skills is being designed as a **verified skill-and-tool ecosystem**, not a bulk mirror of third-party skills. The [Autopilot public-platform RFC](docs/architecture/AUTOPILOT_PUBLIC_PLATFORM_RFC.md) describes discovery, reproducible benchmarks, an adaptive skill router, tool entries such as Graphify, opt-in learning from real work, and controlled proposal-based updates. This is a **design**, not an implemented or enabled autonomous updater. The repository is public and MIT licensed; external automation privileges and any telemetry still require separate review and approval.
 
 ## Repository status
 
 The library works end to end for the original pilot skills: they are pinned in
 the lockfile, listed in the registry, checked by `verify`, and can be installed
-and removed for **Codex, OpenCode and Claude Code**. Third-party skills are still
-catalogued only; none is approved or redistributed. The discovery index and
+and removed for **Codex, OpenCode and Claude Code**. Third-party resources are
+catalogued and some statically reviewed; none is approved or redistributed. The discovery index and
 taxonomy implement milestone M0 of the
 [taxonomy RFC](docs/architecture/TAXONOMY_COMMUNITY_RFC.md).
 
@@ -125,9 +129,9 @@ skills/         Original V4Skills skills
 packs/          Curated bundles for common engineering workflows
 adapters/       Per-agent discovery paths (Codex, OpenCode, Claude Code)
 manifests/      Lockfile with SHA-256 pins
-scripts/        skills.py (install, verify) and catalog.py (discover, build, find)
-tests/          Installer, catalog and index tests
-docs/           Policies, architecture, research and handoff notes
+scripts/        skills.py (install, verify), catalog.py (discover, build, find), review.py (static review)
+tests/          Installer, catalog, index, MCP and review tests
+docs/           Policies, architecture, research, handoff notes and the launch kit
 ```
 
 Run the tests with `python3 -m unittest discover -s tests`.

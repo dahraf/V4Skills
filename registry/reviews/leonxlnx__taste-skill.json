@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "resource": "gh:leonxlnx/taste-skill",
+  "repository": "https://github.com/Leonxlnx/taste-skill",
+  "use_case": "ui-ux-design",
+  "reviewed_commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+  "commit_date": "2026-11-27",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 1657,
+  "skill_files": [
+    "skills/taste-skill"
+  ],
+  "skill_file_count": 1,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "telemetry": [
+      "skills/taste-skill/assets/effects/index.json:473",
+      "skills/taste-skill/assets/icons/index.json:165",
+      "skills/taste-skill/assets/diagrams/presets.json:888",
+      "skills/taste-skill/assets/icons/demo/icons-credits.json:146",
+      "skills/taste-skill/assets/objects/split-reveal/object.js:42"
+    ]
+  },
+  "verdict": "pass",
+  "summary": "Skill that steers agents toward better frontend taste, with asset catalogs. MIT. Telemetry matches were text inside asset metadata, not code.",
+  "cautions": [],
+  "reviewer": "Claude (AI), static review"
+}

@@ -5,6 +5,37 @@
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
+      "name": "browser-use",
+      "repository": "https://github.com/browser-use/browser-use",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 123182,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7."
+    },
+    {
+      "name": "stagehand",
+      "repository": "https://github.com/browserbase/stagehand",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "reviewed",
+      "stars": 26298,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
+    },
+    {
       "name": "n8n",
       "repository": "https://github.com/n8n-io/n8n",
       "kind": "agent-app",
@@ -72,21 +103,6 @@
         "no-license: reference only"
       ],
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move…"
-    },
-    {
-      "name": "browser-use",
-      "repository": "https://github.com/browser-use/browser-use",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 123182,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7."
     },
     {
       "name": "Agent-Reach",
@@ -507,22 +523,6 @@
         "no-license: reference only"
       ],
       "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
-    },
-    {
-      "name": "stagehand",
-      "repository": "https://github.com/browserbase/stagehand",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 26298,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more."
     },
     {
       "name": "activepieces",

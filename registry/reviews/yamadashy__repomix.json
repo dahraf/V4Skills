@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "resource": "gh:yamadashy/repomix",
+  "repository": "https://github.com/yamadashy/repomix",
+  "use_case": "token-efficiency",
+  "reviewed_commit": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+  "commit_date": "2026-12-06",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 998,
+  "skill_files": [
+    ".agents/clawhub",
+    ".agents/skills/contextual-commit",
+    ".agents/skills/agent-carnet",
+    "website/.claude/skills/website-maintainer",
+    "browser/.claude/skills/browser-extension-developer",
+    "skills/repomix-explorer"
+  ],
+  "skill_file_count": 6,
+  "mcp_server_code": true,
+  "install_hooks": [
+    "package.json: prepare: npm run build",
+    "browser/package.json: prepare: wxt prepare"
+  ],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      ".devcontainer/Dockerfile:99"
+    ],
+    "telemetry": [
+      "website/client/package-lock.json:10515",
+      "website/client/composables/useTurnstile.ts:209",
+      "website/client/composables/useTurnstileScript.ts:30",
+      "website/client/.vitepress/config/configShard.ts:360",
+      "website/client/components/utils/analytics.ts:122"
+    ],
+    "agent_config_write": [
+      ".gitignore:57",
+      ".devcontainer/devcontainer.json:38"
+    ],
+    "privileged": [
+      ".devcontainer/Dockerfile:11",
+      ".devcontainer/devcontainer.json:48"
+    ]
+  },
+  "verdict": "pass",
+  "summary": "Packs a repository into one AI-friendly file, with an MCP server. MIT, widely used, active. Matches in the scan were in the website and dev container, not the CLI.",
+  "cautions": [
+    "Packed output can include secrets from the repository; keep its secret check on and review before sharing."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

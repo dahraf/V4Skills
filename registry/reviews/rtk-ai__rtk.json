@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "resource": "gh:rtk-ai/rtk",
+  "repository": "https://github.com/rtk-ai/rtk",
+  "use_case": "token-efficiency",
+  "reviewed_commit": "771733e79b5c1b654554a9344cabd14c75f32db1",
+  "commit_date": "2026-12-10",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 538,
+  "skill_files": [
+    ".claude/skills/code-simplifier",
+    ".claude/skills/tdd-rust",
+    ".claude/skills/performance",
+    ".claude/skills/ship",
+    ".claude/skills/rtk-tdd",
+    ".claude/skills/security-guardian",
+    ".claude/skills/pr-review",
+    ".claude/skills/issue-triage",
+    ".claude/skills/pr-triage",
+    ".claude/skills/design-patterns",
+    ".claude/skills/repo-recap",
+    ".claude/skills/rtk-triage"
+  ],
+  "skill_file_count": 12,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "README_zh.md:86",
+      "README_ko.md:86",
+      "README_pt.md:87",
+      "README_fr.md:86",
+      "INSTALL.md:47"
+    ],
+    "telemetry": [
+      ".semgrep.yml:41",
+      "src/lib.rs:770",
+      ".github/assets/src/record-demo.sh:13",
+      "src/discover/rules.rs:58",
+      "src/core/constants.rs:31"
+    ],
+    "agent_config_write": [
+      ".gitignore:22",
+      "scripts/check-installation.sh:118",
+      "engine/src/harness.rs:415",
+      ".github/assets/src/record-demo.sh:55",
+      "src/hooks/permissions.rs:454"
+    ],
+    "privileged": [
+      "proxy/src/main.rs:90",
+      "proxy/src/service/mod.rs:4",
+      ".github/workflows/ci.yml:147",
+      ".github/workflows/release.yml:75",
+      "src/hooks/permissions.rs:808"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Rust CLI that compresses command output before it reaches the agent. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "Setup adds a hook to agent config that rewrites shell commands. Review the hook it installs and keep a way to bypass it.",
+    "The README offers a curl-to-shell installer; prefer a package manager or a release binary you checked."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

@@ -90,9 +90,9 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) Chrome DevTools for coding agents | 63258 | Apache-2.0 | browser-automation, debugging | reviewed |
+| [playwright-mcp](https://github.com/microsoft/playwright-mcp) Playwright MCP server | 40871 | Apache-2.0 | browser-automation | reviewed |
 | [Scrapling](https://github.com/D4Vinci/Scrapling) 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't… | 108875 | BSD-3-Clause | browser-automation, workflow-automation | discovered |
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) Chrome DevTools for coding agents | 63258 | Apache-2.0 | browser-automation, debugging | discovered |
-| [playwright-mcp](https://github.com/microsoft/playwright-mcp) Playwright MCP server | 40871 | Apache-2.0 | browser-automation | discovered |
 | [activepieces](https://github.com/activepieces/activepieces) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with… | 25991 | ? | workflow-automation | discovered |
 | [apify-mcp-server](https://github.com/apify/apify-mcp-server) The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commer… | 20197 | MIT | marketing-seo, workflow-automation | discovered |
 | [trigger.dev](https://github.com/triggerdotdev/trigger.dev) Trigger.dev – build and deploy durable AI agents and workflows | 16935 | Apache-2.0 | workflow-automation, devops-deploy, frontend | discovered |
@@ -196,16 +196,16 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 
 | Resource | Stars | License | Use cases | Status |
 | --- | ---: | --- | --- | --- |
+| [browser-use](https://github.com/browser-use/browser-use) Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. | 123182 | MIT | devops-deploy, browser-automation, workflow-automation | reviewed |
+| [crawl4ai](https://github.com/unclecode/crawl4ai) Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000… | 88789 | Apache-2.0 | browser-automation, context-retrieval, devops-deploy | reviewed |
+| [stagehand](https://github.com/browserbase/stagehand) The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mast… | 26298 | MIT | browser-automation, devops-deploy, workflow-automation | reviewed |
 | [n8n](https://github.com/n8n-io/n8n) Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code,… | 213688 | ? | workflow-automation, devops-deploy | discovered |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform… | 188423 | ? | workflow-automation, devops-deploy, web-research | discovered |
 | [orca](https://github.com/stablyai/orca) Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… | 171963 | MIT | mobile, workflow-automation | discovered |
 | [dify](https://github.com/langgenius/dify) Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. D… | 162780 | ? | devops-deploy, workflow-automation, context-retrieval | discovered |
-| [browser-use](https://github.com/browser-use/browser-use) Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. | 123182 | MIT | devops-deploy, browser-automation, workflow-automation | discovered |
 | [RuView](https://github.com/ruvnet/RuView) π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presenc… | 106802 | MIT | frontend, media-generation, observability | discovered |
-| [crawl4ai](https://github.com/unclecode/crawl4ai) Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000… | 88789 | Apache-2.0 | browser-automation, context-retrieval, devops-deploy | discovered |
 | [page-agent](https://github.com/alibaba/page-agent) JavaScript in-page GUI agent. Control web interfaces with natural language. | 29804 | MIT | browser-automation, workflow-automation | discovered |
 | [agent-desktop](https://github.com/vercel-labs/agent-desktop) Computer use CLI for AI agents | 28723 | Apache-2.0 | accessibility, workflow-automation | discovered |
-| [stagehand](https://github.com/browserbase/stagehand) The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mast… | 26298 | MIT | browser-automation, devops-deploy, workflow-automation | discovered |
 | [browser-harness](https://github.com/browser-use/browser-harness) Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, M… | 19440 | MIT | browser-automation, devops-deploy, prompt-engineering | discovered |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/A… | 12166 | MIT | workflow-automation | discovered |
 | [ralph-claude-code](https://github.com/frankbria/ralph-claude-code) Autonomous AI development loop for Claude Code with intelligent exit detection | 9751 | MIT | workflow-automation | discovered |

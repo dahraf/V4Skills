@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "resource": "gh:voltagent/awesome-design-md",
+  "repository": "https://github.com/VoltAgent/awesome-design-md",
+  "use_case": "ui-ux-design",
+  "reviewed_commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+  "commit_date": "2026-12-06",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "MIT",
+  "files_inspected": 223,
+  "skill_files": [],
+  "skill_file_count": 0,
+  "mcp_server_code": false,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "design-md/ollama/DESIGN.md:420",
+      "design-md/opencode.ai/DESIGN.md:409"
+    ]
+  },
+  "verdict": "pass",
+  "summary": "Collection of DESIGN.md files describing well-known design systems for agents. MIT, text only; the curl lines are quoted from third-party docs.",
+  "cautions": [
+    "The DESIGN.md files describe other companies' brands; use them as references, not to copy a brand."
+  ],
+  "reviewer": "Claude (AI), static review"
+}

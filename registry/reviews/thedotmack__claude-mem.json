@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "resource": "gh:thedotmack/claude-mem",
+  "repository": "https://github.com/thedotmack/claude-mem",
+  "use_case": "memory-learning",
+  "reviewed_commit": "19472b6abfe79a308849ae102cc9cfa4d8c25eb5",
+  "commit_date": "2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "method": "static: shallow clone, text inspection only, nothing installed or executed",
+  "license_file": "Apache-2.0",
+  "files_inspected": 2027,
+  "skill_files": [
+    "openclaw",
+    ".claude/skills/community-sweep",
+    "claude-mem-cursor/skills/install",
+    "claude-mem-cursor/skills/mem-search",
+    "claude-mem-cursor/skills/agent-cost-report",
+    "claude-mem-grok-bot/skills/host-observer",
+    "claude-mem-grok-bot/skills/install",
+    "claude-mem-grok-bot/skills/mem-search",
+    "claude-mem-grok-bot/skills/agent-cost-report",
+    "openclaw/skills/agent-cost-report",
+    "integrations/eve/template/.agents/skills/dashboard-chat-best-practices",
+    "integrations/eve/template/.agents/skills/eve-chat-template-eve",
+    "plugin/skills/weekly-digests",
+    "plugin/skills/pathfinder",
+    "plugin/skills/oh-my-issues",
+    "plugin/skills/owner-goals",
+    "plugin/skills/learn-codebase",
+    "plugin/skills/what-the",
+    "plugin/skills/smart-explore",
+    "plugin/skills/build-and-release"
+  ],
+  "skill_file_count": 44,
+  "mcp_server_code": true,
+  "install_hooks": [],
+  "committed_binaries": [],
+  "findings": {
+    "pipe_to_shell": [
+      "README.md:223",
+      "openclaw/SKILL.md:10",
+      "openclaw/install.sh:475",
+      "docker/claude-mem/Dockerfile:25",
+      "src/shared/dependency-health.ts:97"
+    ],
+    "telemetry": [
+      "bunfig.toml:3",
+      "package.json:161",
+      "scripts/bench-telemetry-buffer.ts:1",
+      "scripts/build-hooks.js:39",
+      "scripts/sync-matrix-viewer.ts:130"
+    ],
+    "agent_config_write": [
+      ".gitignore:13",
+      "scripts/eval-read-gate.ts:622",
+      "plugin/scripts/hook-service.cjs:162",
+      "plugin/ui/work-view/assets/index-D_nTsmIs.js:50",
+      "src/shared/claude-fallback-readiness.ts:30"
+    ],
+    "privileged": [
+      "openclaw/install.sh:145",
+      ".github/workflows/ci.yml:46",
+      "src/services/integrations/CursorHooksInstaller.ts:203",
+      "src/ui/my-work/src/live/conversation-continuation.test.ts:375"
+    ]
+  },
+  "verdict": "pass-with-cautions",
+  "summary": "Persistent memory for Claude Code through hooks and a local store in ~/.claude-mem. Licensed Apache-2.0 and active.",
+  "cautions": [
+    "Anonymous usage analytics are on by default; turn off with `npx claude-mem telemetry disable`.",
+    "It installs hooks that record session activity; the stored memory can contain code and secrets from your sessions."
+  ],
+  "reviewer": "Claude (AI), static review"
+}
