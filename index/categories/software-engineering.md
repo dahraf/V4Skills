@@ -10,7 +10,7 @@ Generated 2026-12-10. Descriptions are upstream text; stars are not a quality ra
 | [visual-explainer](https://github.com/nicobailon/visual-explainer) Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data table… | 11685 | MIT | planning | discovered |
 | [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical | 4850 | MIT | documentation | discovered |
 | [bug-hunter](https://github.com/codexstar69/bug-hunter) Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CL… | 622 | MIT | code-review, debugging, browser-automation | discovered |
-| [v4-task-planning](https://github.com/dahraf/V4Skills/tree/main/skills/v4-task-planning) Use for complex, multi-step engineering work when implementation needs dependencies, acceptance criteria, ris… |  | ? | planning | pilot |
+| [v4-task-planning](https://github.com/dahraf/V4Skills/tree/main/skills/v4-task-planning) Use for complex, multi-step engineering work when implementation needs dependencies, acceptance criteria, ris… |  | MIT | planning | pilot |
 | [math-modelCN](https://github.com/jsChen-biostat/math-modelCN) 数学建模资源，包含辅助建模、数据预处理、编程、论文写作、降aigc、查重、科研绘图等关键skill。创建者使用skill的大模型为deepseek harness v4.1 pro，但并非仅有dsh适配，skill内涵… | 68 | MIT | documentation | discovered |
 | [stream-coding](https://github.com/frmoretto/stream-coding) Stop "vibe coding" and start Stream Coding, the 10-20x velocity methodology for AI-accelerated development. I… | 97 | ? | documentation | discovered |
 

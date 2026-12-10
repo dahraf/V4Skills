@@ -133,9 +133,7 @@ Treat skill content as executable guidance and potentially untrusted input. Revi
 
 ## Licensing
 
-V4Skills original code, documentation, and original skills will receive an explicit repository license before public release. Third-party skills remain under their respective upstream licenses; see [docs/licensing-policy.md](docs/licensing-policy.md).
-
-The repository is public. Until a license file is added, the original code and skills carry no open-source grant.
+V4Skills' original code, documentation and skills are released under the [MIT License](LICENSE). Third-party skills and tools listed in the index remain under their own upstream licenses; listing one does not relicense it. See [docs/licensing-policy.md](docs/licensing-policy.md).
 
 ## Contributors
 

@@ -221,12 +221,10 @@
       "category": "design-creative",
       "status": "pilot",
       "stars": 0,
-      "license": null,
+      "license": "MIT",
       "cost": "free-oss",
       "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
+      "flags": [],
       "description": "Use for reviewing a rendered dashboard, web app, or mobile UI for usability, interaction, accessibility, RTL/LTR, responsive layout and light/dark parity befor…"
     },
     {

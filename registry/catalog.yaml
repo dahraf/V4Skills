@@ -10,8 +10,8 @@ policy:
 sources:
   - id: v4skills-original
     repository: https://github.com/dahraf/V4Skills
-    license: pending-owner-selection
-    license_evidence: Original V4Skills content; the repository license has not been chosen yet.
+    license: MIT
+    license_evidence: LICENSE file at the repository root (added 2026-12-10).
     review_status: original
     notes: Skills authored in this repository. Pinned by SHA-256 in manifests/skills.lock.json.
   - id: ecc

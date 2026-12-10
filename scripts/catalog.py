@@ -247,7 +247,7 @@ def curated_records(root: Path, taxonomy: dict) -> list[dict]:
             'repository': f'https://github.com/dahraf/V4Skills/tree/main/{entry["path"]}',
             'description': clean_text(description.group(1) if description else entry.get('value')),
             'topics': [],
-            'license': None,
+            'license': 'MIT',
             'stars': 0,
             'status': entry.get('status', 'pilot'),
             'install': f'python3 scripts/skills.py install --skill {entry["id"]} --agent <agent>',

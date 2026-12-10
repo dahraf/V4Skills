@@ -7,7 +7,7 @@
       "id": "v4-task-planning",
       "type": "original",
       "path": "skills/v4-task-planning",
-      "license": "V4Skills-private-original-pending-license",
+      "license": "MIT",
       "status": "pilot",
       "files": {
         "SKILL.md": "44e93c7a1517c305f1b9d09f3c492f0022c274341bee31ba511fee92dc406e8d"
@@ -17,7 +17,7 @@
       "id": "v4-ui-audit",
       "type": "original",
       "path": "skills/v4-ui-audit",
-      "license": "V4Skills-private-original-pending-license",
+      "license": "MIT",
       "status": "pilot",
       "files": {
         "SKILL.md": "6ef7ab647d37b597eec653a98a3168541a44e237b0526429e2fa878e450e2337"
@@ -27,7 +27,7 @@
       "id": "v4-graphify-workflow",
       "type": "original",
       "path": "skills/v4-graphify-workflow",
-      "license": "V4Skills-private-original-pending-license",
+      "license": "MIT",
       "status": "pilot",
       "files": {
         "SKILL.md": "31d2cfd3ef906121ca00c9b5e24c5bca9f30896e53074277c32b6b330ea7f87a"
@@ -37,7 +37,7 @@
       "id": "visual-design-qa-loop",
       "type": "original",
       "path": "skills/visual-design-qa-loop",
-      "license": "V4Skills-private-original-pending-license",
+      "license": "MIT",
       "status": "pilot",
       "files": {
         "SKILL.md": "83dbdb67e9f2ca06d4f61a167b38daf070713230010a9a64f147de1af8e2da7b"
@@ -47,7 +47,7 @@
       "id": "find-agent-skills",
       "type": "original",
       "path": "skills/find-agent-skills",
-      "license": "V4Skills-private-original-pending-license",
+      "license": "MIT",
       "status": "pilot",
       "files": {
         "SKILL.md": "2e5bf96046c3cb7350ea604f76cfed375cade82c33450a30983a292036107ae2"
