@@ -1,5 +1,7 @@
 # V4Skills
 
+[![V4Skills MCP server on Glama](https://glama.ai/mcp/servers/dahraf/V4Skills/badge)](https://glama.ai/mcp/servers/dahraf/V4Skills)
+
 **The AI Agent Skills Ecosystem**  
 Curated · Verified · Universal
 
