@@ -8,6 +8,12 @@ policy:
   third_party_content_is_not_relicensed: true
 
 sources:
+  - id: v4skills-original
+    repository: https://github.com/dahraf/V4Skills
+    license: pending-owner-selection
+    license_evidence: Original V4Skills content; the repository license has not been chosen yet.
+    review_status: original
+    notes: Skills authored in this repository. Pinned by SHA-256 in manifests/skills.lock.json.
   - id: ecc
     repository: https://github.com/affaan-m/ECC
     license: MIT
@@ -121,14 +127,6 @@ sources:
     license_evidence: GitHub repository reports MIT.
     review_status: source-reviewed-license-conditions
     notes: Large token-savings claims are unverified; audit hooks, dependencies, global config changes and installer before considering.
-
-  - id: v4skills-original
-    repository: https://github.com/dahraf/V4Skills
-    license: pending-owner-selection
-    license_evidence: Original V4Skills content; the repository license has not been chosen yet.
-    review_status: original
-    notes: Skills authored in this repository. Pinned by SHA-256 in manifests/skills.lock.json.
-
 
 skills:
   # Original V4Skills pilot skills: pinned in manifests/skills.lock.json, installable by scripts/skills.py.
