@@ -184,7 +184,6 @@ sources:
     review_status: discovered
     notes: "Discovery only; engineering; priority medium; review costs, license, permissions, and pinned revision before approval."
 
-
 skills:
   # Existing ECC baseline: installed globally in OpenCode, not copied into V4Skills.
   - id: ecc.skill-react-patterns
