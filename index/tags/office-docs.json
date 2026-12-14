@@ -1,7 +1,7 @@
 {
   "tag": "office-docs",
   "label": "Office documents",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 206618,
+      "stars": 208053,
       "license": "Apache-2.0",
       "cost": "unknown",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61243,
+      "stars": 61518,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -42,7 +42,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 57827,
+      "stars": 58807,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -59,7 +59,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 40137,
+      "stars": 40345,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -74,7 +74,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 38966,
+      "stars": 39027,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -89,7 +89,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 35341,
+      "stars": 35834,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -105,7 +105,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 33918,
+      "stars": 34044,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 32059,
+      "stars": 32275,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -135,27 +135,12 @@
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design…"
     },
     {
-      "name": "awesome-n8n-templates",
-      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 26766,
-      "license": null,
-      "cost": "unknown",
-      "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
-    },
-    {
       "name": "plannotator",
       "repository": "https://github.com/backnotprop/plannotator",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 17125,
+      "stars": 17389,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -173,7 +158,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17078,
+      "stars": 17152,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -189,7 +174,7 @@
       "kind": "plugin",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16247,
+      "stars": 16276,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -206,7 +191,7 @@
       "kind": "skill",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 13978,
+      "stars": 14863,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -224,7 +209,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12795,
+      "stars": 12832,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -241,7 +226,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11743,
+      "stars": 11840,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -252,12 +237,27 @@
       "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX."
     },
     {
+      "name": "FreeHand",
+      "repository": "https://github.com/microsoft/FreeHand",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 11756,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…"
+    },
+    {
       "name": "drawio-skill",
       "repository": "https://github.com/Agents365-ai/drawio-skill",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11234,
+      "stars": 11284,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -268,27 +268,12 @@
       "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture d…"
     },
     {
-      "name": "FreeHand",
-      "repository": "https://github.com/microsoft/FreeHand",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 9635,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…"
-    },
-    {
       "name": "codex-ppt-skill",
       "repository": "https://github.com/ningzimu/codex-ppt-skill",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 8484,
+      "stars": 8539,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -300,12 +285,27 @@
       "description": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents"
     },
     {
+      "name": "awesome-n8n-templates",
+      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26827,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
+    },
+    {
       "name": "open-codesign",
       "repository": "https://github.com/OpenCoworkAI/open-codesign",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8338,
+      "stars": 8351,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -321,7 +321,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7506,
+      "stars": 7513,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -336,7 +336,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5632,
+      "stars": 5693,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -354,7 +354,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5309,
+      "stars": 5356,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -374,7 +374,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 5123,
+      "stars": 5032,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -393,7 +393,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4901,
+      "stars": 4944,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -409,7 +409,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4416,
+      "stars": 4421,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -427,7 +427,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3908,
+      "stars": 3989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -440,12 +440,27 @@
       "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents"
     },
     {
+      "name": "kordoc",
+      "repository": "https://github.com/chrisryugj/kordoc",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 3328,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP,…"
+    },
+    {
       "name": "ux-ui-agent-skills",
       "repository": "https://github.com/plugin87/ux-ui-agent-skills",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3301,
+      "stars": 3311,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -460,27 +475,12 @@
       "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework co…"
     },
     {
-      "name": "kordoc",
-      "repository": "https://github.com/chrisryugj/kordoc",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 3296,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP,…"
-    },
-    {
       "name": "video-talkcraft",
       "repository": "https://github.com/Vincentwei1021/video-talkcraft",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2766,
+      "stars": 2835,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -499,7 +499,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2553,
+      "stars": 2581,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -512,12 +512,27 @@
       "description": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language…"
     },
     {
+      "name": "WinShun",
+      "repository": "https://github.com/LingCore/WinShun",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 2069,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-t…"
+    },
+    {
       "name": "math-modeling-skill",
       "repository": "https://github.com/XiaoMaColtAI/math-modeling-skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2031,
+      "stars": 2035,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -536,7 +551,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1962,
+      "stars": 1965,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -551,7 +566,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1662,
+      "stars": 1687,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -563,28 +578,12 @@
       "description": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list."
     },
     {
-      "name": "gpt-image2-ppt-skills",
-      "repository": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 1542,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板\"抄\"成你的 PPT：gpt-image-2 仿版式、…"
-    },
-    {
       "name": "DeepPaperNote",
       "repository": "https://github.com/917Dhj/DeepPaperNote",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1498,
+      "stars": 1567,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -599,12 +598,44 @@
       "description": "Turn one dense paper into an Obsidian note worth keeping: read the way its field reads it, linked to the papers already in your vault, and aimed at your own re…"
     },
     {
+      "name": "gpt-image2-ppt-skills",
+      "repository": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 1555,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板\"抄\"成你的 PPT：gpt-image-2 仿版式、…"
+    },
+    {
+      "name": "hire-your-mck",
+      "repository": "https://github.com/brianlee0113/hire-your-mck",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 1383,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant.…"
+    },
+    {
       "name": "claude-code-memory-setup",
       "repository": "https://github.com/lucasrosati/claude-code-memory-setup",
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1095,
+      "stars": 1099,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -619,7 +650,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1092,
+      "stars": 1098,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -634,7 +665,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1048,
+      "stars": 1057,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -647,39 +678,6 @@
         "no-license: reference only"
       ],
       "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Cl…"
-    },
-    {
-      "name": "hire-your-mck",
-      "repository": "https://github.com/brianlee0113/hire-your-mck",
-      "kind": "skill-collection",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 909,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant.…"
-    },
-    {
-      "name": "swarmvault",
-      "repository": "https://github.com/swarmclawai/swarmvault",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 741,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alte…"
     }
   ]
 }

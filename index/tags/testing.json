@@ -1,7 +1,7 @@
 {
   "tag": "testing",
   "label": "Testing and TDD",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 143302,
+      "stars": 144019,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -29,7 +29,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 57507,
+      "stars": 57667,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 49884,
+      "stars": 50017,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -67,7 +67,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 36207,
+      "stars": 41446,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -84,7 +84,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 23370,
+      "stars": 23393,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -101,7 +101,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19894,
+      "stars": 19866,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -116,7 +116,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11947,
+      "stars": 12228,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -132,7 +132,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11234,
+      "stars": 11284,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -148,7 +148,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 10140,
+      "stars": 10188,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -165,7 +165,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 9042,
+      "stars": 9297,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -183,7 +183,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 8576,
+      "stars": 8603,
       "license": "AGPL-3.0",
       "cost": "free-byok",
       "agents": [
@@ -199,7 +199,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7261,
+      "stars": 7298,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -216,7 +216,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6376,
+      "stars": 6620,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -232,7 +232,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5575,
+      "stars": 5962,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -252,7 +252,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4823,
+      "stars": 4846,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -271,7 +271,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 4667,
+      "stars": 4682,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -287,7 +287,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 14340,
+      "stars": 14478,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -304,7 +304,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3621,
+      "stars": 3776,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -314,27 +314,12 @@
       "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio a…"
     },
     {
-      "name": "playwright-skill",
-      "repository": "https://github.com/lackeyjb/playwright-skill",
-      "kind": "skill-collection",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 3360,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "General-purpose Playwright automation for coding agents"
-    },
-    {
       "name": "argent",
       "repository": "https://github.com/software-mansion/argent",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3353,
+      "stars": 3369,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -347,12 +332,27 @@
       "description": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real…"
     },
     {
+      "name": "playwright-skill",
+      "repository": "https://github.com/lackeyjb/playwright-skill",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 3366,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "General-purpose Playwright automation for coding agents"
+    },
+    {
       "name": "vuesion",
       "repository": "https://github.com/vuesion/vuesion",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 2868,
+      "stars": 2869,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -367,7 +367,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2600,
+      "stars": 2612,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -382,7 +382,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2572,
+      "stars": 2569,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -398,7 +398,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2531,
+      "stars": 2536,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -416,7 +416,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2375,
+      "stars": 2381,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -433,7 +433,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2254,
+      "stars": 2287,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -448,7 +448,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2248,
+      "stars": 2278,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -465,7 +465,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2111,
+      "stars": 2118,
       "license": "AGPL-3.0",
       "cost": "free-byok",
       "agents": [],
@@ -478,7 +478,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2076,
+      "stars": 2079,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -495,7 +495,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1795,
+      "stars": 1799,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -512,7 +512,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1613,
+      "stars": 1618,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -531,7 +531,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1563,
+      "stars": 1568,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -546,7 +546,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1558,
+      "stars": 1559,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -557,12 +557,29 @@
       "description": "Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organization."
     },
     {
+      "name": "seo-skills",
+      "repository": "https://github.com/everyinfra/seo-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1525,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring…"
+    },
+    {
       "name": "oh-my-agent",
       "repository": "https://github.com/first-fluke/oh-my-agent",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1504,
+      "stars": 1512,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -576,46 +593,12 @@
       "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel…"
     },
     {
-      "name": "repobrain",
-      "repository": "https://github.com/study8677/repobrain",
-      "kind": "agent-framework",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1363,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "github-copilot",
-        "windsurf"
-      ],
-      "flags": [],
-      "description": "🧠 RepoBrain (formerly Antigravity) — Give your repo a brain. ChatGPT for your codebase: works in Claude Code, Cursor, Codex, Windsurf & more."
-    },
-    {
-      "name": "httprunner",
-      "repository": "https://github.com/httprunner/httprunner",
-      "kind": "mcp-server",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 4303,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "HttpRunner 是一款开源的 API/UI 测试框架，简单易用，功能强大，具有丰富的插件化机制和高度的可扩展能力。"
-    },
-    {
       "name": "reticle",
       "repository": "https://github.com/reticlehq/reticle",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1353,
+      "stars": 1366,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -626,48 +609,12 @@
       "description": "Proof for what your AI agent does. Reticle drives the real app, in the browser or on the desktop, and returns pass, fail or cannot tell, with the evidence."
     },
     {
-      "name": "seo-skills",
-      "repository": "https://github.com/everyinfra/seo-skills",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1311,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring…"
-    },
-    {
-      "name": "squadra",
-      "repository": "https://github.com/dagoSte/squadra",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1267,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-i…"
-    },
-    {
       "name": "autoprompt-skill",
       "repository": "https://github.com/Spielewoy/autoprompt-skill",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1262,
+      "stars": 1269,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -677,6 +624,49 @@
       ],
       "flags": [],
       "description": "Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks."
+    },
+    {
+      "name": "simutil",
+      "repository": "https://github.com/dungngminh/simutil",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1240,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them from a desktop app, TUI and CLI"
+    },
+    {
+      "name": "airecon",
+      "repository": "https://github.com/pikpikcu/airecon",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 1175,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "AIRecon is an autonomous cybersecurity agent that combines a self-hosted Large Language Model (Ollama) with a Kali Linux Docker sandbox and a Textual TUI. It i…"
+    },
+    {
+      "name": "SWE-AF",
+      "repository": "https://github.com/Agent-Field/SWE-AF",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1157,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli"
+      ],
+      "flags": [],
+      "description": "Autonomous software engineering fleet of AI agents for production-grade PRs on AgentField: plan, code, test, and ship."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "browser-automation",
   "label": "Browser automation",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 127873,
+      "stars": 129281,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -30,7 +30,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 123182,
+      "stars": 123471,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 88789,
+      "stars": 89000,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -60,8 +60,8 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 63258,
-      "license": "Apache-2.0",
+      "stars": 63630,
+      "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
         "any-mcp-client"
@@ -75,7 +75,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 40871,
+      "stars": 41025,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 26298,
+      "stars": 26327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 108875,
+      "stars": 109433,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -121,7 +121,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 55093,
+      "stars": 55484,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -137,7 +137,7 @@
       "kind": "plugin",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 33076,
+      "stars": 33452,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -154,7 +154,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 29804,
+      "stars": 29811,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -169,7 +169,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 27236,
+      "stars": 27893,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -186,7 +186,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 26134,
+      "stars": 26227,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -202,7 +202,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 23656,
+      "stars": 23684,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -210,27 +210,12 @@
       "description": "Automate browser based workflows with AI"
     },
     {
-      "name": "theia",
-      "repository": "https://github.com/eclipse-theia/theia",
-      "kind": "skill-collection",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 21818,
-      "license": "EPL-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platfo…"
-    },
-    {
       "name": "Douyin_TikTok_Download_API",
       "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 21851,
+      "stars": 21920,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -240,12 +225,27 @@
       "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
     },
     {
+      "name": "theia",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 21827,
+      "license": "EPL-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platfo…"
+    },
+    {
       "name": "browser-harness",
       "repository": "https://github.com/browser-use/browser-harness",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 19440,
+      "stars": 19481,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -262,7 +262,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 15471,
+      "stars": 15506,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -279,7 +279,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 14912,
+      "stars": 14962,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -292,12 +292,25 @@
       "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and…"
     },
     {
+      "name": "freebuff",
+      "repository": "https://github.com/CodebuffAI/freebuff",
+      "kind": "coding-agent",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 14706,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [],
+      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers."
+    },
+    {
       "name": "loop-engineering",
       "repository": "https://github.com/cobusgreyling/loop-engineering",
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 11905,
+      "stars": 11925,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -313,7 +326,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11743,
+      "stars": 11840,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -329,7 +342,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11323,
+      "stars": 11317,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -348,7 +361,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8723,
+      "stars": 8780,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -366,7 +379,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8475,
+      "stars": 8519,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -383,7 +396,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8382,
+      "stars": 8389,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -401,7 +414,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8083,
+      "stars": 8106,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -416,7 +429,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8038,
+      "stars": 8062,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -433,7 +446,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 7470,
+      "stars": 7487,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -450,7 +463,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 7349,
+      "stars": 7347,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -466,7 +479,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6974,
+      "stars": 6976,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -479,7 +492,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6485,
+      "stars": 6518,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -497,7 +510,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5784,
+      "stars": 5792,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -510,7 +523,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5581,
+      "stars": 5626,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -528,7 +541,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 5341,
+      "stars": 5395,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -545,7 +558,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5302,
+      "stars": 5322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -559,12 +572,28 @@
       "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-pla…"
     },
     {
+      "name": "nanoMuse",
+      "repository": "https://github.com/nano-muse/nanoMuse",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4528,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is…"
+    },
+    {
       "name": "api-anything",
       "repository": "https://github.com/goodnight000/api-anything",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4375,
+      "stars": 4463,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -576,22 +605,6 @@
       ],
       "flags": [],
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes."
-    },
-    {
-      "name": "nanoMuse",
-      "repository": "https://github.com/nano-muse/nanoMuse",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 4368,
-      "license": "GPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is…"
     },
     {
       "name": "kubefwd",
@@ -614,7 +627,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3692,
+      "stars": 3901,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -625,31 +638,12 @@
       "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same."
     },
     {
-      "name": "bang-motion",
-      "repository": "https://github.com/bangtutorial/bang-motion",
-      "kind": "skill",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 3675,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single inde…"
-    },
-    {
       "name": "threejs-game-skills",
       "repository": "https://github.com/majidmanzarpour/threejs-game-skills",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3621,
+      "stars": 3776,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

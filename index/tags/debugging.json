@@ -1,7 +1,7 @@
 {
   "tag": "debugging",
   "label": "Debugging",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,8 +10,8 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 63258,
-      "license": "Apache-2.0",
+      "stars": 63630,
+      "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
         "any-mcp-client"
@@ -20,28 +20,12 @@
       "description": "Chrome DevTools for coding agents"
     },
     {
-      "name": "Claude-BugHunter",
-      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
-      "kind": "skill-collection",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 37257,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
-    },
-    {
       "name": "ARTEX",
       "repository": "https://github.com/BaaRai/ARTEX",
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 36207,
+      "stars": 41446,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -53,12 +37,28 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
     },
     {
+      "name": "Claude-BugHunter",
+      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 38384,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+    },
+    {
       "name": "n8n-mcp",
       "repository": "https://github.com/czlonkowski/n8n-mcp",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 23370,
+      "stars": 23393,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -75,7 +75,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18510,
+      "stars": 18522,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11947,
+      "stars": 12228,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 5452,
+      "stars": 5457,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 14340,
+      "stars": 14478,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -139,7 +139,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 4406,
+      "stars": 4446,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -154,7 +154,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3280,
+      "stars": 3295,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -170,7 +170,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2973,
+      "stars": 2990,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -186,7 +186,7 @@
       "kind": "directory",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2511,
+      "stars": 2575,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -201,7 +201,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2375,
+      "stars": 2381,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -218,7 +218,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2152,
+      "stars": 2157,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -249,7 +249,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1155,
+      "stars": 1175,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -262,7 +262,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1039,
+      "stars": 1054,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -279,7 +279,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3130,
+      "stars": 3143,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -294,7 +294,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 963,
+      "stars": 778,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -304,38 +304,17 @@
       "description": "AI coding agent for your terminal, with C/C++ build, debug, sanitizer and profiling tools. A fork of OpenAI Codex CLI."
     },
     {
-      "name": "flow-next",
-      "repository": "https://github.com/gmickel/flow-next",
-      "kind": "plugin",
-      "category": "software-engineering",
+      "name": "cs329z-learning-notes",
+      "repository": "https://github.com/bohr109/cs329z-learning-notes",
+      "kind": "knowledge",
+      "category": "ai-agents",
       "status": "discovered",
-      "stars": 739,
-      "license": "MIT",
+      "stars": 654,
+      "license": "CC-BY-4.0",
       "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "opencode",
-        "cursor"
-      ],
+      "agents": [],
       "flags": [],
-      "description": "Faster than your agent alone. And better. A workflow plugin that takes a bug, idea or ticket to a verified pull request: specs, cross-model review by risk, liv…"
-    },
-    {
-      "name": "awesome-claude-skills",
-      "repository": "https://github.com/karanb192/awesome-claude-skills",
-      "kind": "directory",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 623,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, d…"
+      "description": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents."
     },
     {
       "name": "bug-hunter",
@@ -343,7 +322,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 622,
+      "stars": 627,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -358,21 +337,20 @@
       "description": "Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more. Multi-agen…"
     },
     {
-      "name": "MisakaNet",
-      "repository": "https://github.com/Ikalus1988/MisakaNet",
-      "kind": "mcp-server",
-      "category": "ai-agents",
+      "name": "awesome-claude-skills",
+      "repository": "https://github.com/karanb192/awesome-claude-skills",
+      "kind": "directory",
+      "category": "software-engineering",
       "status": "discovered",
-      "stars": 570,
-      "license": "Apache-2.0",
+      "stars": 625,
+      "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "claude-code",
-        "codex",
-        "any-mcp-client"
+        "any-agent-skills"
       ],
       "flags": [],
-      "description": "Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus."
+      "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, d…"
     },
     {
       "name": "ai-learning-coach",
@@ -409,6 +387,22 @@
       ],
       "flags": [],
       "description": "Official Monte Carlo toolkit for AI coding agents. Skills and plugins that bring data and agent observability — monitoring, triaging, troubleshooting, health c…"
+    },
+    {
+      "name": "awesome-agent-skills",
+      "repository": "https://github.com/khasky/awesome-agent-skills",
+      "kind": "directory",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 50,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code and text, and more."
     },
     {
       "name": "Kyoko",

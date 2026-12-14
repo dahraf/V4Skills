@@ -1,7 +1,7 @@
 {
   "tag": "product-management",
   "label": "Product management",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 28679,
+      "stars": 28761,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -26,7 +26,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 8326,
+      "stars": 8371,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6376,
+      "stars": 6620,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "reviewed",
-      "stars": 1351,
+      "stars": 1361,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -77,7 +77,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3343,
+      "stars": 3391,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -108,7 +108,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1725,
+      "stars": 1770,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -126,7 +126,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1370,
+      "stars": 1373,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -140,12 +140,30 @@
       "description": "X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill"
     },
     {
+      "name": "product-engineering",
+      "repository": "https://github.com/phuryn/product-engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1182,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
+    },
+    {
       "name": "claude-skills",
       "repository": "https://github.com/rampstackco/claude-skills",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1170,
+      "stars": 1181,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -162,7 +180,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1084,
+      "stars": 1090,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -174,12 +192,28 @@
       "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
     },
     {
+      "name": "claude-skills-founder",
+      "repository": "https://github.com/emotixco/claude-skills-founder",
+      "kind": "skill-collection",
+      "category": "product-business",
+      "status": "discovered",
+      "stars": 1050,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal"
+    },
+    {
       "name": "instagram-skills",
       "repository": "https://github.com/sergebulaev/instagram-skills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1029,
+      "stars": 1044,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -196,7 +230,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1017,
+      "stars": 1027,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -208,46 +242,12 @@
       "description": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, hum…"
     },
     {
-      "name": "claude-skills-founder",
-      "repository": "https://github.com/emotixco/claude-skills-founder",
-      "kind": "skill-collection",
-      "category": "product-business",
-      "status": "discovered",
-      "stars": 1007,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal"
-    },
-    {
-      "name": "product-engineering",
-      "repository": "https://github.com/phuryn/product-engineering",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1002,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
-    },
-    {
       "name": "claude-token-optimizer",
       "repository": "https://github.com/nadimtuhin/claude-token-optimizer",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 684,
+      "stars": 683,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -262,7 +262,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 590,
+      "stars": 589,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -277,7 +277,7 @@
       "kind": "coding-agent",
       "category": "product-business",
       "status": "discovered",
-      "stars": 564,
+      "stars": 566,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -293,7 +293,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 475,
+      "stars": 483,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -309,7 +309,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 395,
+      "stars": 401,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -328,7 +328,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 199,
+      "stars": 203,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -344,7 +344,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 167,
+      "stars": 168,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -362,7 +362,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 132,
+      "stars": 137,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -401,7 +401,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 57,
+      "stars": 58,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

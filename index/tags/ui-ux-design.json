@@ -1,7 +1,7 @@
 {
   "tag": "ui-ux-design",
   "label": "UI/UX design",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 206618,
+      "stars": 208053,
       "license": "Apache-2.0",
       "cost": "unknown",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 162060,
+      "stars": 163733,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -48,7 +48,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 138541,
+      "stars": 140528,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -63,7 +63,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 127873,
+      "stars": 129281,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -83,7 +83,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 124864,
+      "stars": 126528,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -98,7 +98,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 160729,
+      "stars": 161073,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -115,7 +115,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48062,
+      "stars": 48215,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -132,7 +132,7 @@
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 28268,
+      "stars": 28318,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -149,7 +149,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 25168,
+      "stars": 25178,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -165,7 +165,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 20544,
+      "stars": 20587,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -182,7 +182,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 14966,
+      "stars": 15009,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -200,7 +200,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12071,
+      "stars": 12109,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -212,12 +212,27 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.…"
     },
     {
+      "name": "ekko-studio",
+      "repository": "https://github.com/EKKOLearnAI/ekko-studio",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12000,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
+    },
+    {
       "name": "nginx-ui",
       "repository": "https://github.com/0xJacky/nginx-ui",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11958,
+      "stars": 11967,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -228,27 +243,12 @@
       "description": "Yet another WebUI for Nginx"
     },
     {
-      "name": "ekko-studio",
-      "repository": "https://github.com/EKKOLearnAI/ekko-studio",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 11933,
-      "license": null,
-      "cost": "unknown",
-      "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
-    },
-    {
       "name": "anti-slop",
       "repository": "https://github.com/miqdadbadjuber/anti-slop",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11199,
+      "stars": 11410,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -264,7 +264,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 34253,
+      "stars": 34492,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -280,7 +280,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 8809,
+      "stars": 8824,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -295,7 +295,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8723,
+      "stars": 8780,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -313,7 +313,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8338,
+      "stars": 8351,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -329,7 +329,7 @@
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 7573,
+      "stars": 8256,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -346,7 +346,7 @@
       "kind": "plugin",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 7523,
+      "stars": 7615,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -364,7 +364,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6562,
+      "stars": 6566,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -381,7 +381,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 6167,
+      "stars": 6395,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -398,7 +398,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5896,
+      "stars": 6130,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -412,12 +412,27 @@
       "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens."
     },
     {
+      "name": "agy-fast",
+      "repository": "https://github.com/INK-Q/agy-fast",
+      "kind": "coding-agent",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 5641,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affe…"
+    },
+    {
       "name": "design-extract",
       "repository": "https://github.com/Manavarya09/design-extract",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5302,
+      "stars": 5322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -431,27 +446,12 @@
       "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-pla…"
     },
     {
-      "name": "agy-fast",
-      "repository": "https://github.com/INK-Q/agy-fast",
-      "kind": "coding-agent",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 5218,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affe…"
-    },
-    {
       "name": "oil-ui",
       "repository": "https://github.com/oil-oil/oil-ui",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 4527,
+      "stars": 4597,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -464,27 +464,12 @@
       "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent…"
     },
     {
-      "name": "radar",
-      "repository": "https://github.com/skyhook-io/radar",
-      "kind": "mcp-server",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 4406,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Hel…"
-    },
-    {
       "name": "motion-design-skill",
       "repository": "https://github.com/LottieFiles/motion-design-skill",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 4396,
+      "stars": 4541,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -494,35 +479,19 @@
       "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI"
     },
     {
-      "name": "designer-skills",
-      "repository": "https://github.com/Owl-Listener/designer-skills",
-      "kind": "skill-collection",
-      "category": "ai-agents",
+      "name": "radar",
+      "repository": "https://github.com/skyhook-io/radar",
+      "kind": "mcp-server",
+      "category": "security-devops",
       "status": "discovered",
-      "stars": 3668,
-      "license": "MIT",
+      "stars": 4446,
+      "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
-        "claude-code",
-        "any-agent-skills"
+        "any-mcp-client"
       ],
       "flags": [],
-      "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery."
-    },
-    {
-      "name": "threejs-game-skills",
-      "repository": "https://github.com/majidmanzarpour/threejs-game-skills",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 3621,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio a…"
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Hel…"
     },
     {
       "name": "unslop-anything",
@@ -530,7 +499,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3503,
+      "stars": 3893,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -541,12 +510,61 @@
       "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
     },
     {
+      "name": "threejs-game-skills",
+      "repository": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 3776,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio a…"
+    },
+    {
+      "name": "designer-skills",
+      "repository": "https://github.com/Owl-Listener/designer-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3701,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery."
+    },
+    {
+      "name": "skills",
+      "repository": "https://github.com/wondelai/skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3452,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & ot…"
+    },
+    {
       "name": "stealth-browser-mcp",
       "repository": "https://github.com/vibheksoni/stealth-browser-mcp",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3431,
+      "stars": 3440,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -562,7 +580,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3353,
+      "stars": 3369,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -580,7 +598,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3301,
+      "stars": 3311,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -595,30 +613,12 @@
       "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework co…"
     },
     {
-      "name": "skills",
-      "repository": "https://github.com/wondelai/skills",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 3271,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & ot…"
-    },
-    {
       "name": "thesvg",
       "repository": "https://github.com/glincker/thesvg",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3161,
+      "stars": 3199,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -635,7 +635,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 2868,
+      "stars": 2869,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -650,7 +650,7 @@
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2689,
+      "stars": 2692,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -665,7 +665,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 2302,
+      "stars": 2312,
       "license": null,
       "cost": "unknown",
       "agents": [

@@ -1,7 +1,7 @@
 {
   "tag": "frontend",
   "label": "Frontend and web",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 127873,
+      "stars": 129281,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -30,7 +30,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 124864,
+      "stars": 126528,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 106802,
+      "stars": 107397,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 46532,
+      "stars": 46613,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -77,7 +77,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 43486,
+      "stars": 43785,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -87,12 +87,29 @@
       "description": "📨 The ultimate agentic social media scheduling tool 🤖"
     },
     {
+      "name": "ARTEX",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 41446,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
       "name": "ai-website-cloner-template",
       "repository": "https://github.com/JCodesMore/ai-website-cloner-template",
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 40977,
+      "stars": 41128,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -102,12 +119,27 @@
       "description": "Clone any website with one command using AI coding agents"
     },
     {
+      "name": "agentscope",
+      "repository": "https://github.com/agentscope-ai/agentscope",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 37556,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Build and run agents you can see, understand and trust."
+    },
+    {
       "name": "next-ai-draw-io",
       "repository": "https://github.com/DayuanJiang/next-ai-draw-io",
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 37495,
+      "stars": 37562,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -121,44 +153,12 @@
       "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code."
     },
     {
-      "name": "agentscope",
-      "repository": "https://github.com/agentscope-ai/agentscope",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 37400,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Build and run agents you can see, understand and trust."
-    },
-    {
-      "name": "ARTEX",
-      "repository": "https://github.com/BaaRai/ARTEX",
-      "kind": "agent-app",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 36207,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-    },
-    {
       "name": "FastGPT",
       "repository": "https://github.com/labring/FastGPT",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30189,
+      "stars": 30207,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -176,7 +176,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 30127,
+      "stars": 30187,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -193,7 +193,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 29214,
+      "stars": 29315,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -210,7 +210,7 @@
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 28268,
+      "stars": 28318,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -227,7 +227,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 25168,
+      "stars": 25178,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -243,7 +243,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 19136,
+      "stars": 19168,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -258,7 +258,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16935,
+      "stars": 16949,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -273,7 +273,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15885,
+      "stars": 15889,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [],
@@ -286,7 +286,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 14966,
+      "stars": 15009,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -304,7 +304,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11160,
+      "stars": 11228,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -320,7 +320,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 34253,
+      "stars": 34492,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -336,7 +336,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 8881,
+      "stars": 9017,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -351,7 +351,7 @@
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 7573,
+      "stars": 8256,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -368,7 +368,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6562,
+      "stars": 6566,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -378,6 +378,41 @@
         "no-license: reference only"
       ],
       "description": "Preline UI is an open-source set of prebuilt UI components based on the utility-first Tailwind CSS framework."
+    },
+    {
+      "name": "scroll-craft",
+      "repository": "https://github.com/nateherkai/scroll-craft",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 6395,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code…"
+    },
+    {
+      "name": "raea",
+      "repository": "https://github.com/shinyobjectz/raea",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 6348,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS,…"
     },
     {
       "name": "Jantt",
@@ -395,47 +430,12 @@
       "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud…"
     },
     {
-      "name": "raea",
-      "repository": "https://github.com/shinyobjectz/raea",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 6227,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS,…"
-    },
-    {
-      "name": "scroll-craft",
-      "repository": "https://github.com/nateherkai/scroll-craft",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 6167,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code…"
-    },
-    {
       "name": "OpenExecutive",
       "repository": "https://github.com/ForeactLabs/OpenExecutive",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5881,
+      "stars": 5895,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -450,7 +450,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5302,
+      "stars": 5322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -469,7 +469,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 5224,
+      "stars": 5227,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -484,7 +484,7 @@
       "kind": "coding-agent",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5011,
+      "stars": 5027,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -492,12 +492,27 @@
       "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI sound…"
     },
     {
+      "name": "wacrm",
+      "repository": "https://github.com/ArnasDon/wacrm",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 4767,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
       "name": "oil-ui",
       "repository": "https://github.com/oil-oil/oil-ui",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 4527,
+      "stars": 4597,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -515,7 +530,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4375,
+      "stars": 4463,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -529,43 +544,12 @@
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes."
     },
     {
-      "name": "wacrm",
-      "repository": "https://github.com/ArnasDon/wacrm",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 4250,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
-    },
-    {
-      "name": "pinme",
-      "repository": "https://github.com/glitternetwork/pinme",
-      "kind": "skill-collection",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 3764,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Deploy Your Frontend in a Single Command. Claude Code Skills supported."
-    },
-    {
       "name": "reanimate",
       "repository": "https://github.com/NiazMorshed2007/reanimate",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3692,
+      "stars": 3901,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -581,7 +565,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3503,
+      "stars": 3893,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -597,7 +581,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3437,
+      "stars": 3442,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -612,7 +596,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3306,
+      "stars": 3346,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -630,7 +614,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3301,
+      "stars": 3311,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -650,7 +634,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3177,
+      "stars": 3215,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -660,6 +644,23 @@
         "no-license: reference only"
       ],
       "description": "Open source canva alternative"
+    },
+    {
+      "name": "thesvg",
+      "repository": "https://github.com/glincker/thesvg",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3199,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "The open SVG brand library: 8,000+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Fig…"
     }
   ]
 }

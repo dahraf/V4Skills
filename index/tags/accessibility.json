@@ -1,7 +1,7 @@
 {
   "tag": "accessibility",
   "label": "Accessibility",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 28723,
+      "stars": 28999,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11697,
+      "stars": 11911,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -43,7 +43,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11199,
+      "stars": 11410,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -59,7 +59,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 6167,
+      "stars": 6395,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -76,7 +76,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5302,
+      "stars": 5322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -95,7 +95,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3503,
+      "stars": 3893,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -111,7 +111,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3301,
+      "stars": 3311,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -131,7 +131,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2633,
+      "stars": 2637,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -144,12 +144,32 @@
       "description": "Codex computer use, decoupled from the app, for usage inside any harness."
     },
     {
+      "name": "swift-ios-skills",
+      "repository": "https://github.com/dpearson2699/swift-ios-skills",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1357,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks"
+    },
+    {
       "name": "seo-audit-skill",
       "repository": "https://github.com/seo-skills/seo-audit-skill",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1234,
+      "stars": 1248,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -165,7 +185,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3192,
+      "stars": 3288,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -174,26 +194,6 @@
       ],
       "flags": [],
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
-    },
-    {
-      "name": "swift-ios-skills",
-      "repository": "https://github.com/dpearson2699/swift-ios-skills",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 1347,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks"
     },
     {
       "name": "Agent-Skills",
@@ -233,7 +233,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 119,
+      "stars": 120,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

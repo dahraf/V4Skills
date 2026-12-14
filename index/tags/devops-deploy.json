@@ -1,7 +1,7 @@
 {
   "tag": "devops-deploy",
   "label": "DevOps and deployment",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 123182,
+      "stars": 123471,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 88789,
+      "stars": 89000,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -40,7 +40,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 26298,
+      "stars": 26327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -56,7 +56,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 213688,
+      "stars": 214157,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -73,7 +73,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 188423,
+      "stars": 188517,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 162780,
+      "stars": 163067,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -107,7 +107,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 119242,
+      "stars": 120328,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -126,7 +126,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84004,
+      "stars": 84327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -143,7 +143,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81851,
+      "stars": 81911,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -158,7 +158,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 64284,
+      "stars": 64385,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -173,7 +173,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 49884,
+      "stars": 50017,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -195,7 +195,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 48240,
+      "stars": 48413,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -210,7 +210,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 44475,
+      "stars": 44484,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -223,7 +223,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 43486,
+      "stars": 43785,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -233,12 +233,29 @@
       "description": "📨 The ultimate agentic social media scheduling tool 🤖"
     },
     {
+      "name": "ARTEX",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 41446,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
       "name": "tidb",
       "repository": "https://github.com/pingcap/tidb",
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40817,
+      "stars": 40833,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -251,7 +268,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 38966,
+      "stars": 39027,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -266,7 +283,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 38673,
+      "stars": 38784,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -276,12 +293,28 @@
       "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities."
     },
     {
+      "name": "Claude-BugHunter",
+      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 38384,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+    },
+    {
       "name": "Anthropic-Cybersecurity-Skills",
       "repository": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 37369,
+      "stars": 37561,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -297,45 +330,12 @@
       "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Frau…"
     },
     {
-      "name": "Claude-BugHunter",
-      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
-      "kind": "skill-collection",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 37257,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
-    },
-    {
-      "name": "ARTEX",
-      "repository": "https://github.com/BaaRai/ARTEX",
-      "kind": "agent-app",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 36207,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-    },
-    {
       "name": "nacos",
       "repository": "https://github.com/alibaba/nacos",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33565,
+      "stars": 33574,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -350,7 +350,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 32899,
+      "stars": 33211,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -360,25 +360,12 @@
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI…"
     },
     {
-      "name": "supermemory",
-      "repository": "https://github.com/supermemoryai/supermemory",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 32161,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era."
-    },
-    {
       "name": "OpenMausBot",
       "repository": "https://github.com/milind-soni/OpenMausBot",
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 31697,
+      "stars": 32337,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -389,12 +376,25 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use"
     },
     {
+      "name": "supermemory",
+      "repository": "https://github.com/supermemoryai/supermemory",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 32209,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era."
+    },
+    {
       "name": "nanoclaw",
       "repository": "https://github.com/nanocoai/nanoclaw",
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 31252,
+      "stars": 31278,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -413,7 +413,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30189,
+      "stars": 30207,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -431,7 +431,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 28393,
+      "stars": 28391,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -443,27 +443,12 @@
       "description": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, mana…"
     },
     {
-      "name": "awesome-n8n-templates",
-      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 26766,
-      "license": null,
-      "cost": "unknown",
-      "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
-    },
-    {
       "name": "openGym",
       "repository": "https://github.com/DuarteSantos8/openGym",
       "kind": "cli-tool",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 26226,
+      "stars": 26654,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -478,7 +463,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 26053,
+      "stars": 26060,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -488,27 +473,12 @@
       "description": "Your ultimate Go microservices framework for the cloud-native era."
     },
     {
-      "name": "theia",
-      "repository": "https://github.com/eclipse-theia/theia",
-      "kind": "skill-collection",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 21818,
-      "license": "EPL-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platfo…"
-    },
-    {
       "name": "Douyin_TikTok_Download_API",
       "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 21851,
+      "stars": 21920,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -518,12 +488,27 @@
       "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
     },
     {
+      "name": "theia",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 21827,
+      "license": "EPL-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platfo…"
+    },
+    {
       "name": "CompanyOS",
       "repository": "https://github.com/kortix-ai/CompanyOS",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20890,
+      "stars": 20914,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -540,7 +525,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 19440,
+      "stars": 19481,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -557,7 +542,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18383,
+      "stars": 18568,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -574,7 +559,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16935,
+      "stars": 16949,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -584,57 +569,12 @@
       "description": "Trigger.dev – build and deploy durable AI agents and workflows"
     },
     {
-      "name": "docker-android",
-      "repository": "https://github.com/budtmo/docker-android",
-      "kind": "mcp-server",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 16285,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent"
-    },
-    {
-      "name": "TREK",
-      "repository": "https://github.com/liketrek/TREK",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 16245,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server,…"
-    },
-    {
-      "name": "spree",
-      "repository": "https://github.com/spree/spree",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 15885,
-      "license": "BSD-3-Clause",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own…"
-    },
-    {
       "name": "ffmpeg-skill",
       "repository": "https://github.com/kajisho5/ffmpeg-skill",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 15678,
+      "stars": 16711,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -647,6 +587,69 @@
       ],
       "flags": [],
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, ref…"
+    },
+    {
+      "name": "phonebox",
+      "repository": "https://github.com/ersinkoc/phonebox",
+      "kind": "coding-agent",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 16457,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI…"
+    },
+    {
+      "name": "TREK",
+      "repository": "https://github.com/liketrek/TREK",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16328,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server,…"
+    },
+    {
+      "name": "docker-android",
+      "repository": "https://github.com/budtmo/docker-android",
+      "kind": "mcp-server",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 16294,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent"
+    },
+    {
+      "name": "spree",
+      "repository": "https://github.com/spree/spree",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 15889,
+      "license": "BSD-3-Clause",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own…"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "writing",
   "label": "Writing and editing",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 79094,
+      "stars": 80710,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -28,7 +28,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 60354,
+      "stars": 60790,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -46,7 +46,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 38966,
+      "stars": 39027,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32102,
+      "stars": 32232,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -80,7 +80,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 23171,
+      "stars": 23807,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -97,7 +97,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15014,
+      "stars": 15079,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -113,7 +113,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 36679,
+      "stars": 36749,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -128,7 +128,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 9308,
+      "stars": 9425,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -145,7 +145,7 @@
       "kind": "directory",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 24217,
+      "stars": 24246,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -158,7 +158,7 @@
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6397,
+      "stars": 6400,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -175,7 +175,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6326,
+      "stars": 6347,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -192,7 +192,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 4935,
+      "stars": 4982,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -207,7 +207,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4079,
+      "stars": 4097,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -242,7 +242,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3709,
+      "stars": 3761,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -260,7 +260,7 @@
       "kind": "skill",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3483,
+      "stars": 3528,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -277,7 +277,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3177,
+      "stars": 3215,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -294,7 +294,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3055,
+      "stars": 3108,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -310,7 +310,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2731,
+      "stars": 2735,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -318,7 +318,7 @@
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. 30+ LLMs or fully local. MCP server built in."
+      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local.…"
     },
     {
       "name": "translate-book",
@@ -326,7 +326,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2553,
+      "stars": 2581,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -344,7 +344,7 @@
       "kind": "skill",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2337,
+      "stars": 2353,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -362,7 +362,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2312,
+      "stars": 2346,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -377,7 +377,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2127,
+      "stars": 2139,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -392,7 +392,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2118,
+      "stars": 2129,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -408,7 +408,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1724,
+      "stars": 1816,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -424,7 +424,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1626,
+      "stars": 1735,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -443,7 +443,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1540,
+      "stars": 1569,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -460,7 +460,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1460,
+      "stars": 1546,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -473,12 +473,30 @@
       "description": "56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behind-your-head layers. From Hop Studio by @vibha.in.p…"
     },
     {
+      "name": "ste80-humanizer",
+      "repository": "https://github.com/Dodaios/ste80-humanizer",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1395,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy sh…"
+    },
+    {
       "name": "antialgorithm",
       "repository": "https://github.com/mankidev/antialgorithm",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 1337,
+      "stars": 1392,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -495,7 +513,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1132,
+      "stars": 1211,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -513,7 +531,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3558,
+      "stars": 3622,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -529,7 +547,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1048,
+      "stars": 1057,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -549,7 +567,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1029,
+      "stars": 1044,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -566,7 +584,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 980,
+      "stars": 981,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -584,7 +602,7 @@
       "kind": "plugin",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 885,
+      "stars": 891,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -599,7 +617,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 829,
+      "stars": 838,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -615,30 +633,12 @@
       "description": "An automated AI research-paper writer based off Google's PaperOrchestra paper's implementation through a skills - benchmark + autoraters using any coding agent…"
     },
     {
-      "name": "wechat-article-skills",
-      "repository": "https://github.com/aiworkskills/wechat-article-skills",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 797,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex"
-    },
-    {
       "name": "taishang-laojun",
       "repository": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 783,
+      "stars": 809,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -652,13 +652,13 @@
       "description": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。"
     },
     {
-      "name": "ai-research-skills",
-      "repository": "https://github.com/WenyuChiou/ai-research-skills",
+      "name": "wechat-article-skills",
+      "repository": "https://github.com/aiworkskills/wechat-article-skills",
       "kind": "skill-collection",
-      "category": "ai-agents",
+      "category": "marketing-content",
       "status": "discovered",
-      "stars": 735,
-      "license": "MIT",
+      "stars": 803,
+      "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "claude-code",
@@ -667,25 +667,24 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claud…"
+      "description": "微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex"
     },
     {
-      "name": "humanizer-ru",
-      "repository": "https://github.com/ilyautov/humanizer-ru",
+      "name": "contentskills",
+      "repository": "https://github.com/blotato/contentskills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 661,
+      "stars": 802,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "claude-code",
         "codex",
-        "any-mcp-client",
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "humanizer-ru: редактура русского текста для AI-агентов. Убирает канцелярит и шаблонные обороты, сверяет смысл и факты. 67 признаков, 21 жёсткий запрет, сканер,…"
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Rea…"
     }
   ]
 }

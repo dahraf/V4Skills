@@ -1,7 +1,7 @@
 {
   "tag": "security-audit",
   "label": "Security audit",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 320673,
+      "stars": 322869,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -32,7 +32,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "reviewed",
-      "stars": 8753,
+      "stars": 8819,
       "license": "CC-BY-SA-4.0",
       "cost": "free-oss",
       "agents": [
@@ -47,7 +47,7 @@
       "kind": "skill",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 84059,
+      "stars": 87609,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -64,7 +64,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 59161,
+      "stars": 59417,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -79,7 +79,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 46532,
+      "stars": 46613,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -90,12 +90,28 @@
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!"
     },
     {
+      "name": "Claude-BugHunter",
+      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 38384,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+    },
+    {
       "name": "Anthropic-Cybersecurity-Skills",
       "repository": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 37369,
+      "stars": 37561,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -111,28 +127,12 @@
       "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Frau…"
     },
     {
-      "name": "Claude-BugHunter",
-      "repository": "https://github.com/elementalsouls/Claude-BugHunter",
-      "kind": "skill-collection",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 37257,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
-    },
-    {
       "name": "open-seo",
       "repository": "https://github.com/every-app/open-seo",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 30260,
+      "stars": 30630,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -148,7 +148,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 29375,
+      "stars": 29707,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -166,7 +166,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 22496,
+      "stars": 22501,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -182,7 +182,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 17838,
+      "stars": 17866,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -197,7 +197,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17169,
+      "stars": 17170,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -212,7 +212,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 12054,
+      "stars": 12158,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -228,7 +228,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 11905,
+      "stars": 11925,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -244,7 +244,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11888,
+      "stars": 11868,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -261,7 +261,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 8635,
+      "stars": 8849,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -279,7 +279,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 8219,
+      "stars": 8220,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -294,7 +294,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 7665,
+      "stars": 7703,
       "license": "CC-BY-SA-4.0",
       "cost": "free-oss",
       "agents": [
@@ -311,7 +311,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7260,
+      "stars": 7276,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -331,7 +331,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7102,
+      "stars": 7109,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -346,7 +346,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 6425,
+      "stars": 6438,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -365,7 +365,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5568,
+      "stars": 5567,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -378,7 +378,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5302,
+      "stars": 5322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -397,7 +397,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5041,
+      "stars": 5049,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -412,7 +412,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 4923,
+      "stars": 4982,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -429,7 +429,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 14340,
+      "stars": 14478,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -446,7 +446,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4442,
+      "stars": 4445,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -461,7 +461,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3985,
+      "stars": 3987,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -479,7 +479,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3865,
+      "stars": 3882,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -493,29 +493,12 @@
       "description": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more"
     },
     {
-      "name": "goclaw",
-      "repository": "https://github.com/nextlevelbuilder/goclaw",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 3730,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at scale without compr…"
-    },
-    {
       "name": "awesome-claude-video-skills",
       "repository": "https://github.com/zhuyansen/awesome-claude-video-skills",
       "kind": "directory",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3690,
+      "stars": 3859,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -529,12 +512,29 @@
       "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文."
     },
     {
+      "name": "goclaw",
+      "repository": "https://github.com/nextlevelbuilder/goclaw",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3737,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at scale without compr…"
+    },
+    {
       "name": "onecli",
       "repository": "https://github.com/onecli/onecli",
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 3683,
+      "stars": 3691,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -549,7 +549,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 3332,
+      "stars": 3346,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -565,7 +565,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2992,
+      "stars": 3048,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -580,7 +580,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2820,
+      "stars": 2836,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -597,7 +597,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2100,
+      "stars": 2163,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -613,7 +613,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2079,
+      "stars": 2096,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -625,46 +625,12 @@
       "description": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start."
     },
     {
-      "name": "AISafetyHot",
-      "repository": "https://github.com/wuyoscar/AISafetyHot",
-      "kind": "mcp-server",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 2048,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS…"
-    },
-    {
-      "name": "monitor",
-      "repository": "https://github.com/BetterDB-inc/monitor",
-      "kind": "mcp-server",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 2014,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis"
-    },
-    {
       "name": "ai-dev-tools-zoomcamp",
       "repository": "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp",
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1795,
+      "stars": 1799,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -674,6 +640,38 @@
         "no-license: reference only"
       ],
       "description": "A free, hands-on course on using AI developer tools to build, test, deploy, extend, and audit software without losing engineering discipline. The 2026 cohort s…"
+    },
+    {
+      "name": "akto",
+      "repository": "https://github.com/akto-api-security/akto",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1559,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organization."
+    },
+    {
+      "name": "seo-audit-skill",
+      "repository": "https://github.com/seo-skills/seo-audit-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1248,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security he…"
     }
   ]
 }

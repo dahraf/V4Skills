@@ -1,7 +1,7 @@
 {
   "tag": "orchestration",
   "label": "Multi-agent orchestration",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 335848,
+      "stars": 337820,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 120864,
+      "stars": 121910,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 95481,
+      "stars": 100531,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88037,
+      "stars": 88222,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -74,7 +74,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84004,
+      "stars": 84327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -91,7 +91,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61243,
+      "stars": 61518,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 55093,
+      "stars": 55484,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50674,
+      "stars": 50766,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -137,7 +137,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48298,
+      "stars": 48342,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -155,7 +155,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43117,
+      "stars": 43175,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -170,7 +170,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41301,
+      "stars": 41356,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -186,7 +186,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41234,
+      "stars": 41253,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -201,7 +201,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 39921,
+      "stars": 40070,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -216,7 +216,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 37400,
+      "stars": 37556,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -231,7 +231,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 31137,
+      "stars": 31244,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -244,7 +244,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30189,
+      "stars": 30207,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -262,7 +262,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27200,
+      "stars": 27229,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -275,7 +275,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25249,
+      "stars": 25270,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -290,7 +290,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25207,
+      "stars": 25277,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -305,7 +305,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25026,
+      "stars": 25076,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -321,7 +321,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 71612,
+      "stars": 71734,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [],
@@ -334,7 +334,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22625,
+      "stars": 22721,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -351,7 +351,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22444,
+      "stars": 22603,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -367,7 +367,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20890,
+      "stars": 20914,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -384,7 +384,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19894,
+      "stars": 19866,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -399,7 +399,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18510,
+      "stars": 18522,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -414,7 +414,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 17412,
+      "stars": 17456,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -422,7 +422,7 @@
         "codex"
       ],
       "flags": [],
-      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / C…"
+      "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude C…"
     },
     {
       "name": "Paradev",
@@ -430,7 +430,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17341,
+      "stars": 17424,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -447,7 +447,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17169,
+      "stars": 17170,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -462,7 +462,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16935,
+      "stars": 16949,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -477,16 +477,15 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16001,
+      "stars": 16015,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "claude-code",
-        "codex",
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex"
+      "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork"
     },
     {
       "name": "cc-haha",
@@ -494,7 +493,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15793,
+      "stars": 15838,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -512,7 +511,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15734,
+      "stars": 15844,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -528,7 +527,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14312,
+      "stars": 14383,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -543,7 +542,7 @@
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13313,
+      "stars": 13330,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -558,7 +557,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11933,
+      "stars": 12000,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -573,7 +572,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11888,
+      "stars": 11868,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -590,7 +589,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11743,
+      "stars": 11804,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -607,7 +606,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11217,
+      "stars": 11216,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -623,7 +622,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 10546,
+      "stars": 10622,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

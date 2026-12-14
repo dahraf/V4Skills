@@ -1,7 +1,7 @@
 {
   "tag": "context-retrieval",
   "label": "Code search and context",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 159383,
+      "stars": 160927,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -31,7 +31,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 89392,
+      "stars": 89872,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -46,7 +46,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 88789,
+      "stars": 89000,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 81826,
+      "stars": 82078,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -78,7 +78,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 29795,
+      "stars": 29908,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -93,7 +93,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 162780,
+      "stars": 163067,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -110,7 +110,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 160729,
+      "stars": 161073,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -127,7 +127,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 147536,
+      "stars": 148088,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -142,7 +142,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 107287,
+      "stars": 110265,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -162,7 +162,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 96074,
+      "stars": 96409,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -182,7 +182,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84004,
+      "stars": 84327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -199,7 +199,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61243,
+      "stars": 61518,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -214,7 +214,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 49884,
+      "stars": 50017,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -236,7 +236,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43484,
+      "stars": 43658,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -251,7 +251,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 42354,
+      "stars": 42390,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -266,7 +266,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 40137,
+      "stars": 40345,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -281,7 +281,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33447,
+      "stars": 33546,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -294,7 +294,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33115,
+      "stars": 33173,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -310,7 +310,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32102,
+      "stars": 32232,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -329,7 +329,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32161,
+      "stars": 32209,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -342,7 +342,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30189,
+      "stars": 30207,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -355,40 +355,12 @@
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an…"
     },
     {
-      "name": "haystack",
-      "repository": "https://github.com/deepset-ai/haystack",
-      "kind": "agent-framework",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 27200,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [],
-      "flags": [],
-      "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with ex…"
-    },
-    {
-      "name": "awesome-n8n-templates",
-      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 26766,
-      "license": null,
-      "cost": "unknown",
-      "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
-    },
-    {
       "name": "xerj",
       "repository": "https://github.com/xerj-org/xerj",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 26815,
+      "stars": 27279,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -400,12 +372,40 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…"
     },
     {
+      "name": "haystack",
+      "repository": "https://github.com/deepset-ai/haystack",
+      "kind": "agent-framework",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 27229,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [],
+      "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with ex…"
+    },
+    {
+      "name": "MaxKB",
+      "repository": "https://github.com/1Panel-dev/MaxKB",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 23308,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。"
+    },
+    {
       "name": "ai-guide",
       "repository": "https://github.com/liyupi/ai-guide",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22788,
+      "stars": 22912,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -427,7 +427,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22701,
+      "stars": 22721,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -442,7 +442,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16338,
+      "stars": 16349,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -457,7 +457,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16298,
+      "stars": 16336,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -465,12 +465,28 @@
       "description": "Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase"
     },
     {
+      "name": "AgentGuide",
+      "repository": "https://github.com/adongwanai/AgentGuide",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 12780,
+      "license": "CC-BY-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型"
+    },
+    {
       "name": "claude-context",
       "repository": "https://github.com/zilliztech/claude-context",
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12769,
+      "stars": 12776,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -483,28 +499,12 @@
       "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent."
     },
     {
-      "name": "AgentGuide",
-      "repository": "https://github.com/adongwanai/AgentGuide",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 12679,
-      "license": "CC-BY-4.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型"
-    },
-    {
       "name": "MemOS",
       "repository": "https://github.com/MemTensor/MemOS",
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12616,
+      "stars": 12640,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -520,7 +520,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11750,
+      "stars": 11794,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -537,7 +537,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 9051,
+      "stars": 8729,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -545,12 +545,27 @@
       "description": "World's first open-source enterprise world model."
     },
     {
+      "name": "awesome-n8n-templates",
+      "repository": "https://github.com/enescingoz/awesome-n8n-templates",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 26827,
+      "license": null,
+      "cost": "unknown",
+      "agents": [],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
+    },
+    {
       "name": "honcho",
       "repository": "https://github.com/plastic-labs/honcho",
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8451,
+      "stars": 8497,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -563,7 +578,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7862,
+      "stars": 8256,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -579,7 +594,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7782,
+      "stars": 7785,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -594,7 +609,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7009,
+      "stars": 7003,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -609,7 +624,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6555,
+      "stars": 6564,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -624,7 +639,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6374,
+      "stars": 6435,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -633,22 +648,6 @@
       ],
       "flags": [],
       "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze…"
-    },
-    {
-      "name": "nexent",
-      "repository": "https://github.com/ModelEngine-Group/nexent",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 6366,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchest…"
     }
   ]
 }

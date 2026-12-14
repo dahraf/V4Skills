@@ -1,7 +1,7 @@
 {
   "tag": "finance",
   "label": "Finance and markets",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88037,
+      "stars": 88222,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -23,7 +23,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 39921,
+      "stars": 40070,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -38,7 +38,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 17412,
+      "stars": 17456,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -46,7 +46,7 @@
         "codex"
       ],
       "flags": [],
-      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / C…"
+      "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude C…"
     },
     {
       "name": "QuantDinger",
@@ -54,7 +54,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14312,
+      "stars": 14383,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -69,14 +69,14 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 12430,
+      "stars": 12495,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "claude-code"
       ],
       "flags": [],
-      "description": "A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, repo…"
+      "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lin…"
     },
     {
       "name": "day-trader-skill",
@@ -84,7 +84,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 11637,
+      "stars": 12095,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -100,7 +100,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 10348,
+      "stars": 10454,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -119,7 +119,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5617,
+      "stars": 5630,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -134,7 +134,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5399,
+      "stars": 5414,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -150,7 +150,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4217,
+      "stars": 4220,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -167,7 +167,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4202,
+      "stars": 4217,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -182,7 +182,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3865,
+      "stars": 3882,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -201,7 +201,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3663,
+      "stars": 3684,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -217,7 +217,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3396,
+      "stars": 3444,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -234,7 +234,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2480,
+      "stars": 2550,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -250,7 +250,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2254,
+      "stars": 2264,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -269,7 +269,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1536,
+      "stars": 1554,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -288,7 +288,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1084,
+      "stars": 1090,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -305,7 +305,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3158,
+      "stars": 3164,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -320,7 +320,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 894,
+      "stars": 895,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -338,7 +338,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 776,
+      "stars": 778,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -353,7 +353,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 686,
+      "stars": 720,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -372,7 +372,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1148,
+      "stars": 1149,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -387,7 +387,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 177,
+      "stars": 180,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -398,6 +398,23 @@
       ],
       "flags": [],
       "description": "Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding assistants"
+    },
+    {
+      "name": "cloud-finops-skills",
+      "repository": "https://github.com/OptimNow/cloud-finops-skills",
+      "kind": "skill-collection",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 80,
+      "license": "CC-BY-SA-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, da…"
     },
     {
       "name": "skills",
@@ -417,29 +434,12 @@
       "description": ""
     },
     {
-      "name": "cloud-finops-skills",
-      "repository": "https://github.com/OptimNow/cloud-finops-skills",
-      "kind": "skill-collection",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 79,
-      "license": "CC-BY-SA-4.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, da…"
-    },
-    {
       "name": "canadian-finance-planner-skill",
       "repository": "https://github.com/cjpatten/canadian-finance-planner-skill",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 73,
+      "stars": 74,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

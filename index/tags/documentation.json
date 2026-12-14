@@ -1,7 +1,7 @@
 {
   "tag": "documentation",
   "label": "Documentation",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 159383,
+      "stars": 160927,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -31,7 +31,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "reviewed",
-      "stars": 66208,
+      "stars": 66410,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -46,7 +46,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 49884,
+      "stars": 50017,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -68,7 +68,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 32712,
+      "stars": 32774,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -84,7 +84,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 28044,
+      "stars": 28145,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -99,7 +99,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 26815,
+      "stars": 27279,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -116,7 +116,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 18370,
+      "stars": 18398,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -131,7 +131,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 15471,
+      "stars": 15506,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -148,7 +148,7 @@
       "kind": "skill",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 13978,
+      "stars": 14863,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -166,7 +166,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 8576,
+      "stars": 8603,
       "license": "AGPL-3.0",
       "cost": "free-byok",
       "agents": [
@@ -182,7 +182,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4974,
+      "stars": 5004,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -199,7 +199,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4850,
+      "stars": 4879,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -214,7 +214,7 @@
       "kind": "directory",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4579,
+      "stars": 4580,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -233,30 +233,16 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3650,
+      "stars": 3661,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "claude-code",
+        "gemini-cli",
         "any-mcp-client"
       ],
       "flags": [],
       "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool"
-    },
-    {
-      "name": "cortex",
-      "repository": "https://github.com/cortex-docs/cortex",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 3284,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown."
     },
     {
       "name": "kotlin-footguns",
@@ -264,7 +250,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3183,
+      "stars": 3340,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -275,12 +261,27 @@
       "description": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentatio…"
     },
     {
+      "name": "cortex",
+      "repository": "https://github.com/cortex-docs/cortex",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3283,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown."
+    },
+    {
       "name": "readme-ai",
       "repository": "https://github.com/eli64s/readme-ai",
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3017,
+      "stars": 3016,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -288,12 +289,30 @@
       "description": "README file generator, powered by AI."
     },
     {
+      "name": "gflow-cli",
+      "repository": "https://github.com/ffroliva/gflow-cli",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 2257,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude D…"
+    },
+    {
       "name": "beautify-github-readme",
       "repository": "https://github.com/oil-oil/beautify-github-readme",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2076,
+      "stars": 2088,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -310,7 +329,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2040,
+      "stars": 2045,
       "license": "CC-BY-4.0",
       "cost": "free-oss",
       "agents": [
@@ -322,30 +341,12 @@
       "description": "Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples."
     },
     {
-      "name": "gflow-cli",
-      "repository": "https://github.com/ffroliva/gflow-cli",
-      "kind": "mcp-server",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 1977,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or…"
-    },
-    {
       "name": "pg-aiguide",
       "repository": "https://github.com/timescale/pg-aiguide",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1893,
+      "stars": 1895,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -362,7 +363,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1808,
+      "stars": 1811,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -375,12 +376,30 @@
       "description": "Team memory for engineers and their AI agents. Lives in your repo. Shared through Git."
     },
     {
+      "name": "open-artifacts",
+      "repository": "https://github.com/openartifactsai/open-artifacts",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 1568,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, she…"
+    },
+    {
       "name": "awesome-design-skills",
       "repository": "https://github.com/bergside/awesome-design-skills",
       "kind": "directory",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3991,
+      "stars": 4054,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -398,7 +417,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1205,
+      "stars": 1230,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -410,7 +429,7 @@
       "flags": [
         "no-license: reference only"
       ],
-      "description": "Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and p…"
+      "description": "Artifacts for coding agents. You pick, they build. Your agent draws artboards, design docs, whiteboards, decks, tables and verify reports instead of describing…"
     },
     {
       "name": "ref-tools-mcp",
@@ -418,7 +437,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1190,
+      "stars": 1191,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -433,7 +452,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1104,
+      "stars": 1115,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -452,7 +471,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2761,
+      "stars": 2771,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -463,12 +482,25 @@
       "description": "A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentat…"
     },
     {
+      "name": "xiaobai-kanban",
+      "repository": "https://github.com/supercli-site/xiaobai-kanban",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 710,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [],
+      "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
+    },
+    {
       "name": "claude-token-optimizer",
       "repository": "https://github.com/nadimtuhin/claude-token-optimizer",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 684,
+      "stars": 683,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -478,25 +510,12 @@
       "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small."
     },
     {
-      "name": "xiaobai-kanban",
-      "repository": "https://github.com/supercli-site/xiaobai-kanban",
-      "kind": "coding-agent",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 659,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [],
-      "flags": [],
-      "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows."
-    },
-    {
       "name": "memory.cpp",
       "repository": "https://github.com/KirtiRamchandani/memory.cpp",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 639,
+      "stars": 636,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -509,7 +528,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1609,
+      "stars": 1614,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -527,7 +546,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1457,
+      "stars": 1464,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -560,7 +579,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 329,
+      "stars": 330,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -576,7 +595,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 773,
+      "stars": 774,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -591,7 +610,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 216,
+      "stars": 218,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -649,7 +668,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 164,
+      "stars": 162,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -659,24 +678,6 @@
       ],
       "flags": [],
       "description": "Agent skills for Codex and Claude Code that preserve project context, decisions and next steps across AI sessions in plain Markdown."
-    },
-    {
-      "name": "agent-skills",
-      "repository": "https://github.com/tronghieu/agent-skills",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 132,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Method-driven agent skills for knowledge work: strategy, research, critical thinking, data analysis, docs, slides. Works with Claude Code, Codex, Cursor and an…"
     }
   ]
 }

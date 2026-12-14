@@ -1,7 +1,7 @@
 {
   "tag": "code-review",
   "label": "Code review",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-14",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 124864,
+      "stars": 126528,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 143302,
+      "stars": 144019,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -44,7 +44,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 60354,
+      "stars": 60790,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -62,7 +62,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 59161,
+      "stars": 59417,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -77,7 +77,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33115,
+      "stars": 33173,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -93,7 +93,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 20694,
+      "stars": 20858,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -110,7 +110,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 17125,
+      "stars": 17389,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -128,7 +128,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11697,
+      "stars": 11911,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -146,7 +146,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 9914,
+      "stars": 9983,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -167,7 +167,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8696,
+      "stars": 8720,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -188,7 +188,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 8576,
+      "stars": 8603,
       "license": "AGPL-3.0",
       "cost": "free-byok",
       "agents": [
@@ -199,12 +199,30 @@
       "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function."
     },
     {
+      "name": "100x-engineer-skill",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 7031,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+    },
+    {
       "name": "LoopForge",
       "repository": "https://github.com/Tencent/LoopForge",
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6606,
+      "stars": 6728,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -223,7 +241,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 5455,
+      "stars": 5597,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -243,7 +261,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3709,
+      "stars": 3761,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -261,7 +279,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3349,
+      "stars": 3431,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -276,7 +294,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2736,
+      "stars": 2788,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -294,7 +312,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2731,
+      "stars": 2735,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -302,7 +320,7 @@
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. 30+ LLMs or fully local. MCP server built in."
+      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local.…"
     },
     {
       "name": "ripwire",
@@ -310,7 +328,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2600,
+      "stars": 2612,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -320,12 +338,31 @@
       "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then kee…"
     },
     {
+      "name": "nexting",
+      "repository": "https://github.com/Nexting-ai/nexting",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2472,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, gu…"
+    },
+    {
       "name": "BeautifulRust",
       "repository": "https://github.com/morganlinton/BeautifulRust",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2255,
+      "stars": 2310,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -340,12 +377,30 @@
       "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, a…"
     },
     {
+      "name": "concord-mcp",
+      "repository": "https://github.com/Get-Concord-AI/concord-mcp",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2187,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Live messaging for coding agents"
+    },
+    {
       "name": "qualitylayer",
       "repository": "https://github.com/maxritter/qualitylayer",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2180,
+      "stars": 2182,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -364,7 +419,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2118,
+      "stars": 2129,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -375,30 +430,12 @@
       "description": "仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。"
     },
     {
-      "name": "concord-mcp",
-      "repository": "https://github.com/Get-Concord-AI/concord-mcp",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 2052,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Live messaging for coding agents"
-    },
-    {
       "name": "kicad-happy",
       "repository": "https://github.com/aklofas/kicad-happy",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1978,
+      "stars": 2060,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -415,7 +452,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1776,
+      "stars": 1788,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -427,12 +464,32 @@
       "description": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced…"
     },
     {
+      "name": "openqodex",
+      "repository": "https://github.com/openqodex/openqodex",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1638,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "cline",
+        "goose",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews pull requests in yo…"
+    },
+    {
       "name": "rstack",
       "repository": "https://github.com/michaelshimeles/rstack",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1621,
+      "stars": 1629,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -452,7 +509,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1613,
+      "stars": 1618,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -466,32 +523,12 @@
       "description": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and opti…"
     },
     {
-      "name": "openqodex",
-      "repository": "https://github.com/openqodex/openqodex",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1613,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "cline",
-        "goose",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews pull requests in yo…"
-    },
-    {
       "name": "skills",
       "repository": "https://github.com/dzhng/skills",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1541,
+      "stars": 1545,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -508,7 +545,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1506,
+      "stars": 1509,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -519,12 +556,25 @@
       "description": "A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness."
     },
     {
+      "name": "crit",
+      "repository": "https://github.com/tomasz-tomczyk/crit",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1413,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [],
+      "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent."
+    },
+    {
       "name": "claude-share",
       "repository": "https://github.com/Paradigm-Study/claude-share",
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1402,
+      "stars": 1343,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -534,36 +584,20 @@
       "description": "Multiplayer sessions for Claude Code. Share a link, work together live, and review the same replies, tools and previews."
     },
     {
-      "name": "crit",
-      "repository": "https://github.com/tomasz-tomczyk/crit",
-      "kind": "coding-agent",
+      "name": "moai-adk",
+      "repository": "https://github.com/modu-ai/moai-adk",
+      "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1398,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [],
-      "flags": [],
-      "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent."
-    },
-    {
-      "name": "squadra",
-      "repository": "https://github.com/dagoSte/squadra",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1267,
-      "license": "MIT",
+      "stars": 1276,
+      "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "claude-code",
-        "codex",
-        "cursor",
-        "any-mcp-client",
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-i…"
+      "description": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in g…"
     },
     {
       "name": "autoprompt-skill",
@@ -571,7 +605,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1262,
+      "stars": 1269,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -583,12 +617,50 @@
       "description": "Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks."
     },
     {
+      "name": "artideck",
+      "repository": "https://github.com/Innei/artideck",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 1230,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Artifacts for coding agents. You pick, they build. Your agent draws artboards, design docs, whiteboards, decks, tables and verify reports instead of describing…"
+    },
+    {
+      "name": "product-engineering",
+      "repository": "https://github.com/phuryn/product-engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1182,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
+    },
+    {
       "name": "secfoo",
       "repository": "https://github.com/secfoo-com/secfoo",
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1104,
+      "stars": 1115,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -602,12 +674,31 @@
       "description": "Security review, orchestrated by your coding agent. SAST, secret scanning, SCA, threat modeling and architecture review with Claude Code, Copilot, Codex, Gemin…"
     },
     {
+      "name": "squadra",
+      "repository": "https://github.com/dagoSte/squadra",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1079,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-i…"
+    },
+    {
       "name": "herdr-reviewr",
       "repository": "https://github.com/persiyanov/herdr-reviewr",
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1056,
+      "stars": 1057,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -617,91 +708,6 @@
       ],
       "flags": [],
       "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin."
-    },
-    {
-      "name": "sno-station",
-      "repository": "https://github.com/sno-ai/sno-station",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1031,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on…"
-    },
-    {
-      "name": "product-engineering",
-      "repository": "https://github.com/phuryn/product-engineering",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1002,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
-    },
-    {
-      "name": "agy-staff",
-      "repository": "https://github.com/keli-wen/agy-staff",
-      "kind": "coding-agent",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 967,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness."
-    },
-    {
-      "name": "dscode",
-      "repository": "https://github.com/qiz029/dscode",
-      "kind": "coding-agent",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 936,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "A DeepSeek coding agent harness: persistent shell, Ultra subagents, auto approval, Chrome MCP and session telemetry"
-    },
-    {
-      "name": "sno-station-skills",
-      "repository": "https://github.com/sno-ai/sno-station-skills",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 879,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Sno: Smart agents. Senior habits. Better every day. Open-source skills that make Claude Code, Codex, Cursor and Hermes Agent work like a team that has shipped…"
     }
   ]
 }
