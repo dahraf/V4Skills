@@ -1,7 +1,7 @@
 {
   "tag": "product-management",
   "label": "Product management",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 28761,
+      "stars": 28879,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -26,7 +26,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 8371,
+      "stars": 8433,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6620,
+      "stars": 6937,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "reviewed",
-      "stars": 1361,
+      "stars": 1370,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -77,7 +77,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3391,
+      "stars": 3818,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -93,7 +93,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2810,
+      "stars": 2806,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -108,7 +108,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1770,
+      "stars": 1828,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -126,7 +126,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1373,
+      "stars": 1385,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -145,7 +145,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1182,
+      "stars": 1271,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -163,7 +163,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1181,
+      "stars": 1201,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -180,7 +180,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1090,
+      "stars": 1103,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -197,7 +197,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 1050,
+      "stars": 1076,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -213,7 +213,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1044,
+      "stars": 1067,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -230,7 +230,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1027,
+      "stars": 1041,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -247,7 +247,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 683,
+      "stars": 687,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -257,27 +257,12 @@
       "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small."
     },
     {
-      "name": "the-startup",
-      "repository": "https://github.com/rsmdt/the-startup",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 589,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents."
-    },
-    {
-      "name": "agentty",
-      "repository": "https://github.com/agentty-org/agentty",
+      "name": "xibe",
+      "repository": "https://github.com/xibe-ai/xibe",
       "kind": "coding-agent",
       "category": "product-business",
       "status": "discovered",
-      "stars": 566,
+      "stars": 577,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -288,28 +273,12 @@
       "description": "AI pair programming in your terminal — one static binary, sub-ms startup, any model"
     },
     {
-      "name": "skills-for-architects",
-      "repository": "https://github.com/AlpacaLabsLLC/skills-for-architects",
-      "kind": "skill-collection",
-      "category": "product-business",
-      "status": "discovered",
-      "stars": 483,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go."
-    },
-    {
       "name": "coco",
       "repository": "https://github.com/coco-research/coco",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 401,
+      "stars": 409,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -328,7 +297,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 203,
+      "stars": 207,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -344,7 +313,7 @@
       "kind": "skill-collection",
       "category": "product-business",
       "status": "discovered",
-      "stars": 168,
+      "stars": 169,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -362,7 +331,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 137,
+      "stars": 140,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -380,7 +349,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 212,
+      "stars": 213,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -394,24 +363,6 @@
         "no-license: reference only"
       ],
       "description": "PM skill for Claude Code, Codex, Cursor, and Windsurf: diagnose SaaS metrics, critique PRDs, plan roadmaps, run discovery, and coach PM career transitions."
-    },
-    {
-      "name": "tweakidea",
-      "repository": "https://github.com/eph5xx/tweakidea",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 58,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skill for Claude Code, Codex & Cursor that evaluates startup ideas across 14 weighted dimensions with cited web research"
     }
   ]
 }

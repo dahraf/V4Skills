@@ -1,7 +1,7 @@
 {
   "tag": "observability",
   "label": "Observability and monitoring",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 82078,
+      "stars": 82417,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 107397,
+      "stars": 107978,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -43,7 +43,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 94737,
+      "stars": 95903,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -59,7 +59,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81911,
+      "stars": 81972,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -74,7 +74,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 40210,
+      "stars": 43520,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -92,12 +92,27 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…"
     },
     {
+      "name": "sim",
+      "repository": "https://github.com/simstudioai/sim",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 30338,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability."
+    },
+    {
       "name": "xerj",
       "repository": "https://github.com/xerj-org/xerj",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27279,
+      "stars": 28027,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -114,7 +129,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19866,
+      "stars": 19826,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -129,7 +144,7 @@
       "kind": "directory",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 16032,
+      "stars": 16138,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -142,7 +157,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14383,
+      "stars": 14584,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -157,7 +172,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 13581,
+      "stars": 13596,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -172,7 +187,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12109,
+      "stars": 12156,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -189,7 +204,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 10562,
+      "stars": 10570,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -207,7 +222,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 10432,
+      "stars": 10576,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -223,7 +238,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 9309,
+      "stars": 9327,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -233,12 +248,27 @@
       "description": "Open-source status page, incident response and uptime monitoring"
     },
     {
+      "name": "Claude-Code-Usage-Monitor",
+      "repository": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+      "kind": "cli-tool",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 8835,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Real-time Claude Code usage monitor with predictions and warnings"
+    },
+    {
       "name": "llm-gateway",
       "repository": "https://github.com/mnfst/llm-gateway",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7705,
+      "stars": 7716,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -251,7 +281,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 7347,
+      "stars": 7349,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -262,12 +292,28 @@
       "description": "Monitor browser logs directly from Cursor and other MCP compatible IDEs."
     },
     {
+      "name": "FinanceToolkit",
+      "repository": "https://github.com/JerBouma/FinanceToolkit",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 5648,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds…"
+    },
+    {
       "name": "skillhub",
       "repository": "https://github.com/iflytek/skillhub",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5567,
+      "stars": 5592,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -275,12 +321,29 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker…"
     },
     {
+      "name": "creatorhub",
+      "repository": "https://github.com/3441293738/creatorhub",
+      "kind": "mcp-server",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 5406,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitte…"
+    },
+    {
       "name": "awesome-harness-engineering",
       "repository": "https://github.com/ai-boost/awesome-harness-engineering",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5371,
+      "stars": 5406,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -292,29 +355,12 @@
       "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration."
     },
     {
-      "name": "creatorhub",
-      "repository": "https://github.com/3441293738/creatorhub",
-      "kind": "mcp-server",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 5079,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook |…"
-    },
-    {
       "name": "openlit",
       "repository": "https://github.com/openlit/openlit",
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 3160,
+      "stars": 3174,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -326,27 +372,12 @@
       "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring.…"
     },
     {
-      "name": "Claude-Code-Usage-Monitor",
-      "repository": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
-      "kind": "cli-tool",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 8836,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "Real-time Claude Code usage monitor with predictions and warnings"
-    },
-    {
       "name": "vork",
       "repository": "https://github.com/voyager-so/vork",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 2653,
+      "stars": 2759,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -364,7 +395,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2412,
+      "stars": 2413,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -381,7 +412,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 2223,
+      "stars": 2258,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -393,22 +424,40 @@
     {
       "name": "deja-vu",
       "repository": "https://github.com/vshulcz/deja-vu",
-      "kind": "plugin",
+      "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1886,
+      "stars": 1961,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "claude-code",
         "codex",
+        "opencode",
         "gemini-cli",
         "cursor",
         "cline",
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search."
+      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search."
+    },
+    {
+      "name": "seo-skills",
+      "repository": "https://github.com/everyinfra/seo-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1891,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring…"
     },
     {
       "name": "hermes-hudui",
@@ -416,7 +465,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1875,
+      "stars": 1877,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -429,7 +478,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1798,
+      "stars": 1832,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -446,7 +495,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1699,
+      "stars": 1724,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -456,23 +505,6 @@
       ],
       "flags": [],
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: dete…"
-    },
-    {
-      "name": "seo-skills",
-      "repository": "https://github.com/everyinfra/seo-skills",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1525,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring…"
     },
     {
       "name": "webperf-snippets",
@@ -496,7 +528,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1296,
+      "stars": 1309,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -512,7 +544,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1257,
+      "stars": 1264,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -525,11 +557,11 @@
     },
     {
       "name": "PiBot",
-      "repository": "https://github.com/w01fb0ss/PiBot",
+      "repository": "https://github.com/pibotspace/PiBot",
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 973,
+      "stars": 1027,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -559,19 +591,34 @@
       "description": "The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets."
     },
     {
-      "name": "dscode",
-      "repository": "https://github.com/qiz029/dscode",
-      "kind": "coding-agent",
-      "category": "software-engineering",
+      "name": "tokenfold",
+      "repository": "https://github.com/snchimata/tokenfold",
+      "kind": "cli-tool",
+      "category": "ai-agents",
       "status": "discovered",
-      "stars": 936,
-      "license": "MIT",
+      "stars": 833,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls."
+    },
+    {
+      "name": "dapr-agents",
+      "repository": "https://github.com/dapr/dapr-agents",
+      "kind": "agent-framework",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 786,
+      "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "A DeepSeek coding agent harness: persistent shell, Ultra subagents, auto approval, Chrome MCP and session telemetry"
+      "description": "Build agentic AI that survives failures. Dapr Agents is a Python framework for AI agents and multi-agent systems, with durable agentic workflows, agent memory,…"
     },
     {
       "name": "agentacct",
@@ -579,7 +626,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 754,
+      "stars": 752,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -589,21 +636,6 @@
       ],
       "flags": [],
       "description": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tokens spent. Local-fi…"
-    },
-    {
-      "name": "tokenfold",
-      "repository": "https://github.com/snchimata/tokenfold",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 740,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls."
     },
     {
       "name": "ANOLISA",
@@ -617,39 +649,6 @@
       "agents": [],
       "flags": [],
       "description": "ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression…"
-    },
-    {
-      "name": "casbin-gateway",
-      "repository": "https://github.com/apache/casbin-gateway",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 657,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "flags": [],
-      "description": "See what every AI coding agent on your machine is doing, and whether the API behind it is the one you paid for. Claude Code, Codex, Cursor, Gemini CLI and more…"
-    },
-    {
-      "name": "claude-code-hooks",
-      "repository": "https://github.com/karanb192/claude-code-hooks",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 596,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "🪝 Claude Code hooks + an installable plugin marketplace: safety, cost, observability, productivity."
     }
   ]
 }

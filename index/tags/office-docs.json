@@ -1,7 +1,7 @@
 {
   "tag": "office-docs",
   "label": "Office documents",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 208053,
+      "stars": 210406,
       "license": "Apache-2.0",
       "cost": "unknown",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61518,
+      "stars": 61872,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -42,7 +42,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 58807,
+      "stars": 59487,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -59,7 +59,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 40345,
+      "stars": 40658,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -74,7 +74,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 39027,
+      "stars": 39155,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -89,7 +89,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 35834,
+      "stars": 36452,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -97,7 +97,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsi…"
+      "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsi…"
     },
     {
       "name": "OfficeCLI",
@@ -105,7 +105,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 34044,
+      "stars": 34191,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 32275,
+      "stars": 32635,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -140,7 +140,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 17389,
+      "stars": 17662,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -150,7 +150,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one…"
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agent…"
     },
     {
       "name": "claude-obsidian",
@@ -158,7 +158,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17152,
+      "stars": 17264,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -174,7 +174,7 @@
       "kind": "plugin",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16276,
+      "stars": 16352,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -191,7 +191,7 @@
       "kind": "skill",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 14863,
+      "stars": 15564,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -204,12 +204,27 @@
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Cla…"
     },
     {
+      "name": "FreeHand",
+      "repository": "https://github.com/microsoft/FreeHand",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 13967,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…"
+    },
+    {
       "name": "Kami",
       "repository": "https://github.com/tw93/Kami",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12832,
+      "stars": 12873,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -226,7 +241,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11840,
+      "stars": 11986,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -237,43 +252,12 @@
       "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX."
     },
     {
-      "name": "FreeHand",
-      "repository": "https://github.com/microsoft/FreeHand",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 11756,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…"
-    },
-    {
-      "name": "drawio-skill",
-      "repository": "https://github.com/Agents365-ai/drawio-skill",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 11284,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture d…"
-    },
-    {
       "name": "codex-ppt-skill",
       "repository": "https://github.com/ningzimu/codex-ppt-skill",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 8539,
+      "stars": 8633,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -290,7 +274,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 26827,
+      "stars": 26918,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -305,7 +289,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8351,
+      "stars": 8367,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -321,7 +305,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7513,
+      "stars": 7518,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -336,7 +320,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5693,
+      "stars": 5749,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -354,7 +338,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5356,
+      "stars": 5469,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -369,31 +353,12 @@
       "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own…"
     },
     {
-      "name": "MROffice",
-      "repository": "https://github.com/XinaTian/MROffice",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 5032,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "github-copilot",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF…"
-    },
-    {
       "name": "basic-memory",
       "repository": "https://github.com/basicmachines-co/basic-memory",
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4944,
+      "stars": 5042,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -409,7 +374,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4421,
+      "stars": 4431,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -422,12 +387,31 @@
       "description": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required."
     },
     {
+      "name": "MROffice",
+      "repository": "https://github.com/XinaTian/MROffice",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 4407,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF…"
+    },
+    {
       "name": "obsidian-wiki",
       "repository": "https://github.com/Ar9av/obsidian-wiki",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3989,
+      "stars": 4057,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -445,7 +429,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3328,
+      "stars": 3368,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -460,7 +444,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3311,
+      "stars": 3343,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -480,7 +464,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2835,
+      "stars": 2924,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -499,7 +483,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2581,
+      "stars": 2616,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -517,7 +501,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2069,
+      "stars": 2295,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -527,12 +511,28 @@
       "description": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-t…"
     },
     {
+      "name": "hire-your-mck",
+      "repository": "https://github.com/brianlee0113/hire-your-mck",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 2052,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant.…"
+    },
+    {
       "name": "math-modeling-skill",
       "repository": "https://github.com/XiaoMaColtAI/math-modeling-skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2035,
+      "stars": 2048,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -551,7 +551,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1965,
+      "stars": 1993,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -566,7 +566,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1687,
+      "stars": 1720,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -583,7 +583,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1567,
+      "stars": 1593,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -603,7 +603,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 1555,
+      "stars": 1560,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -614,43 +614,12 @@
       "description": "Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板\"抄\"成你的 PPT：gpt-image-2 仿版式、…"
     },
     {
-      "name": "hire-your-mck",
-      "repository": "https://github.com/brianlee0113/hire-your-mck",
-      "kind": "skill-collection",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 1383,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant.…"
-    },
-    {
-      "name": "claude-code-memory-setup",
-      "repository": "https://github.com/lucasrosati/claude-code-memory-setup",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1099,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR…"
-    },
-    {
       "name": "anymd",
       "repository": "https://github.com/SylphxAI/anymd",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1098,
+      "stars": 1106,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -660,12 +629,27 @@
       "description": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcript…"
     },
     {
+      "name": "claude-code-memory-setup",
+      "repository": "https://github.com/lucasrosati/claude-code-memory-setup",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1104,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR…"
+    },
+    {
       "name": "dyz-gongwen-skills",
       "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1057,
+      "stars": 1078,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -678,6 +662,22 @@
         "no-license: reference only"
       ],
       "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Cl…"
+    },
+    {
+      "name": "claude-shorts-skills",
+      "repository": "https://github.com/fahniazz/claude-shorts-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 995,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft shor…"
     }
   ]
 }

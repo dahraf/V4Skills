@@ -1,7 +1,7 @@
 {
   "tag": "browser-automation",
   "label": "Browser automation",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 129281,
+      "stars": 131882,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -30,7 +30,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 123471,
+      "stars": 124025,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 89000,
+      "stars": 89252,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -60,7 +60,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 63630,
+      "stars": 64031,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -75,7 +75,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 41025,
+      "stars": 41294,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 26327,
+      "stars": 26384,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 109433,
+      "stars": 110139,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -121,7 +121,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 55484,
+      "stars": 56077,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -137,7 +137,7 @@
       "kind": "plugin",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 33452,
+      "stars": 33684,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -149,12 +149,28 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
     },
     {
+      "name": "qwen-code",
+      "repository": "https://github.com/QwenLM/qwen-code",
+      "kind": "skill-collection",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 31509,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK."
+    },
+    {
       "name": "page-agent",
       "repository": "https://github.com/alibaba/page-agent",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 29811,
+      "stars": 29808,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -169,7 +185,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 27893,
+      "stars": 29028,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -186,7 +202,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 26227,
+      "stars": 26572,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -202,7 +218,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 23684,
+      "stars": 23733,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -215,7 +231,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 21920,
+      "stars": 22046,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -230,7 +246,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 21827,
+      "stars": 21850,
       "license": "EPL-2.0",
       "cost": "free-oss",
       "agents": [
@@ -245,7 +261,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 19481,
+      "stars": 19552,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -262,7 +278,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 15506,
+      "stars": 15538,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -279,7 +295,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 14962,
+      "stars": 15035,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -297,7 +313,7 @@
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 14706,
+      "stars": 14999,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -305,28 +321,12 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers."
     },
     {
-      "name": "loop-engineering",
-      "repository": "https://github.com/cobusgreyling/loop-engineering",
-      "kind": "coding-agent",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 11925,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…"
-    },
-    {
       "name": "dashi-ppt-skill",
       "repository": "https://github.com/chuspeeism/dashi-ppt-skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11840,
+      "stars": 11986,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -337,12 +337,28 @@
       "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX."
     },
     {
+      "name": "loop-engineering",
+      "repository": "https://github.com/cobusgreyling/loop-engineering",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 11950,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…"
+    },
+    {
       "name": "holaOS",
       "repository": "https://github.com/holaboss-ai/holaOS",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11317,
+      "stars": 11256,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -361,7 +377,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8780,
+      "stars": 8889,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -379,7 +395,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8519,
+      "stars": 8600,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -396,7 +412,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8389,
+      "stars": 8402,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -409,27 +425,12 @@
       "description": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted."
     },
     {
-      "name": "steel-browser",
-      "repository": "https://github.com/steel-dev/steel-browser",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 8106,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about inf…"
-    },
-    {
       "name": "firecrawl-mcp-server",
       "repository": "https://github.com/firecrawl/firecrawl-mcp-server",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8062,
+      "stars": 8120,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -441,12 +442,27 @@
       "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MC…"
     },
     {
+      "name": "steel-browser",
+      "repository": "https://github.com/steel-dev/steel-browser",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 8132,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about inf…"
+    },
+    {
       "name": "mcp",
       "repository": "https://github.com/BrowserMCP/mcp",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 7487,
+      "stars": 7524,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -463,7 +479,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 7347,
+      "stars": 7349,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -479,7 +495,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6976,
+      "stars": 6975,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -492,7 +508,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6518,
+      "stars": 6470,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -510,7 +526,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5792,
+      "stars": 5793,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -523,7 +539,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5626,
+      "stars": 5731,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -541,7 +557,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 5395,
+      "stars": 5458,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -558,7 +574,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5322,
+      "stars": 5377,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -577,7 +593,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4528,
+      "stars": 4768,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -593,7 +609,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4463,
+      "stars": 4597,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -612,7 +628,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 4188,
+      "stars": 4191,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -627,7 +643,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 3901,
+      "stars": 4182,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -636,21 +652,6 @@
       ],
       "flags": [],
       "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same."
-    },
-    {
-      "name": "threejs-game-skills",
-      "repository": "https://github.com/majidmanzarpour/threejs-game-skills",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 3776,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio a…"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "orchestration",
   "label": "Multi-agent orchestration",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 337820,
+      "stars": 341567,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 121910,
+      "stars": 123437,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 100531,
+      "stars": 107152,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88222,
+      "stars": 88547,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -74,7 +74,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84327,
+      "stars": 84857,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -91,7 +91,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61518,
+      "stars": 61872,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 55484,
+      "stars": 56077,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50766,
+      "stars": 50915,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -137,7 +137,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48342,
+      "stars": 48443,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -155,7 +155,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43175,
+      "stars": 43271,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -170,14 +170,16 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41356,
-      "license": "MIT",
-      "cost": "free-byok",
+      "stars": 41411,
+      "license": null,
+      "cost": "unknown",
       "agents": [
         "claude-code",
         "opencode"
       ],
-      "flags": [],
+      "flags": [
+        "no-license: reference only"
+      ],
       "description": "Teams-first Multi-agent orchestration for Claude Code"
     },
     {
@@ -186,7 +188,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41253,
+      "stars": 41300,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -201,7 +203,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 40070,
+      "stars": 41271,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -216,7 +218,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 37556,
+      "stars": 37834,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -231,7 +233,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 31244,
+      "stars": 31449,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -244,7 +246,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30207,
+      "stars": 30218,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -262,7 +264,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27229,
+      "stars": 27294,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -275,7 +277,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25270,
+      "stars": 25344,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -290,7 +292,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25277,
+      "stars": 25324,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -305,7 +307,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25076,
+      "stars": 25157,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -316,17 +318,20 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for."
     },
     {
-      "name": "MetaGPT",
-      "repository": "https://github.com/FoundationAgents/MetaGPT",
-      "kind": "agent-framework",
+      "name": "jcode",
+      "repository": "https://github.com/1jehuang/jcode",
+      "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 71734,
+      "stars": 23286,
       "license": "MIT",
       "cost": "free-byok",
-      "agents": [],
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
       "flags": [],
-      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming"
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
     },
     {
       "name": "agency-agents-zh",
@@ -334,7 +339,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22721,
+      "stars": 22871,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -346,20 +351,17 @@
       "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即…"
     },
     {
-      "name": "jcode",
-      "repository": "https://github.com/1jehuang/jcode",
-      "kind": "coding-agent",
+      "name": "MetaGPT",
+      "repository": "https://github.com/FoundationAgents/MetaGPT",
+      "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22603,
+      "stars": 71828,
       "license": "MIT",
       "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "any-mcp-client"
-      ],
+      "agents": [],
       "flags": [],
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming"
     },
     {
       "name": "CompanyOS",
@@ -367,7 +369,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20914,
+      "stars": 20945,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -384,7 +386,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19866,
+      "stars": 19826,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -399,7 +401,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18522,
+      "stars": 18557,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -409,28 +411,12 @@
       "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or…"
     },
     {
-      "name": "ai-berkshire",
-      "repository": "https://github.com/xbtlin/ai-berkshire",
-      "kind": "agent-app",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 17456,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude C…"
-    },
-    {
       "name": "Paradev",
       "repository": "https://github.com/ParadevAI/Paradev",
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17424,
+      "stars": 17600,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -442,12 +428,28 @@
       "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions."
     },
     {
+      "name": "ai-berkshire",
+      "repository": "https://github.com/xbtlin/ai-berkshire",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 17519,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude C…"
+    },
+    {
       "name": "edict",
       "repository": "https://github.com/cft0808/edict",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17170,
+      "stars": 17184,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -462,7 +464,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16949,
+      "stars": 16997,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -472,12 +474,28 @@
       "description": "Trigger.dev – build and deploy durable AI agents and workflows"
     },
     {
+      "name": "agent-orchestrator",
+      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 16057,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ cod…"
+    },
+    {
       "name": "eigent",
       "repository": "https://github.com/eigent-ai/eigent",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16015,
+      "stars": 16046,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -485,7 +503,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork"
+      "description": "Eigent: The Open Source and Free Alternative to Claude Cowork"
     },
     {
       "name": "cc-haha",
@@ -493,7 +511,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15838,
+      "stars": 15902,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -506,28 +524,12 @@
       "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent des…"
     },
     {
-      "name": "agent-orchestrator",
-      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 15844,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ cod…"
-    },
-    {
       "name": "QuantDinger",
       "repository": "https://github.com/OpenByteInc/QuantDinger",
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14383,
+      "stars": 14584,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -542,7 +544,7 @@
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13330,
+      "stars": 13367,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -557,7 +559,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12000,
+      "stars": 12061,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -567,29 +569,12 @@
       "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
     },
     {
-      "name": "nasiko",
-      "repository": "https://github.com/Nasiko-Labs/nasiko",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 11868,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "The Open Runtime for AI Agents"
-    },
-    {
       "name": "omnigent",
       "repository": "https://github.com/omnigent-ai/omnigent",
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11804,
+      "stars": 11882,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -601,12 +586,29 @@
       "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewritin…"
     },
     {
+      "name": "nasiko",
+      "repository": "https://github.com/Nasiko-Labs/nasiko",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 11851,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "The Open Runtime for AI Agents"
+    },
+    {
       "name": "hive",
       "repository": "https://github.com/aden-hive/hive",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11216,
+      "stars": 11241,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -622,7 +624,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 10622,
+      "stars": 10698,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

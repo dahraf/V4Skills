@@ -1,7 +1,7 @@
 {
   "tag": "memory-learning",
   "label": "Memory and learning",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 322869,
+      "stars": 325993,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -32,7 +32,7 @@
       "kind": "skill",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 160927,
+      "stars": 163412,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -53,7 +53,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 122914,
+      "stars": 123672,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -72,7 +72,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 70491,
+      "stars": 70780,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -85,7 +85,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 25740,
+      "stars": 25792,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -94,11 +94,11 @@
     },
     {
       "name": "Understand-Anything",
-      "repository": "https://github.com/Egonex-AI/Understand-Anything",
+      "repository": "https://github.com/KnowifyLab/Understand-Anything",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 96409,
+      "stars": 97243,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -118,7 +118,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88222,
+      "stars": 88547,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -131,7 +131,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84327,
+      "stars": 84857,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -148,7 +148,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61518,
+      "stars": 61872,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -163,7 +163,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 60936,
+      "stars": 61060,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -178,7 +178,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50017,
+      "stars": 50222,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -195,12 +195,29 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations…"
     },
     {
+      "name": "LibreChat",
+      "repository": "https://github.com/LibreChat-AI/LibreChat",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 48426,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Art…"
+    },
+    {
       "name": "CowAgent",
       "repository": "https://github.com/zhayujie/CowAgent",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48342,
+      "stars": 48443,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -213,29 +230,12 @@
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-…"
     },
     {
-      "name": "LibreChat",
-      "repository": "https://github.com/LibreChat-AI/LibreChat",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 48215,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Art…"
-    },
-    {
       "name": "OpenViking",
       "repository": "https://github.com/volcengine/OpenViking",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43658,
+      "stars": 43923,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -250,7 +250,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40833,
+      "stars": 40847,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -263,7 +263,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 34000,
+      "stars": 34115,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -278,7 +278,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33173,
+      "stars": 33240,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -294,7 +294,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32209,
+      "stars": 32275,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -307,7 +307,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 29640,
+      "stars": 29756,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -322,7 +322,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27279,
+      "stars": 28027,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -339,7 +339,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27229,
+      "stars": 27294,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -352,7 +352,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25127,
+      "stars": 25170,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -360,27 +360,12 @@
       "description": "Dolt – Git for Data"
     },
     {
-      "name": "screenpipe",
-      "repository": "https://github.com/screenpipe/screenpipe",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 22777,
-      "license": null,
-      "cost": "unknown",
-      "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any age…"
-    },
-    {
       "name": "CompanyOS",
       "repository": "https://github.com/kortix-ai/CompanyOS",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20914,
+      "stars": 20945,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -397,7 +382,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18568,
+      "stars": 18774,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -409,28 +394,12 @@
       "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production…"
     },
     {
-      "name": "claude-obsidian",
-      "repository": "https://github.com/AgriciDaniel/claude-obsidian",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 17152,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain M…"
-    },
-    {
       "name": "prompt-master",
       "repository": "https://github.com/nidhinjs/prompt-master",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16904,
+      "stars": 17316,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -441,12 +410,28 @@
       "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention"
     },
     {
+      "name": "claude-obsidian",
+      "repository": "https://github.com/AgriciDaniel/claude-obsidian",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 17264,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain M…"
+    },
+    {
       "name": "zvec",
       "repository": "https://github.com/alibaba/zvec",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16349,
+      "stars": 16363,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -461,7 +446,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 14671,
+      "stars": 14683,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -480,14 +465,16 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 14109,
+      "stars": 14124,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
-        "any-mcp-client"
+        "claude-code",
+        "codex",
+        "cursor"
       ],
       "flags": [],
-      "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows."
+      "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more."
     },
     {
       "name": "MemOS",
@@ -495,7 +482,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12640,
+      "stars": 12681,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -511,7 +498,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11794,
+      "stars": 11855,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -528,7 +515,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11317,
+      "stars": 11256,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -547,7 +534,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 9983,
+      "stars": 10069,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -563,25 +550,12 @@
       "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Develop…"
     },
     {
-      "name": "utopia",
-      "repository": "https://github.com/deeplethe/utopia",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 8729,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "World's first open-source enterprise world model."
-    },
-    {
       "name": "honcho",
       "repository": "https://github.com/plastic-labs/honcho",
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8497,
+      "stars": 8578,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -594,7 +568,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8304,
+      "stars": 8327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -609,7 +583,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7572,
+      "stars": 8119,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -619,22 +593,20 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…"
+      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents."
     },
     {
-      "name": "AutoRAG",
-      "repository": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "kind": "mcp-server",
+      "name": "utopia",
+      "repository": "https://github.com/deeplethe/utopia",
+      "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7003,
+      "stars": 7944,
       "license": "Apache-2.0",
       "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
+      "agents": [],
       "flags": [],
-      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files."
+      "description": "World's first open-source enterprise world model."
     },
     {
       "name": "nexent",
@@ -642,7 +614,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6398,
+      "stars": 6441,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -651,6 +623,37 @@
       ],
       "flags": [],
       "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchest…"
+    },
+    {
+      "name": "awesome-hermes-agent",
+      "repository": "https://github.com/0xNyk/awesome-hermes-agent",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6180,
+      "license": "CC-BY-4.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent."
+    },
+    {
+      "name": "mosint",
+      "repository": "https://github.com/alpkeskin/mosint",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 6128,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Malt…"
     }
   ]
 }

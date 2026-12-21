@@ -1,7 +1,7 @@
 {
   "tag": "workflow-automation",
   "label": "Workflow automation",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 123471,
+      "stars": 124025,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 26327,
+      "stars": 26384,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -41,7 +41,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 214157,
+      "stars": 214829,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -53,29 +53,12 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
     },
     {
-      "name": "AutoGPT",
-      "repository": "https://github.com/Significant-Gravitas/AutoGPT",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 188517,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mod…"
-    },
-    {
       "name": "orca",
       "repository": "https://github.com/stablyai/orca",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 182704,
+      "stars": 200974,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -88,12 +71,29 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
+      "name": "AutoGPT",
+      "repository": "https://github.com/Significant-Gravitas/AutoGPT",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 188660,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mod…"
+    },
+    {
       "name": "dify",
       "repository": "https://github.com/langgenius/dify",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 163067,
+      "stars": 163447,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -110,7 +110,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 120328,
+      "stars": 122628,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -129,7 +129,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 109433,
+      "stars": 110139,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -144,7 +144,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 107397,
+      "stars": 107978,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -160,7 +160,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 86453,
+      "stars": 86667,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -173,11 +173,13 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 84433,
+      "stars": 86345,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
+        "claude-code",
         "codex",
+        "cursor",
         "any-agent-skills"
       ],
       "flags": [],
@@ -189,7 +191,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84327,
+      "stars": 84857,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -206,7 +208,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81911,
+      "stars": 81972,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -216,34 +218,12 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry ·…"
     },
     {
-      "name": "awesome-claude-skills",
-      "repository": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "kind": "directory",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 81649,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows"
-    },
-    {
       "name": "claude-code-best-practice",
       "repository": "https://github.com/shanraisshan/claude-code-best-practice",
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 69890,
+      "stars": 74615,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -258,7 +238,7 @@
       "kind": "directory",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 60033,
+      "stars": 60465,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -276,7 +256,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 43221,
+      "stars": 43909,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -287,28 +267,12 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy."
     },
     {
-      "name": "oh-my-claudecode",
-      "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-      "kind": "coding-agent",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 41356,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "opencode"
-      ],
-      "flags": [],
-      "description": "Teams-first Multi-agent orchestration for Claude Code"
-    },
-    {
       "name": "ai-website-cloner-template",
       "repository": "https://github.com/JCodesMore/ai-website-cloner-template",
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 41128,
+      "stars": 41367,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -318,12 +282,30 @@
       "description": "Clone any website with one command using AI coding agents"
     },
     {
+      "name": "oh-my-claudecode",
+      "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 41411,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "opencode"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Teams-first Multi-agent orchestration for Claude Code"
+    },
+    {
       "name": "awesome-gpt-image-2",
       "repository": "https://github.com/freestylefly/awesome-gpt-image-2",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 36677,
+      "stars": 36808,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -336,7 +318,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 35834,
+      "stars": 36452,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -344,7 +326,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsi…"
+      "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsi…"
     },
     {
       "name": "OfficeCLI",
@@ -352,7 +334,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 34044,
+      "stars": 34191,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -369,7 +351,7 @@
       "kind": "plugin",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 33452,
+      "stars": 33684,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -386,7 +368,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 32774,
+      "stars": 32851,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -402,7 +384,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 31180,
+      "stars": 31269,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -417,7 +399,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 30630,
+      "stars": 31091,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -428,12 +410,27 @@
       "description": "Open source alternative to Semrush and Ahrefs"
     },
     {
+      "name": "sim",
+      "repository": "https://github.com/simstudioai/sim",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 30338,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability."
+    },
+    {
       "name": "FastGPT",
       "repository": "https://github.com/labring/FastGPT",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30207,
+      "stars": 30218,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -446,27 +443,12 @@
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, an…"
     },
     {
-      "name": "page-agent",
-      "repository": "https://github.com/alibaba/page-agent",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 29811,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language."
-    },
-    {
       "name": "SkillSpector",
       "repository": "https://github.com/NVIDIA/SkillSpector",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 29707,
+      "stars": 30209,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -479,12 +461,27 @@
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks i…"
     },
     {
+      "name": "page-agent",
+      "repository": "https://github.com/alibaba/page-agent",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 29808,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "JavaScript in-page GUI agent. Control web interfaces with natural language."
+    },
+    {
       "name": "agent-desktop",
       "repository": "https://github.com/vercel-labs/agent-desktop",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 28999,
+      "stars": 29379,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -499,7 +496,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 27893,
+      "stars": 29028,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -516,7 +513,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 26100,
+      "stars": 26225,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -528,12 +525,34 @@
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agen…"
     },
     {
+      "name": "awesome-claude-skills",
+      "repository": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "kind": "directory",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 81996,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows"
+    },
+    {
       "name": "skyvern",
       "repository": "https://github.com/Skyvern-AI/skyvern",
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 23684,
+      "stars": 23733,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -546,7 +565,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 23393,
+      "stars": 23438,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -563,7 +582,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 20825,
+      "stars": 21817,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -578,7 +597,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 20858,
+      "stars": 21128,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -595,7 +614,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 19481,
+      "stars": 19552,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -607,42 +626,12 @@
       "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT."
     },
     {
-      "name": "rowboat",
-      "repository": "https://github.com/rowboatlabs/rowboat",
-      "kind": "agent-framework",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 18379,
-      "license": "Apache-2.0",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "Your agent team, in one group chat."
-    },
-    {
-      "name": "trigger.dev",
-      "repository": "https://github.com/triggerdotdev/trigger.dev",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 16949,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Trigger.dev – build and deploy durable AI agents and workflows"
-    },
-    {
       "name": "phonebox",
       "repository": "https://github.com/ersinkoc/phonebox",
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16457,
+      "stars": 18812,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -652,7 +641,22 @@
       "flags": [
         "rapid-star-growth: verify popularity independently"
       ],
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI…"
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quot…"
+    },
+    {
+      "name": "rowboat",
+      "repository": "https://github.com/rowboatlabs/rowboat",
+      "kind": "agent-framework",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 18396,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Your agent team, in one group chat."
     }
   ]
 }

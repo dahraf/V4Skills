@@ -1,7 +1,7 @@
 {
   "tag": "debugging",
   "label": "Debugging",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 63630,
+      "stars": 64031,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 41446,
+      "stars": 48248,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -42,7 +42,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 38384,
+      "stars": 40071,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -50,7 +50,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
     },
     {
       "name": "n8n-mcp",
@@ -58,7 +58,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 23393,
+      "stars": 23438,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -75,7 +75,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18522,
+      "stars": 18557,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 12228,
+      "stars": 12690,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -106,7 +106,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 5457,
+      "stars": 5468,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +122,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 14478,
+      "stars": 16219,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -139,7 +139,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 4446,
+      "stars": 4503,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -154,7 +154,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3295,
+      "stars": 3322,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -165,12 +165,27 @@
       "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines…"
     },
     {
+      "name": "js-reverse-mcp",
+      "repository": "https://github.com/zhizhuodemao/js-reverse-mcp",
+      "kind": "mcp-server",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 3158,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。"
+    },
+    {
       "name": "x64dbg-mcp-server",
       "repository": "https://github.com/duty1g/x64dbg-mcp-server",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2990,
+      "stars": 3023,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -186,7 +201,7 @@
       "kind": "directory",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2575,
+      "stars": 2647,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -201,7 +216,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2381,
+      "stars": 2393,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -218,7 +233,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2157,
+      "stars": 2181,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -249,7 +264,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 1175,
+      "stars": 1177,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -262,7 +277,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1054,
+      "stars": 1082,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -271,22 +286,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow"
-    },
-    {
-      "name": "js-reverse-mcp",
-      "repository": "https://github.com/zhizhuodemao/js-reverse-mcp",
-      "kind": "mcp-server",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 3143,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。"
+      "description": "Legacy Phase 0-10 bug bounty hunting prompts (reference only). Rebuilt into private BBHunt - see README for the write-up, BB Arena, and HuntDeck."
     },
     {
       "name": "cli",
@@ -294,7 +294,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 778,
+      "stars": 965,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -309,7 +309,7 @@
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 654,
+      "stars": 749,
       "license": "CC-BY-4.0",
       "cost": "free-oss",
       "agents": [],
@@ -317,12 +317,27 @@
       "description": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents."
     },
     {
+      "name": "claude-code-screen-recorder",
+      "repository": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+      "kind": "plugin",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 659,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Screen recorder for Claude Code: show Claude your screen and talk it through. One-command setup for a Record button, /record and /watch. Open source, powered b…"
+    },
+    {
       "name": "bug-hunter",
       "repository": "https://github.com/codexstar69/bug-hunter",
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 627,
+      "stars": 636,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -342,7 +357,7 @@
       "kind": "directory",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 625,
+      "stars": 634,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -358,7 +373,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 228,
+      "stars": 230,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -387,22 +402,6 @@
       ],
       "flags": [],
       "description": "Official Monte Carlo toolkit for AI coding agents. Skills and plugins that bring data and agent observability — monitoring, triaging, troubleshooting, health c…"
-    },
-    {
-      "name": "awesome-agent-skills",
-      "repository": "https://github.com/khasky/awesome-agent-skills",
-      "kind": "directory",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 50,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code and text, and more."
     },
     {
       "name": "Kyoko",
