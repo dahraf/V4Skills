@@ -1,7 +1,7 @@
 {
   "tag": "prompt-engineering",
   "label": "Prompts and agent instructions",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 127974,
+      "stars": 129138,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 217506,
+      "stars": 220875,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -46,7 +46,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 83097,
+      "stars": 85226,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -64,7 +64,7 @@
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 74981,
+      "stars": 75494,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -81,7 +81,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 71616,
+      "stars": 71655,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -102,7 +102,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61379,
+      "stars": 62027,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -120,7 +120,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 42307,
+      "stars": 42510,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -136,7 +136,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 36808,
+      "stars": 36991,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -144,29 +144,12 @@
       "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。"
     },
     {
-      "name": "guizang-ppt-skill",
-      "repository": "https://github.com/op7418/guizang-ppt-skill",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 31577,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation…"
-    },
-    {
       "name": "lemo-opuscar",
       "repository": "https://github.com/lemomo-ai/lemo-opuscar",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 31510,
+      "stars": 34039,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -179,12 +162,29 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Cl…"
     },
     {
+      "name": "guizang-ppt-skill",
+      "repository": "https://github.com/op7418/guizang-ppt-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 31828,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation…"
+    },
+    {
       "name": "SkillSpector",
       "repository": "https://github.com/NVIDIA/SkillSpector",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30209,
+      "stars": 30919,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -202,7 +202,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 23107,
+      "stars": 23261,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -224,7 +224,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22871,
+      "stars": 22980,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -241,7 +241,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20779,
+      "stars": 22447,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -258,7 +258,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20154,
+      "stars": 20364,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -273,7 +273,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 19552,
+      "stars": 19601,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -285,17 +285,19 @@
       "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT."
     },
     {
-      "name": "awesome-zsh-plugins",
-      "repository": "https://github.com/unixorn/awesome-zsh-plugins",
+      "name": "awesome-opus5-5-videos",
+      "repository": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18190,
-      "license": "BSD-3-Clause",
+      "stars": 18242,
+      "license": "MIT",
       "cost": "free-oss",
-      "agents": [],
+      "agents": [
+        "claude-code"
+      ],
       "flags": [],
-      "description": "A collection of ZSH frameworks, plugins, themes and tutorials."
+      "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regul…"
     },
     {
       "name": "prompt-master",
@@ -303,7 +305,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17316,
+      "stars": 17525,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -319,7 +321,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16392,
+      "stars": 16440,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -332,13 +334,11 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13967,
+      "stars": 14963,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
+      "flags": [],
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…"
     },
     {
@@ -347,7 +347,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13885,
+      "stars": 13992,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -362,7 +362,7 @@
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13367,
+      "stars": 13400,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -377,7 +377,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41257,
+      "stars": 41281,
       "license": "CC0-1.0",
       "cost": "free-oss",
       "agents": [
@@ -392,7 +392,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12873,
+      "stars": 12906,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -404,28 +404,12 @@
       "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint."
     },
     {
-      "name": "loop-engineering",
-      "repository": "https://github.com/cobusgreyling/loop-engineering",
-      "kind": "coding-agent",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 11950,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…"
-    },
-    {
       "name": "anti-slop",
       "repository": "https://github.com/miqdadbadjuber/anti-slop",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11715,
+      "stars": 11989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -436,12 +420,28 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code."
     },
     {
+      "name": "loop-engineering",
+      "repository": "https://github.com/cobusgreyling/loop-engineering",
+      "kind": "coding-agent",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 11973,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…"
+    },
+    {
       "name": "superpowers-zh",
       "repository": "https://github.com/jnMetaCode/superpowers-zh",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8757,
+      "stars": 8778,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -457,30 +457,12 @@
       "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26…"
     },
     {
-      "name": "100x-engineer-skill",
-      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 8597,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
-    },
-    {
       "name": "open-codesign",
       "repository": "https://github.com/OpenCoworkAI/open-codesign",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8367,
+      "stars": 8388,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -496,7 +478,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7915,
+      "stars": 8029,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -511,7 +493,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7799,
+      "stars": 7803,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -526,7 +508,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7608,
+      "stars": 7615,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -546,7 +528,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7518,
+      "stars": 7526,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -561,7 +543,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7400,
+      "stars": 7495,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -573,29 +555,12 @@
       "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert."
     },
     {
-      "name": "agent-sprite-forge",
-      "repository": "https://github.com/0x0funky/agent-sprite-forge",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 6931,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts."
-    },
-    {
       "name": "anti-slop",
       "repository": "https://github.com/dmmulroy/anti-slop",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6796,
+      "stars": 6846,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -610,7 +575,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6398,
+      "stars": 6423,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -627,7 +592,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6069,
+      "stars": 6375,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -644,7 +609,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6037,
+      "stars": 6164,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -659,7 +624,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4125,
+      "stars": 4160,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -669,6 +634,39 @@
       ],
       "flags": [],
       "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Na…"
+    },
+    {
+      "name": "designer-skills",
+      "repository": "https://github.com/Owl-Listener/designer-skills",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3820,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery."
+    },
+    {
+      "name": "awesome-short-drama-skills",
+      "repository": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3781,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama,…"
     }
   ]
 }

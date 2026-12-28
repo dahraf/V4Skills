@@ -1,7 +1,7 @@
 {
   "tag": "media-generation",
   "label": "Image, video and audio",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 210406,
+      "stars": 212990,
       "license": "Apache-2.0",
       "cost": "unknown",
       "agents": [
@@ -22,12 +22,30 @@
       "description": "Public repository for Agent Skills"
     },
     {
+      "name": "hyperframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 115359,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGe…"
+    },
+    {
       "name": "archify",
       "repository": "https://github.com/tt-a1i/archify",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 112883,
+      "stars": 114868,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -42,30 +60,12 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An…"
     },
     {
-      "name": "hyperframes",
-      "repository": "https://github.com/heygen-com/hyperframes",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 111331,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…"
-    },
-    {
       "name": "RuView",
       "repository": "https://github.com/ruvnet/RuView",
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 107978,
+      "stars": 110666,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -81,7 +81,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 83326,
+      "stars": 84434,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -100,7 +100,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 59487,
+      "stars": 60116,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -117,7 +117,7 @@
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 51032,
+      "stars": 51195,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -132,7 +132,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48426,
+      "stars": 48682,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -149,7 +149,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 40428,
+      "stars": 42073,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -160,12 +160,29 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation."
     },
     {
+      "name": "sculta",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 40940,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+    },
+    {
       "name": "next-ai-draw-io",
       "repository": "https://github.com/DayuanJiang/next-ai-draw-io",
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 37646,
+      "stars": 37742,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -184,7 +201,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 36808,
+      "stars": 36991,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -192,29 +209,12 @@
       "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。"
     },
     {
-      "name": "sculta",
-      "repository": "https://github.com/wrong-nebula/sculta",
-      "kind": "mcp-server",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 34747,
-      "license": "GPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
-    },
-    {
       "name": "OfficeCLI",
       "repository": "https://github.com/iOfficeAI/OfficeCLI",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 34191,
+      "stars": 34368,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -231,7 +231,7 @@
       "kind": "plugin",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 34132,
+      "stars": 34252,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -241,12 +241,30 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support."
     },
     {
+      "name": "lemo-opuscar",
+      "repository": "https://github.com/lemomo-ai/lemo-opuscar",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 34039,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Cl…"
+    },
+    {
       "name": "anatomy",
       "repository": "https://github.com/wheresryan22/anatomy",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 32201,
+      "stars": 33339,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -263,7 +281,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 31577,
+      "stars": 31828,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -275,30 +293,12 @@
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation…"
     },
     {
-      "name": "lemo-opuscar",
-      "repository": "https://github.com/lemomo-ai/lemo-opuscar",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 31510,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Cl…"
-    },
-    {
       "name": "video-shotcraft",
       "repository": "https://github.com/Vincentwei1021/video-shotcraft",
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 28189,
+      "stars": 29547,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -315,7 +315,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 26572,
+      "stars": 27004,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -331,7 +331,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 24737,
+      "stars": 25478,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -347,7 +347,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 24626,
+      "stars": 25020,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -363,7 +363,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 23521,
+      "stars": 24085,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -373,12 +373,29 @@
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D."
     },
     {
+      "name": "rea-video",
+      "repository": "https://github.com/JuneYaooo/rea-video",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 22447,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是…"
+    },
+    {
       "name": "Douyin_TikTok_Download_API",
       "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 22046,
+      "stars": 22197,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -393,7 +410,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 21362,
+      "stars": 21498,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -403,29 +420,12 @@
       "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP servi…"
     },
     {
-      "name": "rea-video",
-      "repository": "https://github.com/JuneYaooo/rea-video",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 20779,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是…"
-    },
-    {
       "name": "openmotion",
       "repository": "https://github.com/nexu-io/openmotion",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 20519,
+      "stars": 21240,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -442,7 +442,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 19202,
+      "stars": 19232,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -457,7 +457,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 18263,
+      "stars": 18989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -469,7 +469,22 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, ref…"
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudnes…"
+    },
+    {
+      "name": "awesome-opus5-5-videos",
+      "repository": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 18242,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regul…"
     },
     {
       "name": "docker-android",
@@ -477,7 +492,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 16324,
+      "stars": 16353,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -494,7 +509,7 @@
       "kind": "skill",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 15564,
+      "stars": 16097,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -512,7 +527,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15154,
+      "stars": 15212,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -528,7 +543,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15035,
+      "stars": 15123,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -541,28 +556,12 @@
       "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and…"
     },
     {
-      "name": "pixelfx",
-      "repository": "https://github.com/patch-gg/pixelfx",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 13531,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
-    },
-    {
       "name": "stickman-video-director",
       "repository": "https://github.com/doorlessai/stickman-video-director",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 12951,
+      "stars": 15077,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -574,12 +573,63 @@
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, cap…"
     },
     {
+      "name": "cinetic",
+      "repository": "https://github.com/Leonxlnx/cinetic",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 14933,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "name": "pixelfx",
+      "repository": "https://github.com/patch-gg/pixelfx",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 14372,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
+    },
+    {
+      "name": "popost",
+      "repository": "https://github.com/PopostAI/popost",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 12324,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…"
+    },
+    {
       "name": "dashi-ppt-skill",
       "repository": "https://github.com/chuspeeism/dashi-ppt-skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 11986,
+      "stars": 12123,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -595,13 +645,15 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 11354,
-      "license": "MIT",
-      "cost": "free-oss",
+      "stars": 11520,
+      "license": null,
+      "cost": "unknown",
       "agents": [
         "any-agent-skills"
       ],
-      "flags": [],
+      "flags": [
+        "no-license: reference only"
+      ],
       "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested…"
     },
     {
@@ -610,7 +662,7 @@
       "kind": "coding-agent",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 11026,
+      "stars": 11505,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -619,55 +671,6 @@
       ],
       "flags": [],
       "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes."
-    },
-    {
-      "name": "frontend-slides",
-      "repository": "https://github.com/zarazhangrui/frontend-slides",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 34854,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Create beautiful slides on the web using a coding agent's frontend skills"
-    },
-    {
-      "name": "openshorts",
-      "repository": "https://github.com/mutonby/openshorts",
-      "kind": "mcp-server",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 10736,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Doc…"
-    },
-    {
-      "name": "universal-modder",
-      "repository": "https://github.com/rehan-remade/universal-modder",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 10273,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…"
     }
   ]
 }

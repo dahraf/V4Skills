@@ -1,7 +1,7 @@
 {
   "tag": "finance",
   "label": "Finance and markets",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88547,
+      "stars": 88944,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -23,7 +23,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 77846,
+      "stars": 78902,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -38,7 +38,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 41271,
+      "stars": 44489,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -53,7 +53,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 17519,
+      "stars": 17575,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -69,7 +69,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14584,
+      "stars": 14722,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -84,7 +84,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 12847,
+      "stars": 13632,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -100,7 +100,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 12638,
+      "stars": 12850,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -110,12 +110,28 @@
       "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lin…"
     },
     {
+      "name": "claude-trading-skills",
+      "repository": "https://github.com/tradermonty/claude-trading-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 11346,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+    },
+    {
       "name": "skill",
       "repository": "https://github.com/anbeime/skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 10637,
+      "stars": 10832,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -134,7 +150,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5648,
+      "stars": 5710,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -150,7 +166,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 5422,
+      "stars": 5437,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -166,7 +182,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4249,
+      "stars": 4281,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -181,7 +197,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4226,
+      "stars": 4224,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -198,7 +214,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3907,
+      "stars": 3943,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -217,7 +233,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3712,
+      "stars": 3755,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -233,7 +249,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3483,
+      "stars": 3588,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -250,7 +266,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2675,
+      "stars": 2789,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -266,7 +282,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2275,
+      "stars": 2289,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -285,7 +301,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1594,
+      "stars": 1621,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -299,29 +315,12 @@
       "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。"
     },
     {
-      "name": "awesome-trading-agents",
-      "repository": "https://github.com/LLMQuant/awesome-trading-agents",
-      "kind": "directory",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1103,
-      "license": "CC0-1.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
-    },
-    {
       "name": "kraken-cli",
       "repository": "https://github.com/krakenfx/kraken-cli",
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1100,
+      "stars": 1222,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -334,12 +333,29 @@
       "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output,…"
     },
     {
+      "name": "awesome-trading-agents",
+      "repository": "https://github.com/LLMQuant/awesome-trading-agents",
+      "kind": "directory",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1128,
+      "license": "CC0-1.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
+    },
+    {
       "name": "Awesome-finance-skills",
       "repository": "https://github.com/RKiding/Awesome-finance-skills",
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3168,
+      "stars": 3170,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -354,7 +370,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 898,
+      "stars": 903,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -367,27 +383,12 @@
       "description": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill."
     },
     {
-      "name": "claude-equity-research",
-      "repository": "https://github.com/quant-sentiment-ai/claude-equity-research",
-      "kind": "directory",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 781,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "🔌 Claude Code Plugin for institutional-grade equity research. Install with /plugin marketplace add. Generates professional buy/sell recommendations with compre…"
-    },
-    {
       "name": "hypergrok-trading-desk",
       "repository": "https://github.com/galleonlabs/hypergrok-trading-desk",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 766,
+      "stars": 793,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -400,12 +401,27 @@
       "description": "HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs no key. Execution requires a wallet and approval by default."
     },
     {
+      "name": "claude-equity-research",
+      "repository": "https://github.com/quant-sentiment-ai/claude-equity-research",
+      "kind": "directory",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 783,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "🔌 Claude Code Plugin for institutional-grade equity research. Install with /plugin marketplace add. Generates professional buy/sell recommendations with compre…"
+    },
+    {
       "name": "ai-trader",
       "repository": "https://github.com/whchien/ai-trader",
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1149,
+      "stars": 1153,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -420,7 +436,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 181,
+      "stars": 185,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -472,7 +488,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 77,
+      "stars": 78,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

@@ -1,7 +1,7 @@
 {
   "tag": "writing",
   "label": "Writing and editing",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 83097,
+      "stars": 85226,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -28,7 +28,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61379,
+      "stars": 62027,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -46,7 +46,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 39155,
+      "stars": 39311,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32420,
+      "stars": 32582,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -80,7 +80,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 30338,
+      "stars": 30385,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -95,7 +95,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 24384,
+      "stars": 24884,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -107,12 +107,32 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
     },
     {
+      "name": "ffmpeg-skill",
+      "repository": "https://github.com/kajisho5/ffmpeg-skill",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 18989,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudnes…"
+    },
+    {
       "name": "OpenCreator",
       "repository": "https://github.com/krillinai/OpenCreator",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15154,
+      "stars": 15212,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -123,12 +143,31 @@
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video tran…"
     },
     {
+      "name": "popost",
+      "repository": "https://github.com/PopostAI/popost",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 12324,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…"
+    },
+    {
       "name": "awesome-ai-research-writing",
       "repository": "https://github.com/Leey21/awesome-ai-research-writing",
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 36866,
+      "stars": 36992,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -143,7 +182,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 9622,
+      "stars": 9988,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -155,31 +194,12 @@
       "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels"
     },
     {
-      "name": "popost",
-      "repository": "https://github.com/PopostAI/popost",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 7701,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…"
-    },
-    {
       "name": "Awesome-Nano-Banana-images",
       "repository": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
       "kind": "directory",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 24273,
+      "stars": 24323,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -187,29 +207,12 @@
       "description": "A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consi…"
     },
     {
-      "name": "Kun",
-      "repository": "https://github.com/KunAgent/Kun",
-      "kind": "coding-agent",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 6400,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI."
-    },
-    {
       "name": "GPT-Image2-Skill",
       "repository": "https://github.com/wuyoscar/GPT-Image2-Skill",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6398,
+      "stars": 6423,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -221,12 +224,29 @@
       "description": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing"
     },
     {
+      "name": "Kun",
+      "repository": "https://github.com/KunAgent/Kun",
+      "kind": "coding-agent",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 6394,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI."
+    },
+    {
       "name": "human-writing",
       "repository": "https://github.com/KKKKhazix/human-writing",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 5051,
+      "stars": 5138,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -241,7 +261,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4125,
+      "stars": 4160,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -253,30 +273,12 @@
       "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Na…"
     },
     {
-      "name": "md2wechat-skill",
-      "repository": "https://github.com/geekjourneyx/md2wechat-skill",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 3861,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。"
-    },
-    {
       "name": "yomiyasu",
       "repository": "https://github.com/nanaism/yomiyasu",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3841,
+      "stars": 3908,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -289,12 +291,30 @@
       "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese"
     },
     {
+      "name": "md2wechat-skill",
+      "repository": "https://github.com/geekjourneyx/md2wechat-skill",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 3876,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。"
+    },
+    {
       "name": "writing-dna-skill",
       "repository": "https://github.com/larashero3-dotcom/writing-dna-skill",
       "kind": "skill",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3588,
+      "stars": 3632,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -311,7 +331,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3255,
+      "stars": 3292,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -328,7 +348,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3169,
+      "stars": 3250,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -344,7 +364,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2734,
+      "stars": 2743,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -352,7 +372,7 @@
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local.…"
+      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4,…"
     },
     {
       "name": "translate-book",
@@ -360,7 +380,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2616,
+      "stars": 2642,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -370,7 +390,39 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language…"
+      "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOC…"
+    },
+    {
+      "name": "Tools3000",
+      "repository": "https://github.com/yuan278501381/Tools3000",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 2575,
+      "license": "GPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & tr…"
+    },
+    {
+      "name": "antialgorithm",
+      "repository": "https://github.com/mankidev/antialgorithm",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 2550,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
     },
     {
       "name": "digital-human-koubo",
@@ -378,7 +430,7 @@
       "kind": "skill",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2446,
+      "stars": 2481,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -396,7 +448,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2389,
+      "stars": 2438,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -411,7 +463,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2165,
+      "stars": 2177,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -426,7 +478,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2143,
+      "stars": 2154,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -437,45 +489,12 @@
       "description": "仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。"
     },
     {
-      "name": "antialgorithm",
-      "repository": "https://github.com/mankidev/antialgorithm",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 2040,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
-    },
-    {
-      "name": "claude-remotion-skill",
-      "repository": "https://github.com/haidrrrry/claude-remotion-skill",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1917,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI vi…"
-    },
-    {
       "name": "Best-Paper-Writing-Skill",
       "repository": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1874,
+      "stars": 2152,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -489,12 +508,45 @@
       "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60…"
     },
     {
+      "name": "claude-remotion-skill",
+      "repository": "https://github.com/haidrrrry/claude-remotion-skill",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2046,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI vi…"
+    },
+    {
+      "name": "P-Accept",
+      "repository": "https://github.com/mikutyan4/P-Accept",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1909,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-…"
+    },
+    {
       "name": "claude-video-effects",
       "repository": "https://github.com/Vibha-Ramprakash/claude-video-effects",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1615,
+      "stars": 1763,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -507,29 +559,12 @@
       "description": "56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behind-your-head layers. From Hop Studio by @vibha.in.p…"
     },
     {
-      "name": "P-Accept",
-      "repository": "https://github.com/mikutyan4/P-Accept",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1538,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-…"
-    },
-    {
       "name": "ghost-editor",
       "repository": "https://github.com/kurbaitaev/ghost-editor",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1471,
+      "stars": 1696,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -541,12 +576,27 @@
       "description": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex."
     },
     {
+      "name": "prompt-and-agent-engineering",
+      "repository": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "kind": "skill-collection",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 1679,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project inst…"
+    },
+    {
       "name": "ste80-humanizer",
       "repository": "https://github.com/Dodaios/ste80-humanizer",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 1431,
+      "stars": 1462,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -564,7 +614,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1255,
+      "stars": 1359,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -577,12 +627,29 @@
       "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface…"
     },
     {
+      "name": "contentskills",
+      "repository": "https://github.com/blotato/contentskills",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 1251,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Rea…"
+    },
+    {
       "name": "ResumeSkills",
       "repository": "https://github.com/Paramchoudhary/ResumeSkills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3711,
+      "stars": 3774,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -598,7 +665,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1078,
+      "stars": 1107,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -610,74 +677,7 @@
       "flags": [
         "no-license: reference only"
       ],
-      "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Cl…"
-    },
-    {
-      "name": "instagram-skills",
-      "repository": "https://github.com/sergebulaev/instagram-skills",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 1067,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora…"
-    },
-    {
-      "name": "contentskills",
-      "repository": "https://github.com/blotato/contentskills",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 991,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Rea…"
-    },
-    {
-      "name": "claude-code-zh-cn",
-      "repository": "https://github.com/taekchef/claude-code-zh-cn",
-      "kind": "plugin",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 895,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "Claude Code CLI 简体中文本地化 / 汉化插件；支持 macOS、Linux、WSL、Windows 与新版 native，一行安装，更新后自动修复。"
-    },
-    {
-      "name": "cli",
-      "repository": "https://github.com/Gitruck/cli",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 860,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "一条命令，把口播毛片变成可二次精修的剪辑工程。"
+      "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 26 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Cl…"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "data-analysis",
   "label": "Data analysis",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 83326,
+      "stars": 84434,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -29,7 +29,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81972,
+      "stars": 82069,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -44,7 +44,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 67525,
+      "stars": 68953,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -62,7 +62,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 64586,
+      "stars": 64900,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -77,7 +77,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 61188,
+      "stars": 62001,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -95,7 +95,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50222,
+      "stars": 50429,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -117,7 +117,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40847,
+      "stars": 40903,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -130,7 +130,7 @@
       "kind": "directory",
       "category": "data-research",
       "status": "discovered",
-      "stars": 30691,
+      "stars": 30780,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -143,7 +143,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 28027,
+      "stars": 28040,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -160,7 +160,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 20629,
+      "stars": 20673,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -177,7 +177,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 9821,
+      "stars": 9876,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -194,7 +194,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8889,
+      "stars": 9036,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -204,7 +204,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web U…"
+      "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally wit…"
     },
     {
       "name": "Claude-Code-Usage-Monitor",
@@ -212,7 +212,7 @@
       "kind": "cli-tool",
       "category": "data-research",
       "status": "discovered",
-      "stars": 8835,
+      "stars": 8839,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -227,7 +227,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8574,
+      "stars": 8739,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -238,12 +238,30 @@
       "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex."
     },
     {
+      "name": "explainer-video",
+      "repository": "https://github.com/doorlessai/explainer-video",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 7313,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI vid…"
+    },
+    {
       "name": "lieflat-charts",
       "repository": "https://github.com/larashero3-dotcom/lieflat-charts",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 7218,
+      "stars": 7282,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -262,7 +280,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7133,
+      "stars": 7143,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -279,7 +297,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 6760,
+      "stars": 6799,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -295,7 +313,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6221,
+      "stars": 6226,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -310,7 +328,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 6119,
+      "stars": 6164,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -320,22 +338,19 @@
       "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows"
     },
     {
-      "name": "explainer-video",
-      "repository": "https://github.com/doorlessai/explainer-video",
-      "kind": "skill-collection",
-      "category": "design-creative",
+      "name": "youtube-automation-agent",
+      "repository": "https://github.com/darkzOGx/youtube-automation-agent",
+      "kind": "mcp-server",
+      "category": "marketing-content",
       "status": "discovered",
-      "stars": 4739,
+      "stars": 5869,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
+        "any-mcp-client"
       ],
       "flags": [],
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI vid…"
+      "description": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTu…"
     },
     {
       "name": "flint-chart",
@@ -343,7 +358,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4650,
+      "stars": 4669,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -353,12 +368,27 @@
       "description": "🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs."
     },
     {
+      "name": "mcp-server-chart",
+      "repository": "https://github.com/antvis/mcp-server-chart",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 4455,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis."
+    },
+    {
       "name": "datamodel-code-generator",
       "repository": "https://github.com/datamodel-code-generator/datamodel-code-generator",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4082,
+      "stars": 4085,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -373,7 +403,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4029,
+      "stars": 4065,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -389,7 +419,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3468,
+      "stars": 3834,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -402,12 +432,25 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebG…"
     },
     {
+      "name": "askgit",
+      "repository": "https://github.com/patrickdevivo/askgit",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3535,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Query local Git history, diffs, blame, and files with DuckDB SQL"
+    },
+    {
       "name": "ShipSwift",
       "repository": "https://github.com/signerlabs/ShipSwift",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3302,
+      "stars": 3320,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -426,7 +469,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2883,
+      "stars": 2924,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -438,12 +481,27 @@
       "description": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, Lin…"
     },
     {
+      "name": "hatamoto",
+      "repository": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "kind": "mcp-server",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 2547,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics"
+    },
+    {
       "name": "aso-skills",
       "repository": "https://github.com/appeeky/aso-skills",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2442,
+      "stars": 2467,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -456,27 +514,12 @@
       "description": "AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, o…"
     },
     {
-      "name": "hatamoto",
-      "repository": "https://github.com/Zen-Labs-Corp/hatamoto",
-      "kind": "mcp-server",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 2237,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics"
-    },
-    {
       "name": "medical-research-skills",
       "repository": "https://github.com/aipoch/medical-research-skills",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 2165,
+      "stars": 2177,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -491,7 +534,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 2086,
+      "stars": 2095,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -503,12 +546,28 @@
       "description": "Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and re…"
     },
     {
+      "name": "eCommerce-Skills",
+      "repository": "https://github.com/nexscope-ai/eCommerce-Skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1961,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, S…"
+    },
+    {
       "name": "boss-zhipin-scraper",
       "repository": "https://github.com/eatmoreduck/boss-zhipin-scraper",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 1899,
+      "stars": 1920,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -524,7 +583,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1803,
+      "stars": 1820,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -536,28 +595,12 @@
       "description": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced…"
     },
     {
-      "name": "eCommerce-Skills",
-      "repository": "https://github.com/nexscope-ai/eCommerce-Skills",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1779,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, S…"
-    },
-    {
       "name": "AVA",
       "repository": "https://github.com/antvis/AVA",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1745,
+      "stars": 1759,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -567,12 +610,28 @@
       "description": "👾 AI-native Visual Analytics framework build for agents."
     },
     {
+      "name": "dashboard-design-skill",
+      "repository": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 1722,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127…"
+    },
+    {
       "name": "ktx",
       "repository": "https://github.com/Kaelio/ktx",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1661,
+      "stars": 1668,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -584,59 +643,12 @@
       "description": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and wi…"
     },
     {
-      "name": "dashboard-design-skill",
-      "repository": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1633,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127…"
-    },
-    {
-      "name": "mcp-server-chart",
-      "repository": "https://github.com/antvis/mcp-server-chart",
-      "kind": "mcp-server",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 4446,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis."
-    },
-    {
-      "name": "lot-map",
-      "repository": "https://github.com/alexeyw/lot-map",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 1309,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they h…"
-    },
-    {
       "name": "SeeCode",
       "repository": "https://github.com/Aryanutkarsh/SeeCode",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 1279,
+      "stars": 1327,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -646,23 +658,6 @@
       ],
       "flags": [],
       "description": "Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec."
-    },
-    {
-      "name": "Claude-Code-Agent-Monitor",
-      "repository": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 1264,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, a…"
     }
   ]
 }

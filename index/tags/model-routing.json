@@ -1,7 +1,7 @@
 {
   "tag": "model-routing",
   "label": "Model routing and local models",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 127974,
+      "stars": 129138,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 82417,
+      "stars": 82691,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -44,7 +44,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 190926,
+      "stars": 191696,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -57,7 +57,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 161641,
+      "stars": 162322,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -74,7 +74,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 112977,
+      "stars": 113797,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -94,7 +94,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 95355,
+      "stars": 97184,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -113,7 +113,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 86667,
+      "stars": 86940,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -121,12 +121,27 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message g…"
     },
     {
+      "name": "openinterpreter",
+      "repository": "https://github.com/openinterpreter/openinterpreter",
+      "kind": "coding-agent",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 69136,
+      "license": "Apache-2.0",
+      "cost": "free-byok",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local mode…"
+    },
+    {
       "name": "litellm",
       "repository": "https://github.com/BerriAI/litellm",
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 65436,
+      "stars": 66283,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -138,28 +153,12 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…"
     },
     {
-      "name": "cherry-studio",
-      "repository": "https://github.com/CherryHQ/cherry-studio",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 54663,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Your AI workspace for models, agents, and productivity."
-    },
-    {
       "name": "nanobot",
       "repository": "https://github.com/HKUDS/nanobot",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50915,
+      "stars": 51049,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -174,7 +173,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 44526,
+      "stars": 44567,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -187,7 +186,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 42828,
+      "stars": 42884,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -203,14 +202,14 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41300,
+      "stars": 41314,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts."
+      "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!"
     },
     {
       "name": "PDFMathTranslate",
@@ -218,7 +217,7 @@
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 39155,
+      "stars": 39311,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -233,7 +232,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 38660,
+      "stars": 38744,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -248,7 +247,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33592,
+      "stars": 33727,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -267,7 +266,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27294,
+      "stars": 27338,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -280,18 +279,17 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 24838,
+      "stars": 24903,
       "license": null,
       "cost": "unknown",
       "agents": [
         "claude-code",
-        "opencode",
         "any-mcp-client"
       ],
       "flags": [
         "no-license: reference only"
       ],
-      "description": "The open-source alternative to Claude Cowork (powered by opencode)"
+      "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)"
     },
     {
       "name": "MaxKB",
@@ -299,7 +297,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 23687,
+      "stars": 23766,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -314,7 +312,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19155,
+      "stars": 19232,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -325,27 +323,12 @@
       "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code"
     },
     {
-      "name": "SurfSense",
-      "repository": "https://github.com/MODSetter/SurfSense",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 17540,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftD…"
-    },
-    {
       "name": "awesome-gamedev-agent-skills",
       "repository": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16975,
+      "stars": 18823,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -360,12 +343,27 @@
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more e…"
     },
     {
+      "name": "SurfSense",
+      "repository": "https://github.com/MODSetter/SurfSense",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 17588,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftD…"
+    },
+    {
       "name": "TREK",
       "repository": "https://github.com/liketrek/TREK",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16490,
+      "stars": 16642,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -380,7 +378,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12880,
+      "stars": 12890,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -397,7 +395,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11851,
+      "stars": 11829,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -414,7 +412,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11256,
+      "stars": 11260,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -433,7 +431,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11088,
+      "stars": 11112,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -449,7 +447,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 10576,
+      "stars": 10718,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -465,7 +463,7 @@
       "kind": "coding-agent",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 10024,
+      "stars": 10586,
       "license": "AGPL-3.0",
       "cost": "free-byok",
       "agents": [],
@@ -478,7 +476,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 8838,
+      "stars": 8849,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -493,7 +491,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8367,
+      "stars": 8388,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -509,7 +507,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7716,
+      "stars": 7729,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -522,7 +520,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7155,
+      "stars": 7206,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -537,7 +535,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7133,
+      "stars": 7143,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -554,7 +552,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6674,
+      "stars": 6679,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -567,7 +565,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6562,
+      "stars": 6564,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -582,7 +580,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6428,
+      "stars": 6464,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -599,7 +597,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6221,
+      "stars": 6226,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -609,12 +607,27 @@
       "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud…"
     },
     {
+      "name": "youtube-automation-agent",
+      "repository": "https://github.com/darkzOGx/youtube-automation-agent",
+      "kind": "mcp-server",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 5869,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTu…"
+    },
+    {
       "name": "coral",
       "repository": "https://github.com/withcoral/coral",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5052,
+      "stars": 5048,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -622,23 +635,6 @@
       ],
       "flags": [],
       "description": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with few…"
-    },
-    {
-      "name": "claude-octopus",
-      "repository": "https://github.com/nyldn/claude-octopus",
-      "kind": "plugin",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 4598,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "github-copilot"
-      ],
-      "flags": [],
-      "description": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship."
     }
   ]
 }

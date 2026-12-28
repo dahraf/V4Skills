@@ -1,7 +1,7 @@
 {
   "tag": "orchestration",
   "label": "Multi-agent orchestration",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 341567,
+      "stars": 344803,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -27,7 +27,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 123437,
+      "stars": 124930,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -45,7 +45,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 107152,
+      "stars": 114950,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -61,7 +61,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88547,
+      "stars": 88944,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -74,7 +74,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84857,
+      "stars": 85505,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -86,12 +86,25 @@
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive m…"
     },
     {
+      "name": "ai-engineering-from-scratch",
+      "repository": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "kind": "knowledge",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 84451,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others."
+    },
+    {
       "name": "ai-agent-book",
       "repository": "https://github.com/bojieli/ai-agent-book",
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61872,
+      "stars": 62416,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -106,7 +119,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 56077,
+      "stars": 56719,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -122,7 +135,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50915,
+      "stars": 51049,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -137,7 +150,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48443,
+      "stars": 48559,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -150,12 +163,27 @@
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-…"
     },
     {
+      "name": "Vibe-Trading",
+      "repository": "https://github.com/HKUDS/Vibe-Trading",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 44489,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
       "name": "openhuman",
       "repository": "https://github.com/tinyhumansai/openhuman",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43271,
+      "stars": 43357,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -170,7 +198,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41411,
+      "stars": 41450,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -188,29 +216,14 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 41300,
+      "stars": 41314,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts."
-    },
-    {
-      "name": "Vibe-Trading",
-      "repository": "https://github.com/HKUDS/Vibe-Trading",
-      "kind": "agent-app",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 41271,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+      "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!"
     },
     {
       "name": "agentscope",
@@ -218,7 +231,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 37834,
+      "stars": 38111,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -233,7 +246,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 31449,
+      "stars": 31625,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -246,7 +259,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30218,
+      "stars": 30242,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -264,7 +277,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27294,
+      "stars": 27338,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -277,7 +290,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25344,
+      "stars": 25412,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -292,14 +305,14 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25324,
+      "stars": 25430,
       "license": null,
       "cost": "unknown",
       "agents": [],
       "flags": [
         "no-license: reference only"
       ],
-      "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the…"
+      "description": "NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions,…"
     },
     {
       "name": "happy",
@@ -307,7 +320,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25157,
+      "stars": 25219,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -323,7 +336,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 23286,
+      "stars": 24199,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -339,7 +352,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 22871,
+      "stars": 22980,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -356,7 +369,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 71828,
+      "stars": 71884,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [],
@@ -369,10 +382,11 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20945,
+      "stars": 20984,
       "license": null,
       "cost": "unknown",
       "agents": [
+        "claude-code",
         "any-agent-skills"
       ],
       "flags": [
@@ -386,7 +400,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 19826,
+      "stars": 19778,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -401,7 +415,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18557,
+      "stars": 18590,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -416,7 +430,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17600,
+      "stars": 17756,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -433,7 +447,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 17519,
+      "stars": 17575,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -444,27 +458,12 @@
       "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude C…"
     },
     {
-      "name": "edict",
-      "repository": "https://github.com/cft0808/edict",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 17184,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code"
-      ],
-      "flags": [],
-      "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails"
-    },
-    {
       "name": "trigger.dev",
       "repository": "https://github.com/triggerdotdev/trigger.dev",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16997,
+      "stars": 17030,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -479,7 +478,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16057,
+      "stars": 16264,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -495,7 +494,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16046,
+      "stars": 16085,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -511,7 +510,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15902,
+      "stars": 15943,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -529,7 +528,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 14584,
+      "stars": 14722,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -539,12 +538,25 @@
       "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-ass…"
     },
     {
+      "name": "Octop",
+      "repository": "https://github.com/TencentCloud/Octop",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 14084,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent."
+    },
+    {
       "name": "claude-code-system-prompts",
       "repository": "https://github.com/Piebald-AI/claude-code-system-prompts",
       "kind": "knowledge",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 13367,
+      "stars": 13400,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -559,13 +571,11 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12061,
-      "license": null,
-      "cost": "unknown",
+      "stars": 12158,
+      "license": "MIT",
+      "cost": "free-oss",
       "agents": [],
-      "flags": [
-        "no-license: reference only"
-      ],
+      "flags": [],
       "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
     },
     {
@@ -574,7 +584,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11882,
+      "stars": 11965,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -591,7 +601,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11851,
+      "stars": 11829,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -608,7 +618,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11241,
+      "stars": 11255,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -617,22 +627,6 @@
       ],
       "flags": [],
       "description": "Multi-Agent Harness for Production AI"
-    },
-    {
-      "name": "munder-difflin",
-      "repository": "https://github.com/HarnessMD/munder-difflin",
-      "kind": "agent-app",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 10698,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "devops-deploy",
   "label": "DevOps and deployment",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,14 +10,14 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 124025,
+      "stars": 124556,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7."
+      "description": "Stealth browser infrastructure for AI agents."
     },
     {
       "name": "crawl4ai",
@@ -25,7 +25,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 89252,
+      "stars": 89525,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -40,7 +40,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "reviewed",
-      "stars": 26384,
+      "stars": 26433,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -56,7 +56,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 214829,
+      "stars": 215817,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -73,7 +73,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 188660,
+      "stars": 188795,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -90,7 +90,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 163447,
+      "stars": 163867,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -107,7 +107,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 122628,
+      "stars": 128003,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -126,7 +126,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84857,
+      "stars": 85505,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -143,7 +143,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81972,
+      "stars": 82069,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -158,7 +158,7 @@
       "kind": "agent-app",
       "category": "data-research",
       "status": "discovered",
-      "stars": 64586,
+      "stars": 64900,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -168,12 +168,29 @@
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 +…"
     },
     {
+      "name": "ARTEX",
+      "repository": "https://github.com/BaaRai/ARTEX",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 55836,
+      "license": "AGPL-3.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [
+        "rapid-star-growth: verify popularity independently"
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
       "name": "codebase-memory-mcp",
       "repository": "https://github.com/DeusData/codebase-memory-mcp",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50222,
+      "stars": 50429,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -195,44 +212,14 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 48657,
+      "stars": 48930,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨"
-    },
-    {
-      "name": "ARTEX",
-      "repository": "https://github.com/BaaRai/ARTEX",
-      "kind": "agent-app",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 48248,
-      "license": "AGPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [
-        "rapid-star-growth: verify popularity independently"
-      ],
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-    },
-    {
-      "name": "kong",
-      "repository": "https://github.com/Kong/kong",
-      "kind": "cli-tool",
-      "category": "security-devops",
-      "status": "discovered",
-      "stars": 44526,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [],
-      "flags": [],
-      "description": "🦍 The API and AI Gateway"
+      "description": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of…"
     },
     {
       "name": "postiz-app",
@@ -240,7 +227,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 44260,
+      "stars": 44693,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -250,17 +237,17 @@
       "description": "📨 The ultimate agentic social media scheduling tool 🤖"
     },
     {
-      "name": "tidb",
-      "repository": "https://github.com/pingcap/tidb",
-      "kind": "agent-app",
+      "name": "kong",
+      "repository": "https://github.com/Kong/kong",
+      "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40847,
+      "stars": 44567,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
       "flags": [],
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si…"
+      "description": "🦍 The API and AI Gateway"
     },
     {
       "name": "Claude-BugHunter",
@@ -268,7 +255,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40071,
+      "stars": 41229,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -279,12 +266,25 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vuln…"
     },
     {
+      "name": "tidb",
+      "repository": "https://github.com/pingcap/tidb",
+      "kind": "agent-app",
+      "category": "security-devops",
+      "status": "discovered",
+      "stars": 40903,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data si…"
+    },
+    {
       "name": "PDFMathTranslate",
       "repository": "https://github.com/PDFMathTranslate/PDFMathTranslate",
       "kind": "cli-tool",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 39155,
+      "stars": 39311,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -299,7 +299,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 38612,
+      "stars": 38792,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -314,7 +314,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 37939,
+      "stars": 38286,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -335,7 +335,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 34164,
+      "stars": 34820,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -350,7 +350,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33589,
+      "stars": 33611,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -365,7 +365,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 32999,
+      "stars": 33457,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -381,7 +381,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32275,
+      "stars": 32333,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -394,7 +394,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 31334,
+      "stars": 31360,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -413,7 +413,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 30218,
+      "stars": 30242,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -431,7 +431,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 28387,
+      "stars": 28399,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -448,7 +448,7 @@
       "kind": "cli-tool",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 27202,
+      "stars": 27985,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -463,7 +463,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 26060,
+      "stars": 26070,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -478,7 +478,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 22046,
+      "stars": 22197,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -493,7 +493,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 21850,
+      "stars": 21858,
       "license": "EPL-2.0",
       "cost": "free-oss",
       "agents": [
@@ -508,10 +508,11 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20945,
+      "stars": 20984,
       "license": null,
       "cost": "unknown",
       "agents": [
+        "claude-code",
         "any-agent-skills"
       ],
       "flags": [
@@ -520,29 +521,12 @@
       "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and…"
     },
     {
-      "name": "browser-harness",
-      "repository": "https://github.com/browser-use/browser-harness",
-      "kind": "agent-app",
-      "category": "automation-productivity",
-      "status": "discovered",
-      "stars": 19552,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "flags": [],
-      "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT."
-    },
-    {
       "name": "phonebox",
       "repository": "https://github.com/ersinkoc/phonebox",
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 18812,
+      "stars": 20514,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -555,12 +539,29 @@
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quot…"
     },
     {
+      "name": "browser-harness",
+      "repository": "https://github.com/browser-use/browser-harness",
+      "kind": "agent-app",
+      "category": "automation-productivity",
+      "status": "discovered",
+      "stars": 19601,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "flags": [],
+      "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT."
+    },
+    {
       "name": "Memori",
       "repository": "https://github.com/MemoriLabs/Memori",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18774,
+      "stars": 19182,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -577,7 +578,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 18263,
+      "stars": 18989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -589,7 +590,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, ref…"
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudnes…"
     },
     {
       "name": "trigger.dev",
@@ -597,7 +598,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 16997,
+      "stars": 17030,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -612,7 +613,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16490,
+      "stars": 16642,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -627,7 +628,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 16324,
+      "stars": 16353,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -644,7 +645,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 15900,
+      "stars": 15909,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [],

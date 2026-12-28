@@ -1,7 +1,7 @@
 {
   "tag": "token-efficiency",
   "label": "Token and cost saving",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 143557,
+      "stars": 147587,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -25,7 +25,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 127974,
+      "stars": 129138,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -42,7 +42,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 90572,
+      "stars": 91465,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -57,7 +57,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 82417,
+      "stars": 82691,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -74,7 +74,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 30049,
+      "stars": 30191,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -89,7 +89,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 95355,
+      "stars": 97184,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -108,7 +108,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43520,
+      "stars": 44953,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -131,7 +131,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33592,
+      "stars": 33727,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -150,7 +150,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 23521,
+      "stars": 24085,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -165,7 +165,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17316,
+      "stars": 17525,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -181,7 +181,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12681,
+      "stars": 12718,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -197,7 +197,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12156,
+      "stars": 12208,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -214,7 +214,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6580,
+      "stars": 6600,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -229,7 +229,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5052,
+      "stars": 5048,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -244,7 +244,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4880,
+      "stars": 4905,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -263,7 +263,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4343,
+      "stars": 4375,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -280,7 +280,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3883,
+      "stars": 3896,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -297,7 +297,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3425,
+      "stars": 3446,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -315,7 +315,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3373,
+      "stars": 3417,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -333,7 +333,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3343,
+      "stars": 3372,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -353,14 +353,34 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3135,
-      "license": "MIT",
-      "cost": "free-oss",
+      "stars": 3239,
+      "license": null,
+      "cost": "unknown",
       "agents": [
         "claude-code"
       ],
-      "flags": [],
+      "flags": [
+        "no-license: reference only"
+      ],
       "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by desig…"
+    },
+    {
+      "name": "gortex",
+      "repository": "https://github.com/zzet/gortex",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3079,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon s…"
     },
     {
       "name": "cocoindex-code",
@@ -368,7 +388,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3023,
+      "stars": 3027,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -380,12 +400,28 @@
       "description": "A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent 🌟 Star if you like it!"
     },
     {
+      "name": "powercontext",
+      "repository": "https://github.com/oceanbase/powercontext",
+      "kind": "plugin",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 3002,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained…"
+    },
+    {
       "name": "jcodemunch-mcp",
       "repository": "https://github.com/jgravelle/jcodemunch-mcp",
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2916,
+      "stars": 2931,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -403,43 +439,12 @@
       "description": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-an…"
     },
     {
-      "name": "ripwire",
-      "repository": "https://github.com/redhat-et/ripwire",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 2629,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then kee…"
-    },
-    {
-      "name": "powercontext",
-      "repository": "https://github.com/oceanbase/powercontext",
-      "kind": "plugin",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 2572,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained…"
-    },
-    {
       "name": "sleepytoken",
       "repository": "https://github.com/erkamyaman/sleepytoken",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2395,
+      "stars": 2900,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -451,12 +456,27 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
     },
     {
+      "name": "ripwire",
+      "repository": "https://github.com/redhat-et/ripwire",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 2652,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then kee…"
+    },
+    {
       "name": "TokenWise",
       "repository": "https://github.com/HKUDS/TokenWise",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2308,
+      "stars": 2311,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -472,7 +492,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1743,
+      "stars": 1750,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -485,7 +505,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1682,
+      "stars": 1688,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -501,7 +521,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1669,
+      "stars": 1678,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -518,7 +538,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1510,
+      "stars": 1534,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -535,7 +555,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1421,
+      "stars": 1422,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -552,7 +572,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1388,
+      "stars": 1401,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -570,7 +590,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3921,
+      "stars": 3932,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -586,7 +606,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1193,
+      "stars": 1194,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -601,7 +621,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1112,
+      "stars": 1120,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -619,7 +639,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1104,
+      "stars": 1111,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -634,7 +654,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 987,
+      "stars": 989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -660,21 +680,6 @@
       ],
       "flags": [],
       "description": "Token efficient Claude Code full Python rebuild. AI Coding Agent in 310K LoC Python."
-    },
-    {
-      "name": "tokenfold",
-      "repository": "https://github.com/snchimata/tokenfold",
-      "kind": "cli-tool",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 833,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls."
     }
   ]
 }

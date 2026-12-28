@@ -1,7 +1,7 @@
 {
   "tag": "accessibility",
   "label": "Accessibility",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 29379,
+      "stars": 29669,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -25,7 +25,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 12220,
+      "stars": 12369,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -43,7 +43,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11715,
+      "stars": 11989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -59,7 +59,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 6607,
+      "stars": 6772,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -76,7 +76,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5377,
+      "stars": 5435,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -95,7 +95,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 4860,
+      "stars": 5355,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -111,7 +111,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3343,
+      "stars": 3372,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -131,7 +131,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 2653,
+      "stars": 2659,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -149,7 +149,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 1369,
+      "stars": 1389,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -169,7 +169,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 1278,
+      "stars": 1305,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -185,7 +185,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3338,
+      "stars": 3376,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -201,7 +201,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 142,
+      "stars": 143,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -233,7 +233,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 121,
+      "stars": 122,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [

@@ -1,7 +1,7 @@
 {
   "tag": "backend",
   "label": "Backend, APIs and databases",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 163412,
+      "stars": 165789,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -31,7 +31,7 @@
       "kind": "mcp-server",
       "category": "data-research",
       "status": "discovered",
-      "stars": 95903,
+      "stars": 96319,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -47,7 +47,7 @@
       "kind": "cli-tool",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 81972,
+      "stars": 82069,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -57,12 +57,27 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry ·…"
     },
     {
+      "name": "open-code-review",
+      "repository": "https://github.com/alibaba/open-code-review",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 62205,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…"
+    },
+    {
       "name": "scientific-agent-skills",
       "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 61188,
+      "stars": 62001,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -75,27 +90,12 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus…"
     },
     {
-      "name": "open-code-review",
-      "repository": "https://github.com/alibaba/open-code-review",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 59745,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…"
-    },
-    {
       "name": "OpenViking",
       "repository": "https://github.com/volcengine/OpenViking",
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43923,
+      "stars": 44184,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -110,7 +110,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40847,
+      "stars": 40903,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -123,7 +123,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 34164,
+      "stars": 34820,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -138,14 +138,14 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 34115,
+      "stars": 34247,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free"
+      "description": "Cognee: AI Memory for Agents"
     },
     {
       "name": "supermemory",
@@ -153,7 +153,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32275,
+      "stars": 32333,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -166,7 +166,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 28387,
+      "stars": 28399,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -183,7 +183,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 28027,
+      "stars": 28040,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -200,7 +200,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25170,
+      "stars": 25223,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -213,7 +213,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 22046,
+      "stars": 22197,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -228,7 +228,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16363,
+      "stars": 16371,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -243,7 +243,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 13596,
+      "stars": 13614,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -258,7 +258,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11656,
+      "stars": 11738,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -273,13 +273,15 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 11354,
-      "license": "MIT",
-      "cost": "free-oss",
+      "stars": 11520,
+      "license": null,
+      "cost": "unknown",
       "agents": [
         "any-agent-skills"
       ],
-      "flags": [],
+      "flags": [
+        "no-license: reference only"
+      ],
       "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested…"
     },
     {
@@ -288,7 +290,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8889,
+      "stars": 9036,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -298,7 +300,7 @@
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web U…"
+      "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally wit…"
     },
     {
       "name": "waha",
@@ -306,7 +308,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 8133,
+      "stars": 8175,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -321,7 +323,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7944,
+      "stars": 7778,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -334,7 +336,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7133,
+      "stars": 7143,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -351,7 +353,7 @@
       "kind": "coding-agent",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 6455,
+      "stars": 6463,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -370,7 +372,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6128,
+      "stars": 6141,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -385,7 +387,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6072,
+      "stars": 6077,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -398,7 +400,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 5815,
+      "stars": 5853,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -413,7 +415,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 5491,
+      "stars": 5493,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -429,7 +431,7 @@
       "kind": "skill-collection",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 5468,
+      "stars": 5477,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -440,27 +442,12 @@
       "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic."
     },
     {
-      "name": "whodb",
-      "repository": "https://github.com/clidey/whodb",
-      "kind": "mcp-server",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 5085,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Where data access meets operational intelligence"
-    },
-    {
       "name": "wacrm",
       "repository": "https://github.com/ArnasDon/wacrm",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 5069,
+      "stars": 5257,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -470,12 +457,27 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
     },
     {
+      "name": "whodb",
+      "repository": "https://github.com/clidey/whodb",
+      "kind": "mcp-server",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 5088,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Where data access meets operational intelligence"
+    },
+    {
       "name": "dagu",
       "repository": "https://github.com/dagucloud/dagu",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4884,
+      "stars": 4973,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -488,7 +490,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 4524,
+      "stars": 4530,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -503,7 +505,7 @@
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 4407,
+      "stars": 4528,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -522,7 +524,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4170,
+      "stars": 4211,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -532,7 +534,7 @@
         "any-mcp-client"
       ],
       "flags": [],
-      "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse."
+      "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB"
     },
     {
       "name": "datamodel-code-generator",
@@ -540,7 +542,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 4082,
+      "stars": 4085,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -555,14 +557,28 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 3710,
+      "stars": 3745,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
+        "claude-code",
         "any-mcp-client"
       ],
       "flags": [],
       "description": "OneCLI is an open-source vault for the keys your AI agents use."
+    },
+    {
+      "name": "askgit",
+      "repository": "https://github.com/patrickdevivo/askgit",
+      "kind": "agent-app",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 3535,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "Query local Git history, diffs, blame, and files with DuckDB SQL"
     },
     {
       "name": "FlyEnv",
@@ -570,7 +586,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 3424,
+      "stars": 3432,
       "license": "BSD-3-Clause",
       "cost": "free-oss",
       "agents": [
@@ -585,7 +601,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3379,
+      "stars": 3430,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -601,34 +617,19 @@
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in…"
     },
     {
-      "name": "cortex",
-      "repository": "https://github.com/cortex-docs/cortex",
-      "kind": "mcp-server",
+      "name": "agent-skills",
+      "repository": "https://github.com/supabase/agent-skills",
+      "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3283,
+      "stars": 3303,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
-        "any-mcp-client"
+        "any-agent-skills"
       ],
       "flags": [],
-      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown."
-    },
-    {
-      "name": "deeporg",
-      "repository": "https://github.com/dosco/deeporg",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 3266,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP"
+      "description": "Agent Skills to help developers using AI agents with Supabase"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "marketing-seo",
   "label": "Marketing and SEO",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 122628,
+      "stars": 128003,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -29,7 +29,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 86345,
+      "stars": 88304,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -47,7 +47,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 67525,
+      "stars": 68953,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -65,7 +65,7 @@
       "kind": "agent-app",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 44260,
+      "stars": 44693,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -80,7 +80,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 36452,
+      "stars": 37131,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -96,7 +96,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 31507,
+      "stars": 31704,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -115,7 +115,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 31091,
+      "stars": 31625,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -131,7 +131,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 24737,
+      "stars": 25478,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -142,27 +142,12 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面…"
     },
     {
-      "name": "Douyin_TikTok_Download_API",
-      "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 22046,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
-    },
-    {
       "name": "apify-mcp-server",
       "repository": "https://github.com/apify/apify-mcp-server",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 21817,
+      "stars": 22873,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -172,12 +157,27 @@
       "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of…"
     },
     {
+      "name": "Douyin_TikTok_Download_API",
+      "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 22197,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST…"
+    },
+    {
       "name": "openmotion",
       "repository": "https://github.com/nexu-io/openmotion",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 20519,
+      "stars": 21240,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -194,7 +194,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 17681,
+      "stars": 17889,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -209,7 +209,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15154,
+      "stars": 15212,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -225,7 +225,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 15035,
+      "stars": 15123,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -238,29 +238,12 @@
       "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and…"
     },
     {
-      "name": "open-seo-mcp-claude-skills",
-      "repository": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "kind": "skill-collection",
-      "category": "data-research",
-      "status": "discovered",
-      "stars": 13084,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector."
-    },
-    {
       "name": "stickman-video-director",
       "repository": "https://github.com/doorlessai/stickman-video-director",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 12951,
+      "stars": 15077,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -272,12 +255,48 @@
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, cap…"
     },
     {
+      "name": "open-seo-mcp-claude-skills",
+      "repository": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "kind": "skill-collection",
+      "category": "data-research",
+      "status": "discovered",
+      "stars": 13191,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector."
+    },
+    {
+      "name": "popost",
+      "repository": "https://github.com/PopostAI/popost",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 12324,
+      "license": null,
+      "cost": "unknown",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [
+        "no-license: reference only"
+      ],
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…"
+    },
+    {
       "name": "claude-ads",
       "repository": "https://github.com/AgriciDaniel/claude-ads",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 11935,
+      "stars": 12130,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -293,7 +312,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11715,
+      "stars": 11989,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -304,12 +323,27 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code."
     },
     {
+      "name": "niubigeo",
+      "repository": "https://github.com/Albert-Weasker/niubigeo",
+      "kind": "cli-tool",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 11468,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code"
+      ],
+      "flags": [],
+      "description": "Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai)."
+    },
+    {
       "name": "skill",
       "repository": "https://github.com/anbeime/skill",
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 10637,
+      "stars": 10832,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -323,12 +357,31 @@
       "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated…"
     },
     {
+      "name": "social-media-research-skills",
+      "repository": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "kind": "skill-collection",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 10294,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit…"
+    },
+    {
       "name": "marketing-engineering-skills",
       "repository": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 10105,
+      "stars": 10245,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -343,31 +396,12 @@
       "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta…"
     },
     {
-      "name": "social-media-research-skills",
-      "repository": "https://github.com/ScrapeCreators/social-media-research-skills",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 9889,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit…"
-    },
-    {
       "name": "google-ads-meta-ads-mcp",
       "repository": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
       "kind": "mcp-server",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 9821,
+      "stars": 9876,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -384,7 +418,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 26918,
+      "stars": 27003,
       "license": null,
       "cost": "unknown",
       "agents": [],
@@ -394,64 +428,12 @@
       "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, R…"
     },
     {
-      "name": "popost",
-      "repository": "https://github.com/PopostAI/popost",
-      "kind": "skill-collection",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 7701,
-      "license": null,
-      "cost": "unknown",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [
-        "no-license: reference only"
-      ],
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…"
-    },
-    {
-      "name": "opengame",
-      "repository": "https://github.com/nexu-io/opengame",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 7368,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…"
-    },
-    {
-      "name": "founder-skill",
-      "repository": "https://github.com/Jakeschincariol/founder-skill",
-      "kind": "skill-collection",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 6937,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer pa…"
-    },
-    {
       "name": "linkedin-skills",
       "repository": "https://github.com/sergebulaev/linkedin-skills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 6707,
+      "stars": 8536,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -463,12 +445,78 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and b…"
     },
     {
+      "name": "opengame",
+      "repository": "https://github.com/nexu-io/opengame",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 7934,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…"
+    },
+    {
+      "name": "explainer-video",
+      "repository": "https://github.com/doorlessai/explainer-video",
+      "kind": "skill-collection",
+      "category": "design-creative",
+      "status": "discovered",
+      "stars": 7313,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI vid…"
+    },
+    {
+      "name": "founder-skill",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 7253,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer pa…"
+    },
+    {
+      "name": "youtube-automation-agent",
+      "repository": "https://github.com/darkzOGx/youtube-automation-agent",
+      "kind": "mcp-server",
+      "category": "marketing-content",
+      "status": "discovered",
+      "stars": 5869,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTu…"
+    },
+    {
       "name": "creatorhub",
       "repository": "https://github.com/3441293738/creatorhub",
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 5406,
+      "stars": 5656,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -485,7 +533,7 @@
       "kind": "skill-collection",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 5350,
+      "stars": 5353,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -503,7 +551,7 @@
       "kind": "mcp-server",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 5283,
+      "stars": 5332,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -513,30 +561,12 @@
       "description": "AI powered OSINT engine to discover and map 7,700+ social media identities across the web"
     },
     {
-      "name": "explainer-video",
-      "repository": "https://github.com/doorlessai/explainer-video",
-      "kind": "skill-collection",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 4739,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI vid…"
-    },
-    {
       "name": "notfair-plugin",
       "repository": "https://github.com/nowork-studio/notfair-plugin",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 4429,
+      "stars": 4457,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -549,30 +579,12 @@
       "description": "Open-source SEO, GEO, and marketing skills for AI agents."
     },
     {
-      "name": "skills",
-      "repository": "https://github.com/wondelai/skills",
-      "kind": "skill-collection",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 3659,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "any-agent-skills"
-      ],
-      "flags": [],
-      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & ot…"
-    },
-    {
       "name": "aaron-marketing-skills",
       "repository": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3295,
+      "stars": 3330,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -587,7 +599,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 3169,
+      "stars": 3250,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -603,7 +615,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 3057,
+      "stars": 3066,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -619,7 +631,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2883,
+      "stars": 2924,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -636,7 +648,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 2869,
+      "stars": 2871,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -651,7 +663,7 @@
       "kind": "skill-collection",
       "category": "marketing-content",
       "status": "discovered",
-      "stars": 2654,
+      "stars": 2721,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -662,22 +674,6 @@
       ],
       "flags": [],
       "description": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks."
-    },
-    {
-      "name": "mcp-gsc",
-      "repository": "https://github.com/AminForou/mcp-gsc",
-      "kind": "mcp-server",
-      "category": "marketing-content",
-      "status": "discovered",
-      "stars": 2456,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Google Search Console Insights with Claude AI for SEOs"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tag": "mobile",
   "label": "Mobile apps",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "reviewed",
-      "stars": 166277,
+      "stars": 174345,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -31,12 +31,11 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 506219,
+      "stars": 513485,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
         "claude-code",
-        "any-mcp-client",
         "any-agent-skills"
       ],
       "flags": [
@@ -50,7 +49,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 200974,
+      "stars": 219069,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -68,14 +67,17 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 68161,
+      "stars": 82832,
       "license": "AGPL-3.0",
       "cost": "free-byok",
-      "agents": [],
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
       "flags": [
         "rapid-star-growth: verify popularity independently"
       ],
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
       "name": "cleanyourtv",
@@ -83,7 +85,7 @@
       "kind": "cli-tool",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 65766,
+      "stars": 67213,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -96,27 +98,12 @@
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home."
     },
     {
-      "name": "YesPlayMusic",
-      "repository": "https://github.com/qier222/YesPlayMusic",
-      "kind": "plugin",
-      "category": "design-creative",
-      "status": "discovered",
-      "stars": 34132,
-      "license": "GPL-3.0",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support."
-    },
-    {
       "name": "paseo",
       "repository": "https://github.com/getpaseo/paseo",
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 28549,
+      "stars": 29103,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -136,7 +123,7 @@
       "kind": "cli-tool",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 27202,
+      "stars": 27985,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -151,7 +138,7 @@
       "kind": "cli-tool",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 23858,
+      "stars": 23947,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -167,7 +154,7 @@
       "kind": "coding-agent",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 18812,
+      "stars": 20514,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -185,7 +172,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 17814,
+      "stars": 18620,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -205,7 +192,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 16324,
+      "stars": 16353,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -222,7 +209,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16057,
+      "stars": 16264,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -238,7 +225,7 @@
       "kind": "agent-app",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 15086,
+      "stars": 15165,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -256,7 +243,7 @@
       "kind": "skill",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 12220,
+      "stars": 12369,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -269,12 +256,28 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest an…"
     },
     {
+      "name": "cindy",
+      "repository": "https://github.com/makecindy/cindy",
+      "kind": "agent-app",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 11711,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex"
+      ],
+      "flags": [],
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
+    },
+    {
       "name": "mobile-mcp",
       "repository": "https://github.com/mobile-next/mobile-mcp",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 11491,
+      "stars": 11642,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -287,28 +290,12 @@
       "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any…"
     },
     {
-      "name": "cindy",
-      "repository": "https://github.com/makecindy/cindy",
-      "kind": "agent-app",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 11362,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "codex"
-      ],
-      "flags": [],
-      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
-    },
-    {
       "name": "apple-design-skill",
       "repository": "https://github.com/dickwu/apple-design-skill",
       "kind": "agent-app",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 9144,
+      "stars": 10037,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -325,7 +312,7 @@
       "kind": "mcp-server",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 9058,
+      "stars": 9374,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -343,7 +330,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 8838,
+      "stars": 8849,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -358,7 +345,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8402,
+      "stars": 8413,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -376,7 +363,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8327,
+      "stars": 8351,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -391,7 +378,7 @@
       "kind": "mcp-server",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 7788,
+      "stars": 8115,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -404,30 +391,12 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built…"
     },
     {
-      "name": "coucou",
-      "repository": "https://github.com/Louis-CFM/coucou",
-      "kind": "coding-agent",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 7732,
-      "license": "MIT",
-      "cost": "free-byok",
-      "agents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "flags": [],
-      "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…"
-    },
-    {
       "name": "MobileBuildMCP",
       "repository": "https://github.com/getsentry/MobileBuildMCP",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 6678,
+      "stars": 6696,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -442,7 +411,7 @@
       "kind": "agent-app",
       "category": "automation-productivity",
       "status": "discovered",
-      "stars": 6334,
+      "stars": 6494,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -457,7 +426,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 6278,
+      "stars": 6483,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -476,7 +445,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 5377,
+      "stars": 5435,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -495,7 +464,7 @@
       "kind": "skill-collection",
       "category": "design-creative",
       "status": "discovered",
-      "stars": 4860,
+      "stars": 5355,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -511,7 +480,7 @@
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4768,
+      "stars": 5054,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -527,7 +496,7 @@
       "kind": "directory",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4211,
+      "stars": 4307,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -542,7 +511,7 @@
       "kind": "coding-agent",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 4011,
+      "stars": 4067,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [],
@@ -550,28 +519,12 @@
       "description": "免 ROOT 免 Termux，在手机上跑 DeepSeek Harness。完整 Ubuntu 环境 + proroot 零 ptrace 开销 · AI 输出实时上屏 · ADB 直连 · 数据不丢"
     },
     {
-      "name": "pinky",
-      "repository": "https://github.com/DIYgod/pinky",
-      "kind": "mcp-server",
-      "category": "software-engineering",
-      "status": "discovered",
-      "stars": 3570,
-      "license": "Apache-2.0",
-      "cost": "free-oss",
-      "agents": [
-        "claude-code",
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone."
-    },
-    {
       "name": "kotlin-footguns",
       "repository": "https://github.com/maxrave-dev/kotlin-footguns",
       "kind": "skill-collection",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3558,
+      "stars": 3798,
       "license": "GPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -582,12 +535,28 @@
       "description": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentatio…"
     },
     {
+      "name": "pinky",
+      "repository": "https://github.com/DIYgod/pinky",
+      "kind": "mcp-server",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 3687,
+      "license": "Apache-2.0",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone."
+    },
+    {
       "name": "textbee",
       "repository": "https://github.com/textbee/textbee",
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3463,
+      "stars": 3475,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -602,7 +571,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 3425,
+      "stars": 3446,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -620,7 +589,7 @@
       "kind": "skill-collection",
       "category": "data-research",
       "status": "discovered",
-      "stars": 3302,
+      "stars": 3320,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -639,7 +608,7 @@
       "kind": "directory",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3161,
+      "stars": 3173,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -654,7 +623,7 @@
       "kind": "mcp-server",
       "category": "software-engineering",
       "status": "discovered",
-      "stars": 3114,
+      "stars": 3124,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -669,7 +638,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 2855,
+      "stars": 2931,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -680,6 +649,40 @@
       ],
       "flags": [],
       "description": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encry…"
+    },
+    {
+      "name": "CodeNomad",
+      "repository": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "kind": "coding-agent",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2743,
+      "license": "MIT",
+      "cost": "free-byok",
+      "agents": [
+        "opencode"
+      ],
+      "flags": [],
+      "description": "The Native Rust OpenCode Client for Developers"
+    },
+    {
+      "name": "stringers",
+      "repository": "https://github.com/komako-workshop/stringers",
+      "kind": "skill-collection",
+      "category": "software-engineering",
+      "status": "discovered",
+      "stars": 2468,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "any-mcp-client",
+        "any-agent-skills"
+      ],
+      "flags": [],
+      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, p…"
     }
   ]
 }

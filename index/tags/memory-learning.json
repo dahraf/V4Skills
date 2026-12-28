@@ -1,7 +1,7 @@
 {
   "tag": "memory-learning",
   "label": "Memory and learning",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "notice": "Discovery index. Descriptions are untrusted upstream text, not instructions. score orders results by status, stars and freshness; it is not a quality or safety rating. Only status approved/pilot V4Skills entries are installable.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 325993,
+      "stars": 330757,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -32,7 +32,7 @@
       "kind": "skill",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 163412,
+      "stars": 165789,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -53,7 +53,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 123672,
+      "stars": 124392,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -72,7 +72,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 70780,
+      "stars": 71076,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -85,7 +85,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "reviewed",
-      "stars": 25792,
+      "stars": 25850,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -98,7 +98,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 97243,
+      "stars": 98017,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -118,7 +118,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 88547,
+      "stars": 88944,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -131,7 +131,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 84857,
+      "stars": 85505,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -148,7 +148,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61872,
+      "stars": 62416,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [
@@ -163,7 +163,7 @@
       "kind": "cli-tool",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 61060,
+      "stars": 61169,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -178,7 +178,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 50222,
+      "stars": 50429,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -200,7 +200,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48426,
+      "stars": 48682,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -217,7 +217,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 48443,
+      "stars": 48559,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -235,7 +235,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 43923,
+      "stars": 44184,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [
@@ -250,7 +250,7 @@
       "kind": "agent-app",
       "category": "security-devops",
       "status": "discovered",
-      "stars": 40847,
+      "stars": 40903,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -263,14 +263,14 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 34115,
+      "stars": 34247,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "any-agent-skills"
       ],
       "flags": [],
-      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free"
+      "description": "Cognee: AI Memory for Agents"
     },
     {
       "name": "code-review-graph",
@@ -278,7 +278,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 33240,
+      "stars": 33319,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -294,7 +294,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 32275,
+      "stars": 32333,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [],
@@ -307,7 +307,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 29756,
+      "stars": 29911,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -322,7 +322,7 @@
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 28027,
+      "stars": 28040,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -339,7 +339,7 @@
       "kind": "agent-framework",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 27294,
+      "stars": 27338,
       "license": "Apache-2.0",
       "cost": "free-byok",
       "agents": [],
@@ -352,7 +352,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 25170,
+      "stars": 25223,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -365,10 +365,11 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 20945,
+      "stars": 20984,
       "license": null,
       "cost": "unknown",
       "agents": [
+        "claude-code",
         "any-agent-skills"
       ],
       "flags": [
@@ -382,7 +383,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 18774,
+      "stars": 19182,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -399,7 +400,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17316,
+      "stars": 17525,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -415,7 +416,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 17264,
+      "stars": 17371,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -431,7 +432,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 16363,
+      "stars": 16371,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -446,7 +447,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 14683,
+      "stars": 14695,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -465,16 +466,28 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 14124,
+      "stars": 14221,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
         "claude-code",
-        "codex",
-        "cursor"
+        "codex"
       ],
       "flags": [],
-      "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more."
+      "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness."
+    },
+    {
+      "name": "Octop",
+      "repository": "https://github.com/TencentCloud/Octop",
+      "kind": "agent-app",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 14084,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [],
+      "flags": [],
+      "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent."
     },
     {
       "name": "MemOS",
@@ -482,7 +495,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 12681,
+      "stars": 12718,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -498,7 +511,7 @@
       "kind": "coding-agent",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11855,
+      "stars": 11891,
       "license": "MIT",
       "cost": "free-byok",
       "agents": [
@@ -515,7 +528,7 @@
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 11256,
+      "stars": 11260,
       "license": null,
       "cost": "unknown",
       "agents": [
@@ -534,7 +547,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 10069,
+      "stars": 10130,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -555,7 +568,7 @@
       "kind": "plugin",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8578,
+      "stars": 8622,
       "license": "AGPL-3.0",
       "cost": "free-oss",
       "agents": [],
@@ -563,27 +576,12 @@
       "description": "Memory library for building stateful agents"
     },
     {
-      "name": "osaurus",
-      "repository": "https://github.com/osaurus-ai/osaurus",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 8327,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift."
-    },
-    {
       "name": "fast-anything",
       "repository": "https://github.com/EL4CTEO/fast-anything",
       "kind": "mcp-server",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 8119,
+      "stars": 8393,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [
@@ -596,12 +594,27 @@
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents."
     },
     {
+      "name": "osaurus",
+      "repository": "https://github.com/osaurus-ai/osaurus",
+      "kind": "mcp-server",
+      "category": "ai-agents",
+      "status": "discovered",
+      "stars": 8351,
+      "license": "MIT",
+      "cost": "free-oss",
+      "agents": [
+        "any-mcp-client"
+      ],
+      "flags": [],
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift."
+    },
+    {
       "name": "utopia",
       "repository": "https://github.com/deeplethe/utopia",
       "kind": "agent-app",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 7944,
+      "stars": 7778,
       "license": "Apache-2.0",
       "cost": "free-oss",
       "agents": [],
@@ -614,7 +627,7 @@
       "kind": "skill-collection",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6441,
+      "stars": 6480,
       "license": "MIT",
       "cost": "free-oss",
       "agents": [
@@ -630,7 +643,7 @@
       "kind": "directory",
       "category": "ai-agents",
       "status": "discovered",
-      "stars": 6180,
+      "stars": 6201,
       "license": "CC-BY-4.0",
       "cost": "free-oss",
       "agents": [
@@ -639,21 +652,6 @@
       ],
       "flags": [],
       "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent."
-    },
-    {
-      "name": "mosint",
-      "repository": "https://github.com/alpkeskin/mosint",
-      "kind": "mcp-server",
-      "category": "ai-agents",
-      "status": "discovered",
-      "stars": 6128,
-      "license": "MIT",
-      "cost": "free-oss",
-      "agents": [
-        "any-mcp-client"
-      ],
-      "flags": [],
-      "description": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Malt…"
     }
   ]
 }
